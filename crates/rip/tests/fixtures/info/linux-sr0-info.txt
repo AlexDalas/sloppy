@@ -1,0 +1,559 @@
+Checking /dev/sr0 for cdrom...
+		CDROM sensed: HL-DT-ST BD-RE BP60NB10   1.00 SCSI CD-ROM
+
+
+Opening drive...
+MusicBrainz URL:
+https://musicbrainz.org/cdtoc/attach?toc=1+20+335234+151+19763+42323+60978+76130+90821+109942+129055+140545+160299+175400+190975+205531+220969+234970+257455+272502+285057+305838+321129&tracks=20&id=naFjEJrYG4k_zDlyfWrdk8LZO2U-
+Release ID unavailable, cannot search Cover Art DB!
+Unable to get AccuRIP DB data: missing entry!
+Log(s) will be written to:
+    Unknown disc (NAFJ) [FLAC]/Unknown disc (NAFJ).log
+CUE files will be written to:
+    Unknown disc (NAFJ) [FLAC]/Unknown disc (NAFJ).cue
+cyanrip 0.9.3 (523e132)
+System device:  /dev/sr0
+Device model:   HL-DT-ST BD-RE BP60NB10   1.00 SCSI CD-ROM
+Offset:         +0 samples
+Overread:       +0 frames
+Overread mode:  fill with silence in lead-in/lead-out
+Speed:          default (unchangeable)
+C2 errors:      supported by drive
+Paranoia level: max
+Frame retries:  10
+HDCD decoding:  disabled
+Album Art:      none
+Outputs:        flac
+Disc tracks:    20
+Tracks to rip:  all
+DiscID:         naFjEJrYG4k_zDlyfWrdk8LZO2U-
+CDDB ID:        01117314
+Album:          Unknown disc (NAFJ)
+AccurateRip:    not found
+Total time:     01:14:27.444
+
+Gaps:
+    1 frame unmarked gap between lead-in and track 1, marking as a pregap
+    1 frame pregap in track 1, unmerged
+
+Tracks:
+Track 1 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:21.240
+    Samples:     11531856
+    Frames:      19612
+    Pregap LSN:  0 (duration: 00:00:00.000)
+    Start LSN:   1
+    End LSN:     19612
+  Accurip:       not found
+
+  Metadata:
+    track:      1
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/01 - Unknown track.flac
+
+Track 2 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:05:00.300
+    Samples:     13265280
+    Frames:      22560
+    Pregap LSN:  none
+    Start LSN:   19613
+    End LSN:     42172
+  Accurip:       not found
+
+  Metadata:
+    track:      2
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/02 - Unknown track.flac
+
+Track 3 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:08.240
+    Samples:     10969140
+    Frames:      18655
+    Pregap LSN:  none
+    Start LSN:   42173
+    End LSN:     60827
+  Accurip:       not found
+
+  Metadata:
+    track:      3
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/03 - Unknown track.flac
+
+Track 4 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:22.180
+    Samples:     8909376
+    Frames:      15152
+    Pregap LSN:  none
+    Start LSN:   60828
+    End LSN:     75979
+  Accurip:       not found
+
+  Metadata:
+    track:      4
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/04 - Unknown track.flac
+
+Track 5 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:15.180
+    Samples:     8638308
+    Frames:      14691
+    Pregap LSN:  none
+    Start LSN:   75980
+    End LSN:     90670
+  Accurip:       not found
+
+  Metadata:
+    track:      5
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/05 - Unknown track.flac
+
+Track 6 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:14.240
+    Samples:     11243148
+    Frames:      19121
+    Pregap LSN:  none
+    Start LSN:   90671
+    End LSN:     109791
+  Accurip:       not found
+
+  Metadata:
+    track:      6
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/06 - Unknown track.flac
+
+Track 7 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:14.240
+    Samples:     11238444
+    Frames:      19113
+    Pregap LSN:  none
+    Start LSN:   109792
+    End LSN:     128904
+  Accurip:       not found
+
+  Metadata:
+    track:      7
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/07 - Unknown track.flac
+
+Track 8 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:02:33.120
+    Samples:     6756120
+    Frames:      11490
+    Pregap LSN:  none
+    Start LSN:   128905
+    End LSN:     140394
+  Accurip:       not found
+
+  Metadata:
+    track:      8
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/08 - Unknown track.flac
+
+Track 9 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:23.240
+    Samples:     11615352
+    Frames:      19754
+    Pregap LSN:  none
+    Start LSN:   140395
+    End LSN:     160148
+  Accurip:       not found
+
+  Metadata:
+    track:      9
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/09 - Unknown track.flac
+
+Track 10 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:21.180
+    Samples:     8879388
+    Frames:      15101
+    Pregap LSN:  none
+    Start LSN:   160149
+    End LSN:     175249
+  Accurip:       not found
+
+  Metadata:
+    track:      10
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/10 - Unknown track.flac
+
+Track 11 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:27.180
+    Samples:     9158100
+    Frames:      15575
+    Pregap LSN:  none
+    Start LSN:   175250
+    End LSN:     190824
+  Accurip:       not found
+
+  Metadata:
+    track:      11
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/11 - Unknown track.flac
+
+Track 12 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:14.180
+    Samples:     8558928
+    Frames:      14556
+    Pregap LSN:  none
+    Start LSN:   190825
+    End LSN:     205380
+  Accurip:       not found
+
+  Metadata:
+    track:      12
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/12 - Unknown track.flac
+
+Track 13 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:25.180
+    Samples:     9077544
+    Frames:      15438
+    Pregap LSN:  none
+    Start LSN:   205381
+    End LSN:     220818
+  Accurip:       not found
+
+  Metadata:
+    track:      13
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/13 - Unknown track.flac
+
+Track 14 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:06.180
+    Samples:     8232588
+    Frames:      14001
+    Pregap LSN:  none
+    Start LSN:   220819
+    End LSN:     234819
+  Accurip:       not found
+
+  Metadata:
+    track:      14
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/14 - Unknown track.flac
+
+Track 15 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:59.240
+    Samples:     13221180
+    Frames:      22485
+    Pregap LSN:  none
+    Start LSN:   234820
+    End LSN:     257304
+  Accurip:       not found
+
+  Metadata:
+    track:      15
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/15 - Unknown track.flac
+
+Track 16 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:20.180
+    Samples:     8847636
+    Frames:      15047
+    Pregap LSN:  none
+    Start LSN:   257305
+    End LSN:     272351
+  Accurip:       not found
+
+  Metadata:
+    track:      16
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/16 - Unknown track.flac
+
+Track 17 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:02:47.120
+    Samples:     7382340
+    Frames:      12555
+    Pregap LSN:  none
+    Start LSN:   272352
+    End LSN:     284906
+  Accurip:       not found
+
+  Metadata:
+    track:      17
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/17 - Unknown track.flac
+
+Track 18 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:37.240
+    Samples:     12219228
+    Frames:      20781
+    Pregap LSN:  none
+    Start LSN:   284907
+    End LSN:     305687
+  Accurip:       not found
+
+  Metadata:
+    track:      18
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/18 - Unknown track.flac
+
+Track 19 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:23.180
+    Samples:     8991108
+    Frames:      15291
+    Pregap LSN:  none
+    Start LSN:   305688
+    End LSN:     320978
+  Accurip:       not found
+
+  Metadata:
+    track:      19
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/19 - Unknown track.flac
+
+Track 20 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:08.180
+    Samples:     8293740
+    Frames:      14105
+    Pregap LSN:  none
+    Start LSN:   320979
+    End LSN:     335083
+  Accurip:       not found
+
+  Metadata:
+    track:      20
+    tracktotal: 20
+    discid:     naFjEJrYG4k_zDlyfWrdk8LZO2U-
+    cddb:       01117314
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (NAFJ)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (NAFJ) [FLAC]/20 - Unknown track.flac
+

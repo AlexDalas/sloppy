@@ -1,0 +1,728 @@
+cyanrip 0.9.3 (063d848)
+System device:  F:
+Device model:   HL-DT-ST DVDRAM GP65NB60  PF00
+Offset:         +6 samples
+Overread:       +1 frame
+Overread mode:  fill with silence in lead-in/lead-out
+Speed:          default (unchangeable)
+C2 errors:      supported by drive
+Paranoia level: max
+Frame retries:  10
+HDCD decoding:  disabled
+Album Art:      none
+Outputs:        flac
+Disc tracks:    13
+Tracks to rip:  all
+DiscID:         iSOAGpccy.x23rjtg0q5ejQltQw-
+CDDB ID:        D210950D
+Album:          Unknown disc (ISOA)
+AccurateRip:    not found
+Total time:     01:10:45.420
+
+Gaps:
+    21 frame unmarked gap between lead-in and track 1, marking as a pregap
+    21 frame pregap in track 1, unmerged
+
+Tracks:
+Track 1 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -6.0 LUFS
+    Threshold: -16.4 LUFS
+
+  Loudness range:
+    LRA:         4.5 LU
+    Threshold: -26.4 LUFS
+    LRA low:    -8.7 LUFS
+    LRA high:   -4.2 LUFS
+
+  True peak:
+    Peak:        0.8 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:04.240
+    Samples:     10777452
+    Frames:      18329
+    Pregap LSN:  0 (duration: 00:00:00.000)
+    Start LSN:   21
+    End LSN:     18349 (with offset: 18350)
+
+  EAC CRC32:     85E95A8B
+  Accurip:       not found
+    Accurip v1:  5EDA5675
+    Accurip v2:  D5641ABA
+    Accurip 450: 9C5EC5DE
+
+  Metadata:
+    track:                         1
+    tracktotal:                    13
+    discid:                        iSOAGpccy.x23rjtg0q5ejQltQw-
+    cddb:                          D210950D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (ISOA)
+    title:                         Unknown track
+    isrc:                          USSM11205432
+    creation_time:                 2026-12-08T16:35:02
+    REPLAYGAIN_TRACK_GAIN:         -12.05 dB
+    R128_TRACK_GAIN:               -1804
+    REPLAYGAIN_TRACK_RANGE:        4.45 dB
+    REPLAYGAIN_TRACK_PEAK:         1.091442
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/01.flac
+
+Track 2 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.5 LUFS
+    Threshold: -17.8 LUFS
+
+  Loudness range:
+    LRA:         4.7 LU
+    Threshold: -27.7 LUFS
+    LRA low:   -10.5 LUFS
+    LRA high:   -5.9 LUFS
+
+  True peak:
+    Peak:        0.7 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:05:13.300
+    Samples:     13839756
+    Frames:      23537
+    Pregap LSN:  none
+    Start LSN:   18350
+    End LSN:     41886 (with offset: 41887)
+
+  EAC CRC32:     608DA0EC
+  Accurip:       not found
+    Accurip v1:  74955233
+    Accurip v2:  502C9D79
+    Accurip 450: 5A8FAED4
+
+  Metadata:
+    track:                         2
+    tracktotal:                    13
+    discid:                        iSOAGpccy.x23rjtg0q5ejQltQw-
+    cddb:                          D210950D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (ISOA)
+    title:                         Unknown track
+    isrc:                          USSM11205433
+    creation_time:                 2026-12-08T16:38:01
+    REPLAYGAIN_TRACK_GAIN:         -10.48 dB
+    R128_TRACK_GAIN:               -1402
+    REPLAYGAIN_TRACK_RANGE:        4.68 dB
+    REPLAYGAIN_TRACK_PEAK:         1.080796
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/02.flac
+
+Track 3 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.5 LUFS
+    Threshold: -17.9 LUFS
+
+  Loudness range:
+    LRA:        11.2 LU
+    Threshold: -27.9 LUFS
+    LRA low:   -16.6 LUFS
+    LRA high:   -5.5 LUFS
+
+  True peak:
+    Peak:        0.9 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:05:37.300
+    Samples:     14879928
+    Frames:      25306
+    Pregap LSN:  none
+    Start LSN:   41887
+    End LSN:     67192 (with offset: 67193)
+
+  EAC CRC32:     A5053F9C
+  Accurip:       not found
+    Accurip v1:  DFB2AA05
+    Accurip v2:  9A50481B
+    Accurip 450: D5CAE396
+
+  Metadata:
+    track:                         3
+    tracktotal:                    13
+    discid:                        iSOAGpccy.x23rjtg0q5ejQltQw-
+    cddb:                          D210950D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (ISOA)
+    title:                         Unknown track
+    isrc:                          USSM11205434
+    creation_time:                 2026-12-08T16:41:52
+    REPLAYGAIN_TRACK_GAIN:         -10.49 dB
+    R128_TRACK_GAIN:               -1407
+    REPLAYGAIN_TRACK_RANGE:        11.16 dB
+    REPLAYGAIN_TRACK_PEAK:         1.106102
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/03.flac
+
+Track 4 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.8 LUFS
+    Threshold: -18.8 LUFS
+
+  Loudness range:
+    LRA:        15.2 LU
+    Threshold: -28.8 LUFS
+    LRA low:   -20.0 LUFS
+    LRA high:   -4.7 LUFS
+
+  True peak:
+    Peak:        1.0 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:48.240
+    Samples:     12711972
+    Frames:      21619
+    Pregap LSN:  none
+    Start LSN:   67193
+    End LSN:     88811 (with offset: 88812)
+
+  EAC CRC32:     365357CE
+  Accurip:       not found
+    Accurip v1:  B72CEC56
+    Accurip v2:  AB9C0174
+    Accurip 450: 4384DB29
+
+  Metadata:
+    track:                         4
+    tracktotal:                    13
+    discid:                        iSOAGpccy.x23rjtg0q5ejQltQw-
+    cddb:                          D210950D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (ISOA)
+    title:                         Unknown track
+    isrc:                          USSM11205435
+    creation_time:                 2026-12-08T16:45:49
+    REPLAYGAIN_TRACK_GAIN:         -10.21 dB
+    R128_TRACK_GAIN:               -1334
+    REPLAYGAIN_TRACK_RANGE:        15.24 dB
+    REPLAYGAIN_TRACK_PEAK:         1.118883
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/04.flac
+
+Track 5 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.2 LUFS
+    Threshold: -17.3 LUFS
+
+  Loudness range:
+    LRA:         4.2 LU
+    Threshold: -27.3 LUFS
+    LRA low:    -9.4 LUFS
+    LRA high:   -5.2 LUFS
+
+  True peak:
+    Peak:        0.8 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:05:09.300
+    Samples:     13641600
+    Frames:      23200
+    Pregap LSN:  none
+    Start LSN:   88812
+    End LSN:     112011 (with offset: 112012)
+
+  EAC CRC32:     67D45697
+  Accurip:       not found
+    Accurip v1:  2BF1D1CA
+    Accurip v2:  4C0D4E28
+    Accurip 450: 216B3050
+
+  Metadata:
+    track:                         5
+    tracktotal:                    13
+    discid:                        iSOAGpccy.x23rjtg0q5ejQltQw-
+    cddb:                          D210950D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (ISOA)
+    title:                         Unknown track
+    isrc:                          USSM11205436
+    creation_time:                 2026-12-08T16:49:15
+    REPLAYGAIN_TRACK_GAIN:         -10.76 dB
+    R128_TRACK_GAIN:               -1474
+    REPLAYGAIN_TRACK_RANGE:        4.24 dB
+    REPLAYGAIN_TRACK_PEAK:         1.094716
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/05.flac
+
+Track 6 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.6 LUFS
+    Threshold: -17.8 LUFS
+
+  Loudness range:
+    LRA:         5.2 LU
+    Threshold: -27.8 LUFS
+    LRA low:   -11.0 LUFS
+    LRA high:   -5.8 LUFS
+
+  True peak:
+    Peak:        1.0 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:55.240
+    Samples:     13027728
+    Frames:      22156
+    Pregap LSN:  none
+    Start LSN:   112012
+    End LSN:     134167 (with offset: 134168)
+
+  EAC CRC32:     47026342
+  Accurip:       not found
+    Accurip v1:  AA4A4574
+    Accurip v2:  F5AA8BD5
+    Accurip 450: 3E4A74DD
+
+  Metadata:
+    track:                         6
+    tracktotal:                    13
+    discid:                        iSOAGpccy.x23rjtg0q5ejQltQw-
+    cddb:                          D210950D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (ISOA)
+    title:                         Unknown track
+    isrc:                          USSM11205437
+    creation_time:                 2026-12-08T16:52:40
+    REPLAYGAIN_TRACK_GAIN:         -10.40 dB
+    R128_TRACK_GAIN:               -1382
+    REPLAYGAIN_TRACK_RANGE:        5.25 dB
+    REPLAYGAIN_TRACK_PEAK:         1.123148
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/06.flac
+
+Track 7 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -6.7 LUFS
+    Threshold: -16.8 LUFS
+
+  Loudness range:
+    LRA:         4.6 LU
+    Threshold: -26.8 LUFS
+    LRA low:    -9.2 LUFS
+    LRA high:   -4.5 LUFS
+
+  True peak:
+    Peak:        0.7 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:06:03.360
+    Samples:     16045932
+    Frames:      27289
+    Pregap LSN:  none
+    Start LSN:   134168
+    End LSN:     161456 (with offset: 161457)
+
+  EAC CRC32:     FF4462BA
+  Accurip:       not found
+    Accurip v1:  CC192AD3
+    Accurip v2:  0ED0A52A
+    Accurip 450: 6D019F75
+
+  Metadata:
+    track:                         7
+    tracktotal:                    13
+    discid:                        iSOAGpccy.x23rjtg0q5ejQltQw-
+    cddb:                          D210950D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (ISOA)
+    title:                         Unknown track
+    isrc:                          USSM11205438
+    creation_time:                 2026-12-08T16:55:46
+    REPLAYGAIN_TRACK_GAIN:         -11.27 dB
+    R128_TRACK_GAIN:               -1605
+    REPLAYGAIN_TRACK_RANGE:        4.64 dB
+    REPLAYGAIN_TRACK_PEAK:         1.088699
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/07.flac
+
+Track 8 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:         -10.0 LUFS
+    Threshold: -20.2 LUFS
+
+  Loudness range:
+    LRA:         6.9 LU
+    Threshold: -30.1 LUFS
+    LRA low:   -14.1 LUFS
+    LRA high:   -7.2 LUFS
+
+  True peak:
+    Peak:        0.6 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:05:30.300
+    Samples:     14577108
+    Frames:      24791
+    Pregap LSN:  none
+    Start LSN:   161457
+    End LSN:     186247 (with offset: 186248)
+
+  EAC CRC32:     D975644B
+  Accurip:       not found
+    Accurip v1:  E5D6903C
+    Accurip v2:  E8052E07
+    Accurip 450: 0ED84961
+
+  Metadata:
+    track:                         8
+    tracktotal:                    13
+    discid:                        iSOAGpccy.x23rjtg0q5ejQltQw-
+    cddb:                          D210950D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (ISOA)
+    title:                         Unknown track
+    isrc:                          USSM11205439
+    creation_time:                 2026-12-08T16:59:31
+    REPLAYGAIN_TRACK_GAIN:         -7.99 dB
+    R128_TRACK_GAIN:               -766
+    REPLAYGAIN_TRACK_RANGE:        6.86 dB
+    REPLAYGAIN_TRACK_PEAK:         1.075335
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/08.flac
+
+Track 9 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -8.7 LUFS
+    Threshold: -18.7 LUFS
+
+  Loudness range:
+    LRA:         3.5 LU
+    Threshold: -28.7 LUFS
+    LRA low:   -10.2 LUFS
+    LRA high:   -6.7 LUFS
+
+  True peak:
+    Peak:        0.6 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:05:24.300
+    Samples:     14291928
+    Frames:      24306
+    Pregap LSN:  none
+    Start LSN:   186248
+    End LSN:     210553 (with offset: 210554)
+
+  EAC CRC32:     69587CCD
+  Accurip:       not found
+    Accurip v1:  3B6A14B7
+    Accurip v2:  F8E398B3
+    Accurip 450: 9EE6AE47
+
+  Metadata:
+    track:                         9
+    tracktotal:                    13
+    discid:                        iSOAGpccy.x23rjtg0q5ejQltQw-
+    cddb:                          D210950D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (ISOA)
+    title:                         Unknown track
+    isrc:                          USSM11205440
+    creation_time:                 2026-12-08T17:02:44
+    REPLAYGAIN_TRACK_GAIN:         -9.33 dB
+    R128_TRACK_GAIN:               -1109
+    REPLAYGAIN_TRACK_RANGE:        3.46 dB
+    REPLAYGAIN_TRACK_PEAK:         1.069434
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/09.flac
+
+Track 10 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -8.9 LUFS
+    Threshold: -19.0 LUFS
+
+  Loudness range:
+    LRA:         6.8 LU
+    Threshold: -29.0 LUFS
+    LRA low:   -12.8 LUFS
+    LRA high:   -6.0 LUFS
+
+  True peak:
+    Peak:        0.6 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:06:08.360
+    Samples:     16232328
+    Frames:      27606
+    Pregap LSN:  none
+    Start LSN:   210554
+    End LSN:     238159 (with offset: 238160)
+
+  EAC CRC32:     4AD39E8A
+  Accurip:       not found
+    Accurip v1:  0A688EC6
+    Accurip v2:  17ED8D7C
+    Accurip 450: 496955FF
+
+  Metadata:
+    track:                         10
+    tracktotal:                    13
+    discid:                        iSOAGpccy.x23rjtg0q5ejQltQw-
+    cddb:                          D210950D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (ISOA)
+    title:                         Unknown track
+    isrc:                          USSM11205441
+    creation_time:                 2026-12-08T17:05:59
+    REPLAYGAIN_TRACK_GAIN:         -9.13 dB
+    R128_TRACK_GAIN:               -1057
+    REPLAYGAIN_TRACK_RANGE:        6.85 dB
+    REPLAYGAIN_TRACK_PEAK:         1.069429
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/10.flac
+
+Track 11 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:         -10.3 LUFS
+    Threshold: -21.3 LUFS
+
+  Loudness range:
+    LRA:        14.6 LU
+    Threshold: -31.2 LUFS
+    LRA low:   -22.5 LUFS
+    LRA high:   -7.9 LUFS
+
+  True peak:
+    Peak:        0.4 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:05:56.300
+    Samples:     15725472
+    Frames:      26744
+    Pregap LSN:  none
+    Start LSN:   238160
+    End LSN:     264903 (with offset: 264904)
+
+  EAC CRC32:     4301340E
+  Accurip:       not found
+    Accurip v1:  0A5135F2
+    Accurip v2:  E1419BFD
+    Accurip 450: 7191E832
+
+  Metadata:
+    track:                         11
+    tracktotal:                    13
+    discid:                        iSOAGpccy.x23rjtg0q5ejQltQw-
+    cddb:                          D210950D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (ISOA)
+    title:                         Unknown track
+    isrc:                          USSM11205442
+    creation_time:                 2026-12-08T17:09:23
+    REPLAYGAIN_TRACK_GAIN:         -7.68 dB
+    R128_TRACK_GAIN:               -686
+    REPLAYGAIN_TRACK_RANGE:        14.60 dB
+    REPLAYGAIN_TRACK_PEAK:         1.051982
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/11.flac
+
+Track 12 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -8.4 LUFS
+    Threshold: -18.5 LUFS
+
+  Loudness range:
+    LRA:         4.0 LU
+    Threshold: -28.5 LUFS
+    LRA low:   -11.0 LUFS
+    LRA high:   -6.9 LUFS
+
+  True peak:
+    Peak:        0.9 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:05:44.300
+    Samples:     15184512
+    Frames:      25824
+    Pregap LSN:  none
+    Start LSN:   264904
+    End LSN:     290727 (with offset: 290728)
+
+  EAC CRC32:     5442A907
+  Accurip:       not found
+    Accurip v1:  95B849BE
+    Accurip v2:  CBA583EA
+    Accurip 450: 005DA213
+
+  Metadata:
+    track:                         12
+    tracktotal:                    13
+    discid:                        iSOAGpccy.x23rjtg0q5ejQltQw-
+    cddb:                          D210950D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (ISOA)
+    title:                         Unknown track
+    isrc:                          USSM11205443
+    creation_time:                 2026-12-08T17:12:50
+    REPLAYGAIN_TRACK_GAIN:         -9.57 dB
+    R128_TRACK_GAIN:               -1170
+    REPLAYGAIN_TRACK_RANGE:        4.04 dB
+    REPLAYGAIN_TRACK_PEAK:         1.113052
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/12.flac
+
+Track 13 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -9.4 LUFS
+    Threshold: -19.8 LUFS
+
+  Loudness range:
+    LRA:         9.3 LU
+    Threshold: -29.7 LUFS
+    LRA low:   -16.2 LUFS
+    LRA high:   -6.9 LUFS
+
+  True peak:
+    Peak:        0.7 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:06:09.360
+    Samples:     16283484
+    Frames:      27693
+    Pregap LSN:  none
+    Start LSN:   290728
+    End LSN:     318420
+    Appended:    1 frames of silence
+
+  EAC CRC32:     7CC4425B
+  Accurip:       not found
+    Accurip v1:  6691A334
+    Accurip v2:  A0A93939
+    Accurip 450: 0899A121
+
+  Metadata:
+    track:                         13
+    tracktotal:                    13
+    discid:                        iSOAGpccy.x23rjtg0q5ejQltQw-
+    cddb:                          D210950D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (ISOA)
+    title:                         Unknown track
+    isrc:                          USSM11205444
+    creation_time:                 2026-12-08T17:16:10
+    REPLAYGAIN_TRACK_GAIN:         -8.59 dB
+    R128_TRACK_GAIN:               -919
+    REPLAYGAIN_TRACK_RANGE:        9.28 dB
+    REPLAYGAIN_TRACK_PEAK:         1.087395
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/13.flac
+
+Album Loudness Summary:
+
+  Integrated loudness:
+    I:          -8.0 LUFS
+    Threshold: -18.3 LUFS
+
+  Loudness range:
+    LRA:         9.4 LU
+    Threshold: -28.4 LUFS
+    LRA low:   -14.6 LUFS
+    LRA high:   -5.2 LUFS
+
+  True peak:
+    Peak:        1.0 dBFS
+
+Paranoia status counts:
+  READ:          97101
+  VERIFY:        19352
+  FIXUP_EDGE:    2
+  FIXUP_ATOM:    2
+  OVERLAP:       4040
+
+Ripping errors: 0
+Ripping finished at 2026-12-08T17:19:29
+Log FUN512: 9tLB16yYVpc8gzbV7JuldrrorsjLOCRyhvUQIP_8ieCDMviPNqpagQ9Mb8eMF1O_6Hr0gLAY0WAQ756DzpA3tQ

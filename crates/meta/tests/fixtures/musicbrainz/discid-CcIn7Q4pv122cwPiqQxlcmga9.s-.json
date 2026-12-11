@@ -1,0 +1,4042 @@
+{
+ "releases": [
+  {
+   "barcode": "093624861522",
+   "packaging": "Jewel Case",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "status": "Official",
+   "asin": "B00025ETIW",
+   "id": "9108adbb-b065-408b-9f59-c1af1f4a241a",
+   "country": "US",
+   "date": "2004-06-08",
+   "label-info": [
+    {
+     "catalog-number": "48615-2",
+     "label": {
+      "name": "Reprise Records",
+      "type": null,
+      "sort-name": "Reprise Records",
+      "disambiguation": "",
+      "id": "af6d6f49-2b4d-40fe-86d4-241906772b59",
+      "label-code": 322,
+      "type-id": null
+     }
+    }
+   ],
+   "quality": "normal",
+   "disambiguation": "",
+   "media": [
+    {
+     "tracks": [
+      {
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+         },
+         "name": "My Chemical Romance",
+         "joinphrase": ""
+        }
+       ],
+       "id": "36a6e17e-e703-386e-97ce-425e0b401cea",
+       "recording": {
+        "title": "Helena",
+        "disambiguation": "",
+        "id": "c9bc8da1-94ee-4a08-a7cb-ae3000fc721a",
+        "artist-credit": [
+         {
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "name": "My Chemical Romance",
+           "type": "Group"
+          },
+          "joinphrase": "",
+          "name": "My Chemical Romance"
+         }
+        ],
+        "length": 204040,
+        "isrcs": [
+         "USRE10400656",
+         "USRE11300593",
+         "USRE11600521"
+        ],
+        "video": false,
+        "first-release-date": "2004-06-08"
+       },
+       "number": "1",
+       "title": "Helena",
+       "position": 1,
+       "length": 202826
+      },
+      {
+       "length": 138840,
+       "recording": {
+        "isrcs": [
+         "USRE10400657",
+         "USRE11600522"
+        ],
+        "length": 138586,
+        "video": false,
+        "first-release-date": "2004-06-08",
+        "title": "Give ’Em Hell, Kid",
+        "disambiguation": "",
+        "id": "be676056-65ba-43c9-848a-5c0b68d2ceff",
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ]
+       },
+       "number": "2",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+         }
+        }
+       ],
+       "id": "a43d7f3b-48d4-3c4c-9730-dc4f88a3a3fd",
+       "position": 2,
+       "title": "Give ’Em Hell, Kid"
+      },
+      {
+       "length": 181026,
+       "title": "To the End",
+       "position": 3,
+       "id": "a3cf1194-3321-3535-aa19-e87f0523dfb4",
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "name": "My Chemical Romance",
+          "type": "Group"
+         }
+        }
+       ],
+       "number": "3",
+       "recording": {
+        "title": "To the End",
+        "disambiguation": "",
+        "artist-credit": [
+         {
+          "artist": {
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ],
+        "id": "24e96a88-a9a7-4c56-ab2a-4dc4a5991608",
+        "isrcs": [
+         "USRE10400658",
+         "USRE11600523"
+        ],
+        "length": 181026,
+        "video": false,
+        "first-release-date": "2004-06-08"
+       }
+      },
+      {
+       "length": 173733,
+       "position": 4,
+       "title": "You Know What They Do to Guys Like Us in Prison",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "length": 173733,
+        "isrcs": [
+         "USRE10400559",
+         "USRE10400659",
+         "USRE11300594",
+         "USRE11600524"
+        ],
+        "video": false,
+        "artist-credit": [
+         {
+          "artist": {
+           "sort-name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          },
+          "joinphrase": "",
+          "name": "My Chemical Romance"
+         }
+        ],
+        "id": "ba140a00-afe4-4cfb-bb84-c67d3b0f8f49",
+        "title": "You Know What They Do to Guys Like Us in Prison",
+        "disambiguation": ""
+       },
+       "number": "4",
+       "id": "bf4fbcee-2ca6-318d-88b3-91f4db9666fa",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US"
+         }
+        }
+       ]
+      },
+      {
+       "length": 188506,
+       "position": 5,
+       "title": "I’m Not Okay (I Promise)",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "length": 188506,
+        "isrcs": [
+         "USRE10400660",
+         "USRE11300595",
+         "USRE11600525"
+        ],
+        "video": false,
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance"
+          }
+         }
+        ],
+        "id": "7f2c0c19-3238-4f12-b66a-caed83dcbe31",
+        "title": "I’m Not Okay (I Promise)",
+        "disambiguation": ""
+       },
+       "number": "5",
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "sort-name": "My Chemical Romance"
+         }
+        }
+       ],
+       "id": "81d5d8b5-22a6-38cc-a7b1-4f67646e89b1"
+      },
+      {
+       "length": 203426,
+       "id": "bd4528ac-61fb-36f5-a9c2-b47b40bbe658",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": ""
+         }
+        }
+       ],
+       "recording": {
+        "isrcs": [
+         "USRE10400661",
+         "USRE10500797",
+         "USRE11600526"
+        ],
+        "length": 202771,
+        "video": false,
+        "first-release-date": "2004-06-08",
+        "title": "The Ghost of You",
+        "disambiguation": "",
+        "id": "80d26588-e7b2-4685-b0d9-0ad635e19bd8",
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          }
+         }
+        ]
+       },
+       "number": "6",
+       "title": "The Ghost of You",
+       "position": 6
+      },
+      {
+       "id": "c3f4bb7a-775f-3267-ac41-618309b2cc31",
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "recording": {
+        "video": false,
+        "length": 217733,
+        "isrcs": [
+         "USRE10400662",
+         "USRE11600527"
+        ],
+        "first-release-date": "2004-06-08",
+        "disambiguation": "",
+        "title": "The Jetset Life Is Gonna Kill You",
+        "id": "5d8edbf7-69c0-402b-b29a-67e67d7fac3d",
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US"
+          }
+         }
+        ]
+       },
+       "number": "7",
+       "title": "The Jetset Life Is Gonna Kill You",
+       "position": 7,
+       "length": 217733
+      },
+      {
+       "position": 8,
+       "title": "Interlude",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "isrcs": [
+         "USRE10400663",
+         "USRE11600528"
+        ],
+        "length": 57173,
+        "video": false,
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "id": "f513057d-d42a-4560-9b83-b6f1a61455bb",
+        "title": "Interlude",
+        "disambiguation": ""
+       },
+       "number": "8",
+       "id": "d3af2767-1f30-31a9-b3dd-63296c29842c",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "name": "My Chemical Romance",
+          "type": "Group"
+         }
+        }
+       ],
+       "length": 57173
+      },
+      {
+       "position": 9,
+       "title": "Thank You for the Venom",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "video": false,
+        "isrcs": [
+         "USRE10400664",
+         "USRE11600529"
+        ],
+        "length": 221093,
+        "id": "2b8ec7ec-7640-4aaf-b050-60c93e784294",
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance"
+          }
+         }
+        ],
+        "disambiguation": "",
+        "title": "Thank You for the Venom"
+       },
+       "number": "9",
+       "id": "1afd8b15-5639-3d6b-a757-a7230b5d7051",
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "name": "My Chemical Romance",
+          "type": "Group"
+         }
+        }
+       ],
+       "length": 221093
+      },
+      {
+       "length": 167533,
+       "artist-credit": [
+        {
+         "artist": {
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "sort-name": "My Chemical Romance",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "name": "My Chemical Romance",
+         "joinphrase": ""
+        }
+       ],
+       "id": "628161ea-bde8-32f2-8bef-8ba3b4366193",
+       "number": "10",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "video": false,
+        "length": 167533,
+        "isrcs": [
+         "USRE10400665",
+         "USRE11600530"
+        ],
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ],
+        "id": "78b7bc78-8222-4c36-a842-07e86b342503",
+        "disambiguation": "",
+        "title": "Hang ’Em High"
+       },
+       "title": "Hang ’Em High",
+       "position": 10
+      },
+      {
+       "id": "057ae001-6103-3097-9a3f-30fdaf117445",
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "My Chemical Romance",
+          "type": "Group",
+          "name": "My Chemical Romance"
+         }
+        }
+       ],
+       "recording": {
+        "video": false,
+        "length": 210866,
+        "isrcs": [
+         "USRE10400666",
+         "USRE11600531"
+        ],
+        "first-release-date": "2004-06-08",
+        "disambiguation": "",
+        "title": "It’s Not a Fashion Statement, It’s a Deathwish",
+        "id": "e7ff15f6-bdd4-49ac-8310-475189b7e54a",
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          },
+          "joinphrase": "",
+          "name": "My Chemical Romance"
+         }
+        ]
+       },
+       "number": "11",
+       "title": "It’s Not a Fashion Statement, It’s a Deathwish",
+       "position": 11,
+       "length": 210866
+      },
+      {
+       "length": 188066,
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "id": "e99c1607-4c31-3f1b-917f-1897490a4f83",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "video": false,
+        "isrcs": [
+         "USRE10400667",
+         "USRE11600532"
+        ],
+        "length": 188066,
+        "id": "2fa14586-f809-4e7d-8db1-5c9d1418d45b",
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ],
+        "disambiguation": "",
+        "title": "Cemetery Drive"
+       },
+       "number": "12",
+       "title": "Cemetery Drive",
+       "position": 12
+      },
+      {
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ],
+        "id": "5d2523c0-a914-4a3a-ba31-991eb9a81bc9",
+        "title": "I Never Told You What I Do for a Living",
+        "disambiguation": "",
+        "first-release-date": "2004-06-08",
+        "isrcs": [
+         "USRE10400668",
+         "USRE11600533"
+        ],
+        "length": 231773,
+        "video": false
+       },
+       "number": "13",
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": ""
+         },
+         "name": "My Chemical Romance",
+         "joinphrase": ""
+        }
+       ],
+       "id": "66958326-659f-33bf-a66e-bc9504513f16",
+       "position": 13,
+       "title": "I Never Told You What I Do for a Living",
+       "length": 231773
+      }
+     ],
+     "discs": [
+      {
+       "offsets": [
+        150,
+        15515,
+        26080,
+        39810,
+        52993,
+        67285,
+        82696,
+        99180,
+        103621,
+        120356,
+        133075,
+        149044,
+        163303
+       ],
+       "sectors": 180689,
+       "offset-count": 13,
+       "id": "1XuwSX3lpzX8muogy3q3WbLwCjA-"
+      },
+      {
+       "sectors": 178845,
+       "offset-count": 13,
+       "id": "CcIn7Q4pv122cwPiqQxlcmga9.s-",
+       "offsets": [
+        150,
+        15362,
+        25775,
+        39352,
+        52382,
+        66520,
+        81777,
+        98107,
+        102395,
+        118977,
+        131542,
+        147357,
+        161462
+       ]
+      },
+      {
+       "offset-count": 13,
+       "sectors": 179831,
+       "id": "P2kHpFObMzXKGVHQ1O1I4aFZ5_E-",
+       "offsets": [
+        150,
+        15492,
+        25918,
+        39505,
+        52623,
+        66731,
+        82128,
+        98551,
+        102976,
+        119715,
+        132436,
+        148305,
+        162464
+       ]
+      },
+      {
+       "offset-count": 13,
+       "sectors": 178844,
+       "id": "RTTQydye6u0M2V9lfQGPwBZ2H0w-",
+       "offsets": [
+        150,
+        15362,
+        25775,
+        39352,
+        52382,
+        66520,
+        81777,
+        98107,
+        102395,
+        118977,
+        131542,
+        147357,
+        161462
+       ]
+      },
+      {
+       "id": "k4Mcm94v2LCw_YYXFJcdBhE7Ioo-",
+       "offset-count": 13,
+       "sectors": 179893,
+       "offsets": [
+        150,
+        15512,
+        25932,
+        39528,
+        52658,
+        66776,
+        82183,
+        98600,
+        103038,
+        119770,
+        132485,
+        148346,
+        162516
+       ]
+      }
+     ],
+     "track-count": 13,
+     "id": "165d8bcb-2e02-3888-a365-7e6407dc3228",
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "track-offset": 0,
+     "position": 1,
+     "format": "CD",
+     "title": ""
+    }
+   ],
+   "title": "Three Cheers for Sweet Revenge",
+   "release-group": {
+    "secondary-types": [],
+    "title": "Three Cheers for Sweet Revenge",
+    "secondary-type-ids": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "disambiguation": "",
+    "id": "1d563513-87dc-308f-8bac-418fab4054cf",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "My Chemical Romance",
+       "type": "Group",
+       "sort-name": "My Chemical Romance",
+       "country": "US",
+       "disambiguation": ""
+      },
+      "name": "My Chemical Romance",
+      "joinphrase": ""
+     }
+    ],
+    "first-release-date": "2004-01-08",
+    "primary-type": "Album"
+   },
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+   "artist-credit": [
+    {
+     "artist": {
+      "country": "US",
+      "disambiguation": "",
+      "sort-name": "My Chemical Romance",
+      "type": "Group",
+      "name": "My Chemical Romance",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+     },
+     "name": "My Chemical Romance",
+     "joinphrase": ""
+    }
+   ],
+   "cover-art-archive": {
+    "artwork": true,
+    "count": 3,
+    "front": true,
+    "darkened": false,
+    "back": true
+   },
+   "release-events": [
+    {
+     "date": "2004-06-08",
+     "area": {
+      "name": "United States",
+      "type": null,
+      "sort-name": "United States",
+      "disambiguation": "",
+      "iso-3166-1-codes": [
+       "US"
+      ],
+      "id": "489ce91b-6658-3307-9877-795b68554c98",
+      "type-id": null
+     }
+    }
+   ],
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   }
+  },
+  {
+   "country": "AU",
+   "date": "2004",
+   "quality": "normal",
+   "label-info": [
+    {
+     "catalog-number": "9362486152",
+     "label": {
+      "type-id": null,
+      "label-code": 322,
+      "id": "af6d6f49-2b4d-40fe-86d4-241906772b59",
+      "disambiguation": "",
+      "sort-name": "Reprise Records",
+      "type": null,
+      "name": "Reprise Records"
+     }
+    }
+   ],
+   "barcode": "9325583027871",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "packaging": "Jewel Case",
+   "status": "Official",
+   "asin": null,
+   "id": "54b11289-71b4-3ce1-b878-033c46da7cfd",
+   "cover-art-archive": {
+    "darkened": false,
+    "front": true,
+    "back": true,
+    "artwork": true,
+    "count": 6
+   },
+   "release-events": [
+    {
+     "date": "2004",
+     "area": {
+      "sort-name": "Australia",
+      "disambiguation": "",
+      "name": "Australia",
+      "type": null,
+      "type-id": null,
+      "iso-3166-1-codes": [
+       "AU"
+      ],
+      "id": "106e0bec-b638-3b37-b731-f53d507dc00e"
+     }
+    }
+   ],
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "disambiguation": "",
+   "media": [
+    {
+     "discs": [
+      {
+       "offsets": [
+        150,
+        15362,
+        25775,
+        39352,
+        52382,
+        66520,
+        81777,
+        98107,
+        102395,
+        118977,
+        131542,
+        147357,
+        161462
+       ],
+       "sectors": 178845,
+       "offset-count": 13,
+       "id": "CcIn7Q4pv122cwPiqQxlcmga9.s-"
+      }
+     ],
+     "tracks": [
+      {
+       "title": "Helena",
+       "position": 1,
+       "id": "204a9abb-55da-3806-aec5-458deba7907f",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "My Chemical Romance"
+         }
+        }
+       ],
+       "number": "1",
+       "recording": {
+        "video": false,
+        "isrcs": [
+         "USRE10400656",
+         "USRE11300593",
+         "USRE11600521"
+        ],
+        "length": 204040,
+        "first-release-date": "2004-06-08",
+        "disambiguation": "",
+        "title": "Helena",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "name": "My Chemical Romance",
+           "type": "Group"
+          }
+         }
+        ],
+        "id": "c9bc8da1-94ee-4a08-a7cb-ae3000fc721a"
+       },
+       "length": 202826
+      },
+      {
+       "length": 138840,
+       "position": 2,
+       "title": "Give ’Em Hell, Kid",
+       "number": "2",
+       "recording": {
+        "title": "Give ’Em Hell, Kid",
+        "disambiguation": "",
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": ""
+          },
+          "joinphrase": "",
+          "name": "My Chemical Romance"
+         }
+        ],
+        "id": "be676056-65ba-43c9-848a-5c0b68d2ceff",
+        "length": 138586,
+        "isrcs": [
+         "USRE10400657",
+         "USRE11600522"
+        ],
+        "video": false,
+        "first-release-date": "2004-06-08"
+       },
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": ""
+         },
+         "name": "My Chemical Romance",
+         "joinphrase": ""
+        }
+       ],
+       "id": "4d4e0ef7-d474-3a74-b5c7-0b1d29ff512f"
+      },
+      {
+       "length": 181026,
+       "id": "650b53ba-05b6-3281-bc68-c379d30d6893",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+         }
+        }
+       ],
+       "number": "3",
+       "recording": {
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          }
+         }
+        ],
+        "id": "24e96a88-a9a7-4c56-ab2a-4dc4a5991608",
+        "title": "To the End",
+        "disambiguation": "",
+        "first-release-date": "2004-06-08",
+        "length": 181026,
+        "isrcs": [
+         "USRE10400658",
+         "USRE11600523"
+        ],
+        "video": false
+       },
+       "title": "To the End",
+       "position": 3
+      },
+      {
+       "length": 173733,
+       "number": "4",
+       "recording": {
+        "video": false,
+        "isrcs": [
+         "USRE10400559",
+         "USRE10400659",
+         "USRE11300594",
+         "USRE11600524"
+        ],
+        "length": 173733,
+        "first-release-date": "2004-06-08",
+        "disambiguation": "",
+        "title": "You Know What They Do to Guys Like Us in Prison",
+        "id": "ba140a00-afe4-4cfb-bb84-c67d3b0f8f49",
+        "artist-credit": [
+         {
+          "artist": {
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          },
+          "joinphrase": "",
+          "name": "My Chemical Romance"
+         }
+        ]
+       },
+       "id": "ba3dddf6-e1bb-3227-a0a6-1f4d1223114d",
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "position": 4,
+       "title": "You Know What They Do to Guys Like Us in Prison"
+      },
+      {
+       "length": 188506,
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "id": "7edd58d8-8775-346f-bbc3-32d4c1cbddd9",
+       "number": "5",
+       "recording": {
+        "video": false,
+        "length": 188506,
+        "isrcs": [
+         "USRE10400660",
+         "USRE11300595",
+         "USRE11600525"
+        ],
+        "first-release-date": "2004-06-08",
+        "disambiguation": "",
+        "title": "I’m Not Okay (I Promise)",
+        "artist-credit": [
+         {
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ],
+        "id": "7f2c0c19-3238-4f12-b66a-caed83dcbe31"
+       },
+       "title": "I’m Not Okay (I Promise)",
+       "position": 5
+      },
+      {
+       "length": 203426,
+       "number": "6",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "isrcs": [
+         "USRE10400661",
+         "USRE10500797",
+         "USRE11600526"
+        ],
+        "length": 202771,
+        "video": false,
+        "artist-credit": [
+         {
+          "artist": {
+           "sort-name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          },
+          "joinphrase": "",
+          "name": "My Chemical Romance"
+         }
+        ],
+        "id": "80d26588-e7b2-4685-b0d9-0ad635e19bd8",
+        "title": "The Ghost of You",
+        "disambiguation": ""
+       },
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "country": "US",
+          "disambiguation": "",
+          "sort-name": "My Chemical Romance",
+          "type": "Group",
+          "name": "My Chemical Romance"
+         }
+        }
+       ],
+       "id": "66ba0dda-ecb2-3a35-b1d2-e2f0cfd16ba3",
+       "position": 6,
+       "title": "The Ghost of You"
+      },
+      {
+       "length": 217733,
+       "number": "7",
+       "recording": {
+        "isrcs": [
+         "USRE10400662",
+         "USRE11600527"
+        ],
+        "length": 217733,
+        "video": false,
+        "first-release-date": "2004-06-08",
+        "title": "The Jetset Life Is Gonna Kill You",
+        "disambiguation": "",
+        "id": "5d8edbf7-69c0-402b-b29a-67e67d7fac3d",
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": ""
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ]
+       },
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "My Chemical Romance"
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "id": "053dc596-09d2-33e4-ad5b-d376816e8574",
+       "position": 7,
+       "title": "The Jetset Life Is Gonna Kill You"
+      },
+      {
+       "position": 8,
+       "title": "Interlude",
+       "recording": {
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "id": "f513057d-d42a-4560-9b83-b6f1a61455bb",
+        "title": "Interlude",
+        "disambiguation": "",
+        "first-release-date": "2004-06-08",
+        "isrcs": [
+         "USRE10400663",
+         "USRE11600528"
+        ],
+        "length": 57173,
+        "video": false
+       },
+       "number": "8",
+       "artist-credit": [
+        {
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "name": "My Chemical Romance",
+          "type": "Group"
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "id": "675c3d9b-55cf-3abf-9772-267c53a0639f",
+       "length": 57173
+      },
+      {
+       "position": 9,
+       "title": "Thank You for the Venom",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "length": 221093,
+        "isrcs": [
+         "USRE10400664",
+         "USRE11600529"
+        ],
+        "video": false,
+        "id": "2b8ec7ec-7640-4aaf-b050-60c93e784294",
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance"
+          }
+         }
+        ],
+        "title": "Thank You for the Venom",
+        "disambiguation": ""
+       },
+       "number": "9",
+       "id": "9516dbb7-96a3-3fb6-8f32-d2abcd2ed5e8",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "My Chemical Romance",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "length": 221093
+      },
+      {
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+         }
+        }
+       ],
+       "id": "f464a442-98f3-37a7-869c-588a1cdc7f5a",
+       "recording": {
+        "video": false,
+        "length": 167533,
+        "isrcs": [
+         "USRE10400665",
+         "USRE11600530"
+        ],
+        "first-release-date": "2004-06-08",
+        "disambiguation": "",
+        "title": "Hang ’Em High",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "id": "78b7bc78-8222-4c36-a842-07e86b342503"
+       },
+       "number": "10",
+       "title": "Hang ’Em High",
+       "position": 10,
+       "length": 167533
+      },
+      {
+       "length": 210866,
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": ""
+         },
+         "name": "My Chemical Romance",
+         "joinphrase": ""
+        }
+       ],
+       "id": "97c8eb63-acd7-36ec-a34e-861f7c47d835",
+       "number": "11",
+       "recording": {
+        "video": false,
+        "isrcs": [
+         "USRE10400666",
+         "USRE11600531"
+        ],
+        "length": 210866,
+        "first-release-date": "2004-06-08",
+        "disambiguation": "",
+        "title": "It’s Not a Fashion Statement, It’s a Deathwish",
+        "id": "e7ff15f6-bdd4-49ac-8310-475189b7e54a",
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ]
+       },
+       "title": "It’s Not a Fashion Statement, It’s a Deathwish",
+       "position": 11
+      },
+      {
+       "length": 188066,
+       "position": 12,
+       "title": "Cemetery Drive",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "length": 188066,
+        "isrcs": [
+         "USRE10400667",
+         "USRE11600532"
+        ],
+        "video": false,
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "id": "2fa14586-f809-4e7d-8db1-5c9d1418d45b",
+        "title": "Cemetery Drive",
+        "disambiguation": ""
+       },
+       "number": "12",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US"
+         }
+        }
+       ],
+       "id": "71d8ece4-b14f-34eb-97f6-1cc764878cd1"
+      },
+      {
+       "number": "13",
+       "recording": {
+        "title": "I Never Told You What I Do for a Living",
+        "disambiguation": "",
+        "id": "5d2523c0-a914-4a3a-ba31-991eb9a81bc9",
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": ""
+          },
+          "joinphrase": "",
+          "name": "My Chemical Romance"
+         }
+        ],
+        "length": 231773,
+        "isrcs": [
+         "USRE10400668",
+         "USRE11600533"
+        ],
+        "video": false,
+        "first-release-date": "2004-06-08"
+       },
+       "artist-credit": [
+        {
+         "artist": {
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "sort-name": "My Chemical Romance",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "name": "My Chemical Romance",
+         "joinphrase": ""
+        }
+       ],
+       "id": "9866a2cc-30c2-3d20-9f9a-b3f2fe99da64",
+       "position": 13,
+       "title": "I Never Told You What I Do for a Living",
+       "length": 231773
+      }
+     ],
+     "position": 1,
+     "track-offset": 0,
+     "format": "CD",
+     "title": "",
+     "track-count": 13,
+     "id": "01db647e-a5d7-38bb-ba64-2cf6ced1a14e",
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31"
+    }
+   ],
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+   "release-group": {
+    "primary-type": "Album",
+    "first-release-date": "2004-01-08",
+    "id": "1d563513-87dc-308f-8bac-418fab4054cf",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "My Chemical Romance",
+      "artist": {
+       "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "My Chemical Romance",
+       "type": "Group",
+       "sort-name": "My Chemical Romance",
+       "disambiguation": "",
+       "country": "US"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "secondary-types": [],
+    "title": "Three Cheers for Sweet Revenge",
+    "secondary-type-ids": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+   },
+   "title": "Three Cheers for Sweet Revenge",
+   "artist-credit": [
+    {
+     "artist": {
+      "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "name": "My Chemical Romance",
+      "type": "Group",
+      "sort-name": "My Chemical Romance",
+      "disambiguation": "",
+      "country": "US"
+     },
+     "joinphrase": "",
+     "name": "My Chemical Romance"
+    }
+   ]
+  },
+  {
+   "media": [
+    {
+     "id": "ce145d80-9e54-3b7d-8fd2-8c40e626efdb",
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "track-count": 13,
+     "title": "",
+     "track-offset": 0,
+     "position": 1,
+     "format": "CD",
+     "tracks": [
+      {
+       "length": 202826,
+       "number": "1",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "length": 204040,
+        "isrcs": [
+         "USRE10400656",
+         "USRE11300593",
+         "USRE11600521"
+        ],
+        "video": false,
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ],
+        "id": "c9bc8da1-94ee-4a08-a7cb-ae3000fc721a",
+        "title": "Helena",
+        "disambiguation": ""
+       },
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "My Chemical Romance",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "id": "f042a9ef-895c-3d62-be10-ed5d863f51ed",
+       "position": 1,
+       "title": "Helena"
+      },
+      {
+       "id": "68da06ba-da4e-361d-a5af-e4e22a35ea75",
+       "artist-credit": [
+        {
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "name": "My Chemical Romance",
+          "type": "Group"
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "joinphrase": "",
+          "name": "My Chemical Romance"
+         }
+        ],
+        "id": "be676056-65ba-43c9-848a-5c0b68d2ceff",
+        "title": "Give ’Em Hell, Kid",
+        "disambiguation": "",
+        "first-release-date": "2004-06-08",
+        "isrcs": [
+         "USRE10400657",
+         "USRE11600522"
+        ],
+        "length": 138586,
+        "video": false
+       },
+       "number": "2",
+       "title": "Give ’Em Hell, Kid",
+       "position": 2,
+       "length": 138840
+      },
+      {
+       "position": 3,
+       "title": "To the End",
+       "number": "3",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "video": false,
+        "isrcs": [
+         "USRE10400658",
+         "USRE11600523"
+        ],
+        "length": 181026,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "id": "24e96a88-a9a7-4c56-ab2a-4dc4a5991608",
+        "disambiguation": "",
+        "title": "To the End"
+       },
+       "id": "5ed041f7-b8a0-3011-b278-338d49241892",
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "length": 181026
+      },
+      {
+       "length": 173733,
+       "title": "You Know What They Do to Guys Like Us in Prison",
+       "position": 4,
+       "id": "deee6dcf-7f8c-3db8-baab-3a0b74d68463",
+       "artist-credit": [
+        {
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "country": "US",
+          "disambiguation": "",
+          "sort-name": "My Chemical Romance",
+          "type": "Group",
+          "name": "My Chemical Romance"
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          },
+          "joinphrase": "",
+          "name": "My Chemical Romance"
+         }
+        ],
+        "id": "ba140a00-afe4-4cfb-bb84-c67d3b0f8f49",
+        "title": "You Know What They Do to Guys Like Us in Prison",
+        "disambiguation": "",
+        "first-release-date": "2004-06-08",
+        "length": 173733,
+        "isrcs": [
+         "USRE10400559",
+         "USRE10400659",
+         "USRE11300594",
+         "USRE11600524"
+        ],
+        "video": false
+       },
+       "number": "4"
+      },
+      {
+       "length": 188506,
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": ""
+         }
+        }
+       ],
+       "id": "e4707f00-1c08-387e-b7c0-50258f107a3f",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "isrcs": [
+         "USRE10400660",
+         "USRE11300595",
+         "USRE11600525"
+        ],
+        "length": 188506,
+        "video": false,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "id": "7f2c0c19-3238-4f12-b66a-caed83dcbe31",
+        "title": "I’m Not Okay (I Promise)",
+        "disambiguation": ""
+       },
+       "number": "5",
+       "title": "I’m Not Okay (I Promise)",
+       "position": 5
+      },
+      {
+       "title": "The Ghost of You",
+       "position": 6,
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "My Chemical Romance"
+         }
+        }
+       ],
+       "id": "1da9b337-aefc-376c-a13c-89cfe6400bce",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "video": false,
+        "isrcs": [
+         "USRE10400661",
+         "USRE10500797",
+         "USRE11600526"
+        ],
+        "length": 202771,
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          },
+          "joinphrase": "",
+          "name": "My Chemical Romance"
+         }
+        ],
+        "id": "80d26588-e7b2-4685-b0d9-0ad635e19bd8",
+        "disambiguation": "",
+        "title": "The Ghost of You"
+       },
+       "number": "6",
+       "length": 203426
+      },
+      {
+       "length": 217733,
+       "number": "7",
+       "recording": {
+        "title": "The Jetset Life Is Gonna Kill You",
+        "disambiguation": "",
+        "id": "5d8edbf7-69c0-402b-b29a-67e67d7fac3d",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "sort-name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "name": "My Chemical Romance",
+           "type": "Group"
+          }
+         }
+        ],
+        "isrcs": [
+         "USRE10400662",
+         "USRE11600527"
+        ],
+        "length": 217733,
+        "video": false,
+        "first-release-date": "2004-06-08"
+       },
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "name": "My Chemical Romance",
+         "joinphrase": ""
+        }
+       ],
+       "id": "d76fae7e-f056-32c9-a70c-10b96cf2196e",
+       "position": 7,
+       "title": "The Jetset Life Is Gonna Kill You"
+      },
+      {
+       "length": 57173,
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "My Chemical Romance",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "id": "782b5853-4b03-3cdf-9634-27c7ea9f6f9c",
+       "number": "8",
+       "recording": {
+        "id": "f513057d-d42a-4560-9b83-b6f1a61455bb",
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance"
+          }
+         }
+        ],
+        "disambiguation": "",
+        "title": "Interlude",
+        "first-release-date": "2004-06-08",
+        "video": false,
+        "length": 57173,
+        "isrcs": [
+         "USRE10400663",
+         "USRE11600528"
+        ]
+       },
+       "title": "Interlude",
+       "position": 8
+      },
+      {
+       "length": 221093,
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "video": false,
+        "isrcs": [
+         "USRE10400664",
+         "USRE11600529"
+        ],
+        "length": 221093,
+        "artist-credit": [
+         {
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ],
+        "id": "2b8ec7ec-7640-4aaf-b050-60c93e784294",
+        "disambiguation": "",
+        "title": "Thank You for the Venom"
+       },
+       "number": "9",
+       "id": "ba83c71a-a305-3afb-8876-12bb9e8e28ae",
+       "artist-credit": [
+        {
+         "artist": {
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "My Chemical Romance",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "position": 9,
+       "title": "Thank You for the Venom"
+      },
+      {
+       "length": 167533,
+       "id": "81611a1c-67a4-3125-8254-b8ed748d0cd5",
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "name": "My Chemical Romance",
+          "type": "Group"
+         }
+        }
+       ],
+       "number": "10",
+       "recording": {
+        "video": false,
+        "isrcs": [
+         "USRE10400665",
+         "USRE11600530"
+        ],
+        "length": 167533,
+        "first-release-date": "2004-06-08",
+        "disambiguation": "",
+        "title": "Hang ’Em High",
+        "id": "78b7bc78-8222-4c36-a842-07e86b342503",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ]
+       },
+       "title": "Hang ’Em High",
+       "position": 10
+      },
+      {
+       "length": 210866,
+       "position": 11,
+       "title": "It’s Not a Fashion Statement, It’s a Deathwish",
+       "recording": {
+        "video": false,
+        "length": 210866,
+        "isrcs": [
+         "USRE10400666",
+         "USRE11600531"
+        ],
+        "first-release-date": "2004-06-08",
+        "disambiguation": "",
+        "title": "It’s Not a Fashion Statement, It’s a Deathwish",
+        "id": "e7ff15f6-bdd4-49ac-8310-475189b7e54a",
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "sort-name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "name": "My Chemical Romance",
+           "type": "Group"
+          }
+         }
+        ]
+       },
+       "number": "11",
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "id": "8ab8100b-43f5-3085-b4a3-dfb65d5601f2"
+      },
+      {
+       "recording": {
+        "length": 188066,
+        "isrcs": [
+         "USRE10400667",
+         "USRE11600532"
+        ],
+        "video": false,
+        "first-release-date": "2004-06-08",
+        "title": "Cemetery Drive",
+        "disambiguation": "",
+        "id": "2fa14586-f809-4e7d-8db1-5c9d1418d45b",
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance"
+          }
+         }
+        ]
+       },
+       "number": "12",
+       "id": "70dd3ea3-a1dc-3c0a-a9a3-4d6c1b4678c2",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+         }
+        }
+       ],
+       "position": 12,
+       "title": "Cemetery Drive",
+       "length": 188066
+      },
+      {
+       "length": 231773,
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": ""
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "id": "dea17d24-459f-394e-a374-8a6e79e0a037",
+       "number": "13",
+       "recording": {
+        "isrcs": [
+         "USRE10400668",
+         "USRE11600533"
+        ],
+        "length": 231773,
+        "video": false,
+        "first-release-date": "2004-06-08",
+        "title": "I Never Told You What I Do for a Living",
+        "disambiguation": "",
+        "id": "5d2523c0-a914-4a3a-ba31-991eb9a81bc9",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          }
+         }
+        ]
+       },
+       "title": "I Never Told You What I Do for a Living",
+       "position": 13
+      }
+     ],
+     "discs": [
+      {
+       "id": "1XuwSX3lpzX8muogy3q3WbLwCjA-",
+       "offset-count": 13,
+       "sectors": 180689,
+       "offsets": [
+        150,
+        15515,
+        26080,
+        39810,
+        52993,
+        67285,
+        82696,
+        99180,
+        103621,
+        120356,
+        133075,
+        149044,
+        163303
+       ]
+      },
+      {
+       "id": "CcIn7Q4pv122cwPiqQxlcmga9.s-",
+       "offset-count": 13,
+       "sectors": 178845,
+       "offsets": [
+        150,
+        15362,
+        25775,
+        39352,
+        52382,
+        66520,
+        81777,
+        98107,
+        102395,
+        118977,
+        131542,
+        147357,
+        161462
+       ]
+      },
+      {
+       "id": "P2kHpFObMzXKGVHQ1O1I4aFZ5_E-",
+       "sectors": 179831,
+       "offset-count": 13,
+       "offsets": [
+        150,
+        15492,
+        25918,
+        39505,
+        52623,
+        66731,
+        82128,
+        98551,
+        102976,
+        119715,
+        132436,
+        148305,
+        162464
+       ]
+      },
+      {
+       "id": "RTTQydye6u0M2V9lfQGPwBZ2H0w-",
+       "sectors": 178844,
+       "offset-count": 13,
+       "offsets": [
+        150,
+        15362,
+        25775,
+        39352,
+        52382,
+        66520,
+        81777,
+        98107,
+        102395,
+        118977,
+        131542,
+        147357,
+        161462
+       ]
+      },
+      {
+       "offsets": [
+        150,
+        15512,
+        25932,
+        39528,
+        52658,
+        66776,
+        82183,
+        98600,
+        103038,
+        119770,
+        132485,
+        148346,
+        162516
+       ],
+       "sectors": 179893,
+       "offset-count": 13,
+       "id": "k4Mcm94v2LCw_YYXFJcdBhE7Ioo-"
+      }
+     ]
+    }
+   ],
+   "disambiguation": "",
+   "title": "Three Cheers for Sweet Revenge",
+   "release-group": {
+    "title": "Three Cheers for Sweet Revenge",
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "secondary-type-ids": [],
+    "secondary-types": [],
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "My Chemical Romance",
+       "country": "US",
+       "disambiguation": "",
+       "name": "My Chemical Romance",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+      },
+      "joinphrase": "",
+      "name": "My Chemical Romance"
+     }
+    ],
+    "id": "1d563513-87dc-308f-8bac-418fab4054cf",
+    "first-release-date": "2004-01-08",
+    "primary-type": "Album"
+   },
+   "packaging-id": null,
+   "artist-credit": [
+    {
+     "name": "My Chemical Romance",
+     "joinphrase": "",
+     "artist": {
+      "type": "Group",
+      "name": "My Chemical Romance",
+      "country": "US",
+      "disambiguation": "",
+      "sort-name": "My Chemical Romance",
+      "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+     }
+    }
+   ],
+   "cover-art-archive": {
+    "count": 4,
+    "artwork": true,
+    "back": true,
+    "front": true,
+    "darkened": false
+   },
+   "release-events": [
+    {
+     "area": {
+      "disambiguation": "",
+      "sort-name": "United Kingdom",
+      "type": null,
+      "name": "United Kingdom",
+      "type-id": null,
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "iso-3166-1-codes": [
+       "GB"
+      ]
+     },
+     "date": "2004-09-03"
+    }
+   ],
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   },
+   "barcode": "093624861522",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "packaging": null,
+   "status": "Official",
+   "asin": "B00025ETIW",
+   "id": "882aeb95-0408-3aba-b2dc-7b6ac1539a3e",
+   "country": "GB",
+   "date": "2004-09-03",
+   "label-info": [
+    {
+     "label": {
+      "name": "Reprise Records",
+      "type": null,
+      "sort-name": "Reprise Records",
+      "disambiguation": "",
+      "label-code": 322,
+      "id": "af6d6f49-2b4d-40fe-86d4-241906772b59",
+      "type-id": null
+     },
+     "catalog-number": "9362-48615-2"
+    }
+   ],
+   "quality": "normal"
+  },
+  {
+   "artist-credit": [
+    {
+     "name": "My Chemical Romance",
+     "joinphrase": "",
+     "artist": {
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+      "sort-name": "My Chemical Romance",
+      "disambiguation": "",
+      "country": "US",
+      "name": "My Chemical Romance",
+      "type": "Group"
+     }
+    }
+   ],
+   "title": "Three Cheers for Sweet Revenge",
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+   "release-group": {
+    "first-release-date": "2004-01-08",
+    "primary-type": "Album",
+    "artist-credit": [
+     {
+      "name": "My Chemical Romance",
+      "joinphrase": "",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+       "sort-name": "My Chemical Romance",
+       "disambiguation": "",
+       "country": "US",
+       "name": "My Chemical Romance",
+       "type": "Group"
+      }
+     }
+    ],
+    "id": "1d563513-87dc-308f-8bac-418fab4054cf",
+    "disambiguation": "",
+    "title": "Three Cheers for Sweet Revenge",
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "secondary-type-ids": [],
+    "secondary-types": []
+   },
+   "disambiguation": "",
+   "media": [
+    {
+     "position": 1,
+     "track-offset": 0,
+     "format": "CD",
+     "title": "",
+     "track-count": 13,
+     "id": "1ef9d497-9936-32f0-8f1d-e8d24b0b4a6b",
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "discs": [
+      {
+       "offset-count": 13,
+       "sectors": 178845,
+       "id": "CcIn7Q4pv122cwPiqQxlcmga9.s-",
+       "offsets": [
+        150,
+        15362,
+        25775,
+        39352,
+        52382,
+        66520,
+        81777,
+        98107,
+        102395,
+        118977,
+        131542,
+        147357,
+        161462
+       ]
+      }
+     ],
+     "tracks": [
+      {
+       "length": 202546,
+       "recording": {
+        "title": "Helena",
+        "disambiguation": "",
+        "id": "c9bc8da1-94ee-4a08-a7cb-ae3000fc721a",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "isrcs": [
+         "USRE10400656",
+         "USRE11300593",
+         "USRE11600521"
+        ],
+        "length": 204040,
+        "video": false,
+        "first-release-date": "2004-06-08"
+       },
+       "number": "1",
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US"
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "id": "563177f8-4361-4656-b77f-d6c4c7844387",
+       "position": 1,
+       "title": "Helena"
+      },
+      {
+       "length": 138000,
+       "title": "Give ’Em Hell, Kid",
+       "position": 2,
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+         }
+        }
+       ],
+       "id": "35d53321-6ca5-4784-b338-bd9c8b5b3443",
+       "recording": {
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance"
+          }
+         }
+        ],
+        "id": "be676056-65ba-43c9-848a-5c0b68d2ceff",
+        "title": "Give ’Em Hell, Kid",
+        "disambiguation": "",
+        "first-release-date": "2004-06-08",
+        "length": 138586,
+        "isrcs": [
+         "USRE10400657",
+         "USRE11600522"
+        ],
+        "video": false
+       },
+       "number": "2"
+      },
+      {
+       "length": 181000,
+       "id": "00cab8ee-ab3e-4b09-8f14-a192cdcf17fd",
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "My Chemical Romance",
+          "type": "Group",
+          "name": "My Chemical Romance"
+         }
+        }
+       ],
+       "number": "3",
+       "recording": {
+        "title": "To the End",
+        "disambiguation": "",
+        "id": "24e96a88-a9a7-4c56-ab2a-4dc4a5991608",
+        "artist-credit": [
+         {
+          "artist": {
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ],
+        "isrcs": [
+         "USRE10400658",
+         "USRE11600523"
+        ],
+        "length": 181026,
+        "video": false,
+        "first-release-date": "2004-06-08"
+       },
+       "title": "To the End",
+       "position": 3
+      },
+      {
+       "number": "4",
+       "recording": {
+        "disambiguation": "",
+        "title": "You Know What They Do to Guys Like Us in Prison",
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          }
+         }
+        ],
+        "id": "ba140a00-afe4-4cfb-bb84-c67d3b0f8f49",
+        "video": false,
+        "length": 173733,
+        "isrcs": [
+         "USRE10400559",
+         "USRE10400659",
+         "USRE11300594",
+         "USRE11600524"
+        ],
+        "first-release-date": "2004-06-08"
+       },
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "My Chemical Romance",
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+         }
+        }
+       ],
+       "id": "8a02e5fa-4a7a-4b81-80b5-43f4aeb5b227",
+       "position": 4,
+       "title": "You Know What They Do to Guys Like Us in Prison",
+       "length": 172893
+      },
+      {
+       "length": 186093,
+       "position": 5,
+       "title": "I’m Not Okay (I Promise)",
+       "number": "5",
+       "recording": {
+        "length": 188506,
+        "isrcs": [
+         "USRE10400660",
+         "USRE11300595",
+         "USRE11600525"
+        ],
+        "video": false,
+        "first-release-date": "2004-06-08",
+        "title": "I’m Not Okay (I Promise)",
+        "disambiguation": "",
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ],
+        "id": "7f2c0c19-3238-4f12-b66a-caed83dcbe31"
+       },
+       "artist-credit": [
+        {
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "country": "US",
+          "disambiguation": "",
+          "sort-name": "My Chemical Romance",
+          "type": "Group",
+          "name": "My Chemical Romance"
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "id": "f5025b25-3303-4d92-be32-a45b00b943ab"
+      },
+      {
+       "length": 203280,
+       "number": "6",
+       "recording": {
+        "video": false,
+        "isrcs": [
+         "USRE10400661",
+         "USRE10500797",
+         "USRE11600526"
+        ],
+        "length": 202771,
+        "first-release-date": "2004-06-08",
+        "disambiguation": "",
+        "title": "The Ghost of You",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance"
+          }
+         }
+        ],
+        "id": "80d26588-e7b2-4685-b0d9-0ad635e19bd8"
+       },
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "My Chemical Romance"
+         }
+        }
+       ],
+       "id": "03f444ed-5756-4bb0-8993-8479d390548d",
+       "position": 6,
+       "title": "The Ghost of You"
+      },
+      {
+       "length": 216960,
+       "position": 7,
+       "title": "The Jetset Life Is Gonna Kill You",
+       "number": "7",
+       "recording": {
+        "title": "The Jetset Life Is Gonna Kill You",
+        "disambiguation": "",
+        "id": "5d8edbf7-69c0-402b-b29a-67e67d7fac3d",
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "joinphrase": "",
+          "name": "My Chemical Romance"
+         }
+        ],
+        "isrcs": [
+         "USRE10400662",
+         "USRE11600527"
+        ],
+        "length": 217733,
+        "video": false,
+        "first-release-date": "2004-06-08"
+       },
+       "id": "43db6fc6-111f-4607-95df-e65c8cbd6113",
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "name": "My Chemical Romance",
+          "type": "Group"
+         }
+        }
+       ]
+      },
+      {
+       "number": "8",
+       "recording": {
+        "id": "f513057d-d42a-4560-9b83-b6f1a61455bb",
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance"
+          }
+         }
+        ],
+        "disambiguation": "",
+        "title": "Interlude",
+        "first-release-date": "2004-06-08",
+        "video": false,
+        "length": 57173,
+        "isrcs": [
+         "USRE10400663",
+         "USRE11600528"
+        ]
+       },
+       "id": "6e366e92-4534-4c50-872c-b49a9913a28e",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "position": 8,
+       "title": "Interlude",
+       "length": 56986
+      },
+      {
+       "id": "5e4c15a3-4d0c-45ab-956c-6794b38c718a",
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "number": "9",
+       "recording": {
+        "isrcs": [
+         "USRE10400664",
+         "USRE11600529"
+        ],
+        "length": 221093,
+        "video": false,
+        "first-release-date": "2004-06-08",
+        "title": "Thank You for the Venom",
+        "disambiguation": "",
+        "id": "2b8ec7ec-7640-4aaf-b050-60c93e784294",
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance"
+          },
+          "joinphrase": "",
+          "name": "My Chemical Romance"
+         }
+        ]
+       },
+       "title": "Thank You for the Venom",
+       "position": 9,
+       "length": 221173
+      },
+      {
+       "length": 167000,
+       "id": "c82324b9-a2e7-4dd1-829c-fdac79273374",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "sort-name": "My Chemical Romance",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "number": "10",
+       "recording": {
+        "isrcs": [
+         "USRE10400665",
+         "USRE11600530"
+        ],
+        "length": 167533,
+        "video": false,
+        "first-release-date": "2004-06-08",
+        "title": "Hang ’Em High",
+        "disambiguation": "",
+        "id": "78b7bc78-8222-4c36-a842-07e86b342503",
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ]
+       },
+       "title": "Hang ’Em High",
+       "position": 10
+      },
+      {
+       "length": 209573,
+       "position": 11,
+       "title": "It’s Not a Fashion Statement, It’s a Deathwish",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "isrcs": [
+         "USRE10400666",
+         "USRE11600531"
+        ],
+        "length": 210866,
+        "video": false,
+        "id": "e7ff15f6-bdd4-49ac-8310-475189b7e54a",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          }
+         }
+        ],
+        "title": "It’s Not a Fashion Statement, It’s a Deathwish",
+        "disambiguation": ""
+       },
+       "number": "11",
+       "id": "30aee46a-55be-4aec-9a03-c0f6e71e30a1",
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+         },
+         "name": "My Chemical Romance",
+         "joinphrase": ""
+        }
+       ]
+      },
+      {
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "country": "US",
+          "disambiguation": "",
+          "sort-name": "My Chemical Romance",
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+         }
+        }
+       ],
+       "id": "599ec8d9-7ee8-488e-b139-9e8f876f4733",
+       "number": "12",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "isrcs": [
+         "USRE10400667",
+         "USRE11600532"
+        ],
+        "length": 188066,
+        "video": false,
+        "id": "2fa14586-f809-4e7d-8db1-5c9d1418d45b",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance"
+          }
+         }
+        ],
+        "title": "Cemetery Drive",
+        "disambiguation": ""
+       },
+       "title": "Cemetery Drive",
+       "position": 12,
+       "length": 188000
+      },
+      {
+       "number": "13",
+       "recording": {
+        "disambiguation": "",
+        "title": "I Never Told You What I Do for a Living",
+        "id": "5d2523c0-a914-4a3a-ba31-991eb9a81bc9",
+        "artist-credit": [
+         {
+          "artist": {
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ],
+        "video": false,
+        "isrcs": [
+         "USRE10400668",
+         "USRE11600533"
+        ],
+        "length": 231773,
+        "first-release-date": "2004-06-08"
+       },
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "name": "My Chemical Romance",
+          "type": "Group"
+         }
+        }
+       ],
+       "id": "972bb106-66bb-439f-8163-b3c30d39b356",
+       "position": 13,
+       "title": "I Never Told You What I Do for a Living",
+       "length": 232000
+      }
+     ]
+    }
+   ],
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "release-events": [
+    {
+     "area": {
+      "iso-3166-1-codes": [
+       "XE"
+      ],
+      "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+      "type-id": null,
+      "name": "Europe",
+      "type": null,
+      "sort-name": "Europe",
+      "disambiguation": ""
+     },
+     "date": "2004-09-06"
+    }
+   ],
+   "cover-art-archive": {
+    "count": 10,
+    "artwork": true,
+    "back": true,
+    "darkened": false,
+    "front": true
+   },
+   "asin": null,
+   "id": "9f6a97b9-f543-4fe9-abca-eb45b0e43e60",
+   "status": "Official",
+   "packaging": "Jewel Case",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "barcode": "093624861522",
+   "label-info": [
+    {
+     "catalog-number": "9362-48615-2",
+     "label": {
+      "type-id": null,
+      "id": "af6d6f49-2b4d-40fe-86d4-241906772b59",
+      "label-code": 322,
+      "disambiguation": "",
+      "sort-name": "Reprise Records",
+      "type": null,
+      "name": "Reprise Records"
+     }
+    }
+   ],
+   "quality": "normal",
+   "date": "2004-09-06",
+   "country": "XE"
+  },
+  {
+   "release-events": [
+    {
+     "date": "2004",
+     "area": {
+      "type-id": null,
+      "id": "489ce91b-6658-3307-9877-795b68554c98",
+      "iso-3166-1-codes": [
+       "US"
+      ],
+      "disambiguation": "",
+      "sort-name": "United States",
+      "type": null,
+      "name": "United States"
+     }
+    }
+   ],
+   "cover-art-archive": {
+    "count": 2,
+    "artwork": true,
+    "back": false,
+    "front": true,
+    "darkened": false
+   },
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   },
+   "title": "Three Cheers For Sweet Revenge",
+   "release-group": {
+    "secondary-types": [],
+    "title": "Three Cheers for Sweet Revenge",
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "secondary-type-ids": [],
+    "disambiguation": "",
+    "id": "1d563513-87dc-308f-8bac-418fab4054cf",
+    "artist-credit": [
+     {
+      "name": "My Chemical Romance",
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "My Chemical Romance",
+       "country": "US",
+       "disambiguation": "",
+       "name": "My Chemical Romance",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+      }
+     }
+    ],
+    "first-release-date": "2004-01-08",
+    "primary-type": "Album"
+   },
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+   "disambiguation": "Repress, Arvato",
+   "media": [
+    {
+     "format": "CD",
+     "position": 1,
+     "track-offset": 0,
+     "title": "",
+     "track-count": 13,
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "id": "346efd6c-62fc-4674-bc83-444f94a5a154",
+     "discs": [
+      {
+       "offsets": [
+        150,
+        15362,
+        25775,
+        39352,
+        52382,
+        66520,
+        81777,
+        98107,
+        102395,
+        118977,
+        131542,
+        147357,
+        161462
+       ],
+       "offset-count": 13,
+       "sectors": 178845,
+       "id": "CcIn7Q4pv122cwPiqQxlcmga9.s-"
+      }
+     ],
+     "tracks": [
+      {
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "isrcs": [
+         "USRE10400656",
+         "USRE11300593",
+         "USRE11600521"
+        ],
+        "length": 204040,
+        "video": false,
+        "id": "c9bc8da1-94ee-4a08-a7cb-ae3000fc721a",
+        "artist-credit": [
+         {
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "sort-name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "name": "My Chemical Romance",
+           "type": "Group"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ],
+        "title": "Helena",
+        "disambiguation": ""
+       },
+       "number": "1",
+       "artist-credit": [
+        {
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "name": "My Chemical Romance",
+          "type": "Group"
+         },
+         "name": "My Chemical Romance",
+         "joinphrase": ""
+        }
+       ],
+       "id": "25b86ce0-a326-45b1-9fa3-ca7031a3bc95",
+       "position": 1,
+       "title": "Helena",
+       "length": 202826
+      },
+      {
+       "length": 138840,
+       "number": "2",
+       "recording": {
+        "id": "be676056-65ba-43c9-848a-5c0b68d2ceff",
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          }
+         }
+        ],
+        "disambiguation": "",
+        "title": "Give ’Em Hell, Kid",
+        "first-release-date": "2004-06-08",
+        "video": false,
+        "isrcs": [
+         "USRE10400657",
+         "USRE11600522"
+        ],
+        "length": 138586
+       },
+       "artist-credit": [
+        {
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "sort-name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "name": "My Chemical Romance",
+          "type": "Group"
+         },
+         "name": "My Chemical Romance",
+         "joinphrase": ""
+        }
+       ],
+       "id": "a019ae78-83ec-45e8-9c81-113b26e253fd",
+       "position": 2,
+       "title": "Give ’Em Hell, Kid"
+      },
+      {
+       "length": 181026,
+       "position": 3,
+       "title": "To the End",
+       "number": "3",
+       "recording": {
+        "length": 181026,
+        "isrcs": [
+         "USRE10400658",
+         "USRE11600523"
+        ],
+        "video": false,
+        "first-release-date": "2004-06-08",
+        "title": "To the End",
+        "disambiguation": "",
+        "id": "24e96a88-a9a7-4c56-ab2a-4dc4a5991608",
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ]
+       },
+       "id": "03f6ac27-f297-4725-bbc6-41190d4926d1",
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "country": "US",
+          "disambiguation": "",
+          "sort-name": "My Chemical Romance",
+          "type": "Group",
+          "name": "My Chemical Romance"
+         }
+        }
+       ]
+      },
+      {
+       "length": 173733,
+       "recording": {
+        "disambiguation": "",
+        "title": "You Know What They Do to Guys Like Us in Prison",
+        "id": "ba140a00-afe4-4cfb-bb84-c67d3b0f8f49",
+        "artist-credit": [
+         {
+          "name": "My Chemical Romance",
+          "joinphrase": "",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "name": "My Chemical Romance",
+           "type": "Group"
+          }
+         }
+        ],
+        "video": false,
+        "length": 173733,
+        "isrcs": [
+         "USRE10400559",
+         "USRE10400659",
+         "USRE11300594",
+         "USRE11600524"
+        ],
+        "first-release-date": "2004-06-08"
+       },
+       "number": "4",
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+         },
+         "joinphrase": "",
+         "name": "My Chemical Romance"
+        }
+       ],
+       "id": "7c21459b-6c83-4d5d-abe4-940247e88c2a",
+       "position": 4,
+       "title": "You Know What They Do to Guys Like Us in Prison"
+      },
+      {
+       "length": 188506,
+       "id": "516d0b3a-29dd-4c7d-a736-7e4f0cb0bc8d",
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "My Chemical Romance"
+         },
+         "name": "My Chemical Romance",
+         "joinphrase": ""
+        }
+       ],
+       "recording": {
+        "disambiguation": "",
+        "title": "I’m Not Okay (I Promise)",
+        "id": "7f2c0c19-3238-4f12-b66a-caed83dcbe31",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "video": false,
+        "length": 188506,
+        "isrcs": [
+         "USRE10400660",
+         "USRE11300595",
+         "USRE11600525"
+        ],
+        "first-release-date": "2004-06-08"
+       },
+       "number": "5",
+       "title": "I’m Not Okay (I Promise)",
+       "position": 5
+      },
+      {
+       "position": 6,
+       "title": "The Ghost of You",
+       "recording": {
+        "length": 202771,
+        "isrcs": [
+         "USRE10400661",
+         "USRE10500797",
+         "USRE11600526"
+        ],
+        "video": false,
+        "first-release-date": "2004-06-08",
+        "title": "The Ghost of You",
+        "disambiguation": "",
+        "id": "80d26588-e7b2-4685-b0d9-0ad635e19bd8",
+        "artist-credit": [
+         {
+          "artist": {
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ]
+       },
+       "number": "6",
+       "id": "31acb68b-38b6-4d2e-926c-f11f6cd78559",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "length": 203426
+      },
+      {
+       "title": "The Jetset Life Is Gonna Kill You",
+       "position": 7,
+       "artist-credit": [
+        {
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "My Chemical Romance",
+          "type": "Group",
+          "name": "My Chemical Romance"
+         },
+         "name": "My Chemical Romance",
+         "joinphrase": ""
+        }
+       ],
+       "id": "0851735d-7ef9-4548-92a0-4cbc6b66d894",
+       "number": "7",
+       "recording": {
+        "disambiguation": "",
+        "title": "The Jetset Life Is Gonna Kill You",
+        "id": "5d8edbf7-69c0-402b-b29a-67e67d7fac3d",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "sort-name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          }
+         }
+        ],
+        "video": false,
+        "isrcs": [
+         "USRE10400662",
+         "USRE11600527"
+        ],
+        "length": 217733,
+        "first-release-date": "2004-06-08"
+       },
+       "length": 217733
+      },
+      {
+       "position": 8,
+       "title": "Interlude",
+       "number": "8",
+       "recording": {
+        "disambiguation": "",
+        "title": "Interlude",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "id": "f513057d-d42a-4560-9b83-b6f1a61455bb",
+        "video": false,
+        "length": 57173,
+        "isrcs": [
+         "USRE10400663",
+         "USRE11600528"
+        ],
+        "first-release-date": "2004-06-08"
+       },
+       "id": "0161988b-a802-47e8-a1d1-437fed1eb6fb",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "length": 57173
+      },
+      {
+       "length": 221093,
+       "position": 9,
+       "title": "Thank You for the Venom",
+       "number": "9",
+       "recording": {
+        "video": false,
+        "isrcs": [
+         "USRE10400664",
+         "USRE11600529"
+        ],
+        "length": 221093,
+        "first-release-date": "2004-06-08",
+        "disambiguation": "",
+        "title": "Thank You for the Venom",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          }
+         }
+        ],
+        "id": "2b8ec7ec-7640-4aaf-b050-60c93e784294"
+       },
+       "id": "9fff16cf-b6ea-43a1-a5c5-4ee812e462a6",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "type": "Group",
+          "name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "sort-name": "My Chemical Romance",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ]
+      },
+      {
+       "length": 167533,
+       "position": 10,
+       "title": "Hang ’Em High",
+       "number": "10",
+       "recording": {
+        "title": "Hang ’Em High",
+        "disambiguation": "",
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ],
+        "id": "78b7bc78-8222-4c36-a842-07e86b342503",
+        "isrcs": [
+         "USRE10400665",
+         "USRE11600530"
+        ],
+        "length": 167533,
+        "video": false,
+        "first-release-date": "2004-06-08"
+       },
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "My Chemical Romance",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "name": "My Chemical Romance",
+          "type": "Group"
+         }
+        }
+       ],
+       "id": "36b2f8fe-a3c3-4a9e-a135-6ee57a1429b5"
+      },
+      {
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+         }
+        }
+       ],
+       "id": "622ea996-9438-4ca5-871c-b865b225d20e",
+       "number": "11",
+       "recording": {
+        "video": false,
+        "length": 210866,
+        "isrcs": [
+         "USRE10400666",
+         "USRE11600531"
+        ],
+        "first-release-date": "2004-06-08",
+        "disambiguation": "",
+        "title": "It’s Not a Fashion Statement, It’s a Deathwish",
+        "id": "e7ff15f6-bdd4-49ac-8310-475189b7e54a",
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "sort-name": "My Chemical Romance",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "name": "My Chemical Romance",
+          "joinphrase": ""
+         }
+        ]
+       },
+       "title": "It’s Not a Fashion Statement, It’s a Deathwish",
+       "position": 11,
+       "length": 210866
+      },
+      {
+       "title": "Cemetery Drive",
+       "position": 12,
+       "id": "adc11dc1-7a0c-4409-9c4c-29e4040fbdec",
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "name": "My Chemical Romance",
+         "joinphrase": ""
+        }
+       ],
+       "number": "12",
+       "recording": {
+        "first-release-date": "2004-06-08",
+        "video": false,
+        "isrcs": [
+         "USRE10400667",
+         "USRE11600532"
+        ],
+        "length": 188066,
+        "id": "2fa14586-f809-4e7d-8db1-5c9d1418d45b",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "My Chemical Romance",
+          "artist": {
+           "name": "My Chemical Romance",
+           "type": "Group",
+           "sort-name": "My Chemical Romance",
+           "country": "US",
+           "disambiguation": "",
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "disambiguation": "",
+        "title": "Cemetery Drive"
+       },
+       "length": 188066
+      },
+      {
+       "position": 13,
+       "title": "I Never Told You What I Do for a Living",
+       "number": "13",
+       "recording": {
+        "disambiguation": "",
+        "title": "I Never Told You What I Do for a Living",
+        "id": "5d2523c0-a914-4a3a-ba31-991eb9a81bc9",
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "name": "My Chemical Romance",
+           "disambiguation": "",
+           "country": "US",
+           "sort-name": "My Chemical Romance"
+          },
+          "joinphrase": "",
+          "name": "My Chemical Romance"
+         }
+        ],
+        "video": false,
+        "length": 231773,
+        "isrcs": [
+         "USRE10400668",
+         "USRE11600533"
+        ],
+        "first-release-date": "2004-06-08"
+       },
+       "id": "2b03b31a-85a9-4920-864c-0007aea3912e",
+       "artist-credit": [
+        {
+         "name": "My Chemical Romance",
+         "joinphrase": "",
+         "artist": {
+          "name": "My Chemical Romance",
+          "type": "Group",
+          "sort-name": "My Chemical Romance",
+          "country": "US",
+          "disambiguation": "",
+          "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "length": 231773
+      }
+     ]
+    }
+   ],
+   "artist-credit": [
+    {
+     "name": "My Chemical Romance",
+     "joinphrase": "",
+     "artist": {
+      "country": "US",
+      "disambiguation": "",
+      "sort-name": "My Chemical Romance",
+      "type": "Group",
+      "name": "My Chemical Romance",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+     }
+    }
+   ],
+   "date": "2004",
+   "country": "US",
+   "label-info": [
+    {
+     "label": {
+      "id": "af6d6f49-2b4d-40fe-86d4-241906772b59",
+      "label-code": 322,
+      "type-id": null,
+      "type": null,
+      "name": "Reprise Records",
+      "disambiguation": "",
+      "sort-name": "Reprise Records"
+     },
+     "catalog-number": "48615-2"
+    }
+   ],
+   "quality": "normal",
+   "packaging": "Jewel Case",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "barcode": "093624861522",
+   "asin": null,
+   "id": "78b0a3b3-73c7-4c1e-9d95-414cfa7085af",
+   "status": "Official"
+  }
+ ],
+ "offsets": [
+  150,
+  15362,
+  25775,
+  39352,
+  52382,
+  66520,
+  81777,
+  98107,
+  102395,
+  118977,
+  131542,
+  147357,
+  161462
+ ],
+ "offset-count": 13,
+ "sectors": 178845,
+ "id": "CcIn7Q4pv122cwPiqQxlcmga9.s-"
+}

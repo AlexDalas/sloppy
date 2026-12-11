@@ -1,0 +1,3 @@
+[alias]
+# Build and start the app with the quick development profile.
+fast = "run --profile fast-dev -p sloppy-app"

@@ -1,0 +1,49 @@
+[package]
+name = "sloppy-app"
+description = "Sloppy CD Organiser: rip, tag, play and send CDs to your server."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "sloppy-cd-organiser"
+path = "src/main.rs"
+
+[dependencies]
+sloppy-core-api.workspace = true
+sloppy-core.workspace = true
+sloppy-settings.workspace = true
+sloppy-ui.workspace = true
+sloppy-rip.workspace = true
+sloppy-net.workspace = true
+sloppy-sync = { workspace = true, features = ["keychain"] }
+sloppy-tools.workspace = true
+slint = { workspace = true, features = ["raw-window-handle-06"] }
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+tracing-appender.workspace = true
+anyhow.workspace = true
+souvlaki.workspace = true
+directories.workspace = true
+tokio-util.workspace = true
+webbrowser.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+raw-window-handle.workspace = true
+# The winit window, to keep its minimum size right across monitors
+# (src/window_size.rs). Tied to the pinned Slint version.
+slint = { workspace = true, features = ["unstable-winit-030"] }
+# The window's scale changes between monitors, src/window_size.rs.
+windows-sys.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+image.workspace = true
+# The screens example draws icons with the software renderer.
+slint = { workspace = true, features = ["software-renderer-path"] }
+
+[lints]
+workspace = true

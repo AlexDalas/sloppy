@@ -1,0 +1,867 @@
+cyanrip 0.9.3 (523e132)
+System device:  /dev/sr4
+Device model:   HL-DT-ST DVDRAM GP65NB60  PF00 SCSI CD-ROM
+Offset:         +6 samples
+Overread:       +1 frame
+Overread mode:  fill with silence in lead-in/lead-out
+Speed:          default (unchangeable)
+C2 errors:      supported by drive
+Paranoia level: max
+Frame retries:  10
+HDCD decoding:  disabled
+Album Art:      none
+Outputs:        flac
+Disc tracks:    16
+Tracks to rip:  all
+DiscID:         LN.RI99dGlAADaS6ZyDgwgA2fuE-
+CDDB ID:        E70EF410
+Album:          Unknown disc (LN.R)
+AccurateRip:    found
+Total time:     01:03:48.378
+
+Gaps:
+    None signalled
+
+Tracks:
+Track 1 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.3 LUFS
+    Threshold: -17.5 LUFS
+
+  Loudness range:
+    LRA:         4.1 LU
+    Threshold: -27.5 LUFS
+    LRA low:    -9.6 LUFS
+    LRA high:   -5.4 LUFS
+
+  True peak:
+    Peak:        0.9 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:20.180
+    Samples:     8848224
+    Frames:      15048
+    Pregap LSN:  none
+    Start LSN:   0
+    End LSN:     15047 (with offset: 15048)
+
+  EAC CRC32:     B7AC8CF9
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  A2C6F65D
+    Accurip v2:  678602ED (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         1
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          USJI10100001
+    creation_time:                 2026-12-07T00:29:11
+    REPLAYGAIN_TRACK_GAIN:         -10.73 dB
+    R128_TRACK_GAIN:               -1467
+    REPLAYGAIN_TRACK_RANGE:        4.13 dB
+    REPLAYGAIN_TRACK_PEAK:         1.104159
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/01.flac
+
+Track 2 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -8.3 LUFS
+    Threshold: -18.3 LUFS
+
+  Loudness range:
+    LRA:         2.1 LU
+    Threshold: -28.3 LUFS
+    LRA low:    -9.4 LUFS
+    LRA high:   -7.2 LUFS
+
+  True peak:
+    Peak:       -0.5 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:45.240
+    Samples:     12589080
+    Frames:      21410
+    Pregap LSN:  none
+    Start LSN:   15048
+    End LSN:     36457 (with offset: 36458)
+
+  EAC CRC32:     3B818348
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  FE3A29BA
+    Accurip v2:  7111176A (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         2
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          USJI10200036
+    creation_time:                 2026-12-07T00:30:48
+    REPLAYGAIN_TRACK_GAIN:         -9.72 dB
+    R128_TRACK_GAIN:               -1209
+    REPLAYGAIN_TRACK_RANGE:        2.13 dB
+    REPLAYGAIN_TRACK_PEAK:         0.947389
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/02.flac
+
+Track 3 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -9.3 LUFS
+    Threshold: -19.6 LUFS
+
+  Loudness range:
+    LRA:         9.0 LU
+    Threshold: -29.6 LUFS
+    LRA low:   -15.4 LUFS
+    LRA high:   -6.4 LUFS
+
+  True peak:
+    Peak:        1.3 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:27.240
+    Samples:     11787636
+    Frames:      20047
+    Pregap LSN:  none
+    Start LSN:   36458
+    End LSN:     56504 (with offset: 56505)
+
+  EAC CRC32:     5142C236
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  CEB16EB9
+    Accurip v2:  E485BCC6 (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         3
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          USJI10000360
+    creation_time:                 2026-12-07T00:32:31
+    REPLAYGAIN_TRACK_GAIN:         -8.69 dB
+    R128_TRACK_GAIN:               -944
+    REPLAYGAIN_TRACK_RANGE:        9.04 dB
+    REPLAYGAIN_TRACK_PEAK:         1.159130
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/03.flac
+
+Track 4 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -8.6 LUFS
+    Threshold: -18.7 LUFS
+
+  Loudness range:
+    LRA:         5.9 LU
+    Threshold: -28.7 LUFS
+    LRA low:   -12.4 LUFS
+    LRA high:   -6.5 LUFS
+
+  True peak:
+    Peak:       -0.5 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:12.180
+    Samples:     8479548
+    Frames:      14421
+    Pregap LSN:  none
+    Start LSN:   56505
+    End LSN:     70925 (with offset: 70926)
+
+  EAC CRC32:     0B062C9E
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  94FF1AE1
+    Accurip v2:  89C074CC (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         4
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          USJI10000043
+    creation_time:                 2026-12-07T00:34:03
+    REPLAYGAIN_TRACK_GAIN:         -9.43 dB
+    R128_TRACK_GAIN:               -1134
+    REPLAYGAIN_TRACK_RANGE:        5.86 dB
+    REPLAYGAIN_TRACK_PEAK:         0.945378
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/04.flac
+
+Track 5 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -9.5 LUFS
+    Threshold: -19.6 LUFS
+
+  Loudness range:
+    LRA:         5.4 LU
+    Threshold: -29.6 LUFS
+    LRA low:   -12.5 LUFS
+    LRA high:   -7.0 LUFS
+
+  True peak:
+    Peak:        0.6 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:04.240
+    Samples:     10782156
+    Frames:      18337
+    Pregap LSN:  none
+    Start LSN:   70926
+    End LSN:     89262 (with offset: 89263)
+
+  EAC CRC32:     C30C8E40
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  731D8026
+    Accurip v2:  5825A6D3 (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         5
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          DEA819800775
+    creation_time:                 2026-12-07T00:35:08
+    REPLAYGAIN_TRACK_GAIN:         -8.49 dB
+    R128_TRACK_GAIN:               -895
+    REPLAYGAIN_TRACK_RANGE:        5.42 dB
+    REPLAYGAIN_TRACK_PEAK:         1.070424
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/05.flac
+
+Track 6 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.6 LUFS
+    Threshold: -17.7 LUFS
+
+  Loudness range:
+    LRA:         6.0 LU
+    Threshold: -27.7 LUFS
+    LRA low:   -11.5 LUFS
+    LRA high:   -5.5 LUFS
+
+  True peak:
+    Peak:        1.6 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:20.180
+    Samples:     8854692
+    Frames:      15059
+    Pregap LSN:  none
+    Start LSN:   89263
+    End LSN:     104321 (with offset: 104322)
+
+  EAC CRC32:     04A1B0A1
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  8D73CCCF
+    Accurip v2:  FC87B4E8 (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         6
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          DEA819600477
+    creation_time:                 2026-12-07T00:36:29
+    REPLAYGAIN_TRACK_GAIN:         -10.36 dB
+    R128_TRACK_GAIN:               -1373
+    REPLAYGAIN_TRACK_RANGE:        5.96 dB
+    REPLAYGAIN_TRACK_PEAK:         1.202462
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/06.flac
+
+Track 7 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -9.1 LUFS
+    Threshold: -19.2 LUFS
+
+  Loudness range:
+    LRA:         7.0 LU
+    Threshold: -29.2 LUFS
+    LRA low:   -13.5 LUFS
+    LRA high:   -6.5 LUFS
+
+  True peak:
+    Peak:        0.8 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:02:56.120
+    Samples:     7784532
+    Frames:      13239
+    Pregap LSN:  none
+    Start LSN:   104322
+    End LSN:     117560 (with offset: 117561)
+
+  EAC CRC32:     DC0C9EB0
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  8FD0DF6A
+    Accurip v2:  77329AF1 (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         7
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          USJI10100144
+    creation_time:                 2026-12-07T00:37:32
+    REPLAYGAIN_TRACK_GAIN:         -8.88 dB
+    R128_TRACK_GAIN:               -994
+    REPLAYGAIN_TRACK_RANGE:        7.03 dB
+    REPLAYGAIN_TRACK_PEAK:         1.102605
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/07.flac
+
+Track 8 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:         -10.7 LUFS
+    Threshold: -21.2 LUFS
+
+  Loudness range:
+    LRA:         9.4 LU
+    Threshold: -31.2 LUFS
+    LRA low:   -17.2 LUFS
+    LRA high:   -7.8 LUFS
+
+  True peak:
+    Peak:        1.6 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:53.240
+    Samples:     12948936
+    Frames:      22022
+    Pregap LSN:  none
+    Start LSN:   117561
+    End LSN:     139582 (with offset: 139583)
+
+  EAC CRC32:     6DA3EB0B
+  Accurip:       disc found in database (max confidence: 21)
+    Accurip v1:  FFB7B3DE
+    Accurip v2:  718F28F1 (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         8
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          USJI10100234
+    creation_time:                 2026-12-07T00:38:27
+    REPLAYGAIN_TRACK_GAIN:         -7.32 dB
+    R128_TRACK_GAIN:               -593
+    REPLAYGAIN_TRACK_RANGE:        9.38 dB
+    REPLAYGAIN_TRACK_PEAK:         1.202071
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/08.flac
+
+Track 9 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:         -10.7 LUFS
+    Threshold: -20.7 LUFS
+
+  Loudness range:
+    LRA:         5.3 LU
+    Threshold: -30.7 LUFS
+    LRA low:   -13.8 LUFS
+    LRA high:   -8.5 LUFS
+
+  True peak:
+    Peak:        1.8 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:30.180
+    Samples:     9285696
+    Frames:      15792
+    Pregap LSN:  none
+    Start LSN:   139583
+    End LSN:     155374 (with offset: 155375)
+
+  EAC CRC32:     7A78721A
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  6DAD359C
+    Accurip v2:  3A77BCA8 (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         9
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          DEA819700002
+    creation_time:                 2026-12-07T00:39:57
+    REPLAYGAIN_TRACK_GAIN:         -7.33 dB
+    R128_TRACK_GAIN:               -595
+    REPLAYGAIN_TRACK_RANGE:        5.30 dB
+    REPLAYGAIN_TRACK_PEAK:         1.233145
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/09.flac
+
+Track 10 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -9.9 LUFS
+    Threshold: -20.0 LUFS
+
+  Loudness range:
+    LRA:         4.9 LU
+    Threshold: -29.9 LUFS
+    LRA low:   -13.0 LUFS
+    LRA high:   -8.2 LUFS
+
+  True peak:
+    Peak:       -0.3 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:59.180
+    Samples:     10546956
+    Frames:      17937
+    Pregap LSN:  none
+    Start LSN:   155375
+    End LSN:     173311 (with offset: 173312)
+
+  EAC CRC32:     96CDD140
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  EBB00537
+    Accurip v2:  16BCAC1A (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         10
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          DEA819800194
+    creation_time:                 2026-12-07T00:41:00
+    REPLAYGAIN_TRACK_GAIN:         -8.10 dB
+    R128_TRACK_GAIN:               -794
+    REPLAYGAIN_TRACK_RANGE:        4.89 dB
+    REPLAYGAIN_TRACK_PEAK:         0.963829
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/10.flac
+
+Track 11 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -9.0 LUFS
+    Threshold: -19.2 LUFS
+
+  Loudness range:
+    LRA:         6.4 LU
+    Threshold: -29.2 LUFS
+    LRA low:   -13.4 LUFS
+    LRA high:   -6.9 LUFS
+
+  True peak:
+    Peak:        0.4 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:08.180
+    Samples:     8306676
+    Frames:      14127
+    Pregap LSN:  none
+    Start LSN:   173312
+    End LSN:     187438 (with offset: 187439)
+
+  EAC CRC32:     A1FB87F7
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  B2DF9D66
+    Accurip v2:  3176CE64 (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         11
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          USJI10000170
+    creation_time:                 2026-12-07T00:42:10
+    REPLAYGAIN_TRACK_GAIN:         -8.96 dB
+    R128_TRACK_GAIN:               -1014
+    REPLAYGAIN_TRACK_RANGE:        6.44 dB
+    REPLAYGAIN_TRACK_PEAK:         1.046753
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/11.flac
+
+Track 12 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:         -10.5 LUFS
+    Threshold: -20.6 LUFS
+
+  Loudness range:
+    LRA:         5.3 LU
+    Threshold: -30.6 LUFS
+    LRA low:   -13.4 LUFS
+    LRA high:   -8.2 LUFS
+
+  True peak:
+    Peak:        1.1 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:32.240
+    Samples:     12002256
+    Frames:      20412
+    Pregap LSN:  none
+    Start LSN:   187439
+    End LSN:     207850 (with offset: 207851)
+
+  EAC CRC32:     01887866
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  A77C3DEE
+    Accurip v2:  3A93741A (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         12
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          USSM19901307
+    creation_time:                 2026-12-07T00:43:04
+    REPLAYGAIN_TRACK_GAIN:         -7.53 dB
+    R128_TRACK_GAIN:               -647
+    REPLAYGAIN_TRACK_RANGE:        5.27 dB
+    REPLAYGAIN_TRACK_PEAK:         1.139173
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/12.flac
+
+Track 13 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.9 LUFS
+    Threshold: -17.9 LUFS
+
+  Loudness range:
+    LRA:         4.0 LU
+    Threshold: -27.9 LUFS
+    LRA low:   -10.4 LUFS
+    LRA high:   -6.4 LUFS
+
+  True peak:
+    Peak:        1.3 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:38.180
+    Samples:     9647904
+    Frames:      16408
+    Pregap LSN:  none
+    Start LSN:   207851
+    End LSN:     224258 (with offset: 224259)
+
+  EAC CRC32:     73590E36
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  925473ED
+    Accurip v2:  FEBB79AC (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         13
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          USJI10500606
+    creation_time:                 2026-12-07T00:44:22
+    REPLAYGAIN_TRACK_GAIN:         -10.15 dB
+    R128_TRACK_GAIN:               -1318
+    REPLAYGAIN_TRACK_RANGE:        3.98 dB
+    REPLAYGAIN_TRACK_PEAK:         1.155089
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/13.flac
+
+Track 14 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -9.9 LUFS
+    Threshold: -20.1 LUFS
+
+  Loudness range:
+    LRA:         7.2 LU
+    Threshold: -30.1 LUFS
+    LRA low:   -15.6 LUFS
+    LRA high:   -8.5 LUFS
+
+  True peak:
+    Peak:        0.8 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:39.240
+    Samples:     12316836
+    Frames:      20947
+    Pregap LSN:  none
+    Start LSN:   224259
+    End LSN:     245205 (with offset: 245206)
+
+  EAC CRC32:     06DA3C87
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  B3EDC715
+    Accurip v2:  0FABAB31 (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         14
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          USJI10500605
+    creation_time:                 2026-12-07T00:45:23
+    REPLAYGAIN_TRACK_GAIN:         -8.07 dB
+    R128_TRACK_GAIN:               -787
+    REPLAYGAIN_TRACK_RANGE:        7.17 dB
+    REPLAYGAIN_TRACK_PEAK:         1.092992
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/14.flac
+
+Track 15 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:         -10.1 LUFS
+    Threshold: -20.4 LUFS
+
+  Loudness range:
+    LRA:         9.5 LU
+    Threshold: -30.3 LUFS
+    LRA low:   -16.3 LUFS
+    LRA high:   -6.8 LUFS
+
+  True peak:
+    Peak:        1.2 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:27.240
+    Samples:     11785284
+    Frames:      20043
+    Pregap LSN:  none
+    Start LSN:   245206
+    End LSN:     265248 (with offset: 265249)
+
+  EAC CRC32:     F03FC25B
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  AD6C1C1D
+    Accurip v2:  0B6F4DD0 (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         15
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          USJI10000370
+    creation_time:                 2026-12-07T00:46:41
+    REPLAYGAIN_TRACK_GAIN:         -7.87 dB
+    R128_TRACK_GAIN:               -734
+    REPLAYGAIN_TRACK_RANGE:        9.48 dB
+    REPLAYGAIN_TRACK_PEAK:         1.154733
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/15.flac
+
+Track 16 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:         -11.0 LUFS
+    Threshold: -21.4 LUFS
+
+  Loudness range:
+    LRA:         8.9 LU
+    Threshold: -31.4 LUFS
+    LRA low:   -17.4 LUFS
+    LRA high:   -8.5 LUFS
+
+  True peak:
+    Peak:        2.3 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:52.240
+    Samples:     12877788
+    Frames:      21901
+    Pregap LSN:  none
+    Start LSN:   265249
+    End LSN:     287149
+    Appended:    1 frames of silence
+
+  EAC CRC32:     0D874EAF
+  Accurip:       disc found in database (max confidence: 22)
+    Accurip v1:  DEE31505
+    Accurip v2:  5A8486FA (accurately ripped, confidence 2)
+
+  Metadata:
+    track:                         16
+    tracktotal:                    16
+    discid:                        LN.RI99dGlAADaS6ZyDgwgA2fuE-
+    cddb:                          E70EF410
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (LN.R)
+    title:                         Unknown track
+    isrc:                          USJI10100397
+    creation_time:                 2026-12-07T00:47:54
+    REPLAYGAIN_TRACK_GAIN:         -7.02 dB
+    R128_TRACK_GAIN:               -518
+    REPLAYGAIN_TRACK_RANGE:        8.94 dB
+    REPLAYGAIN_TRACK_PEAK:         1.296747
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/16.flac
+
+Album Loudness Summary:
+
+  Integrated loudness:
+    I:          -9.2 LUFS
+    Threshold: -19.4 LUFS
+
+  Loudness range:
+    LRA:         7.5 LU
+    Threshold: -29.5 LUFS
+    LRA low:   -14.1 LUFS
+    LRA high:   -6.6 LUFS
+
+  True peak:
+    Peak:        2.3 dBFS
+
+Tracks ripped accurately: 16/16
+
+Paranoia status counts:
+  READ:          23360
+  VERIFY:        1587
+  OVERLAP:       474
+
+Ripping errors: 0
+Ripping finished at 2026-12-07T00:49:14
+Log FUN512: _vQ1ldwU0uz9_HuXDTt6FcyaNo9hsc44hfV5T1py6gJmgtKktd_F3kruP1LC119I8BjEnpL0_kcRPLshXFGvbw

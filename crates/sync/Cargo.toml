@@ -1,0 +1,28 @@
+[package]
+name = "sloppy-sync"
+description = "Uploader trait and rclone runner (SMB, SFTP), previews, progress."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+sloppy-tools.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+tempfile.workspace = true
+keyring = { workspace = true, optional = true }
+
+[features]
+# The OS keychain (off for crates that only need the settings types).
+keychain = ["dep:keyring"]
+
+[dev-dependencies]
+toml.workspace = true
+
+[lints]
+workspace = true

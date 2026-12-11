@@ -1,0 +1,457 @@
+// Small widgets built on Theme tokens only.
+
+import { Theme } from "theme.slint";
+
+export component Label inherits Text {
+    color: Theme.text;
+    font-size: Theme.font-body;
+    wrap: word-wrap;
+}
+
+// A clear edge and fill around a text box (`FieldFrame { LineEdit { … } }`):
+// the Fluent style's own box is too faint on the light theme.
+export component FieldFrame inherits Rectangle {
+    background: Theme.field-bg;
+    border-width: Theme.border-width;
+    border-color: Theme.field-border;
+    border-radius: Theme.radius-s;
+    HorizontalLayout {
+        @children
+    }
+}
+
+export component Heading inherits Text {
+    color: Theme.text;
+    font-size: Theme.font-title;
+    font-weight: Theme.weight-bold;
+    accessible-role: text;
+}
+
+// Makes the element it sits in reachable with Tab and pressable with Enter
+// or Space, and draws the focus ring around it. Put it last inside a
+// clickable Rectangle (it fills its parent); `activated` is the click.
+export component KeyFocus inherits FocusScope {
+    in property <length> radius: Theme.radius-m;
+    // Draw the ring this far inside the edge (cards whose border already
+    // marks the chosen one: both rings then show).
+    in property <length> inset: 0;
+    callback activated();
+    focus-on-click: false;
+    key-pressed(event) => {
+        if (event.text == " " || event.text == "\n") {
+            root.activated();
+            return accept;
+        }
+        reject
+    }
+    Rectangle {
+        x: root.inset;
+        y: root.inset;
+        width: root.width - 2 * root.inset;
+        height: root.height - 2 * root.inset;
+        border-width: root.has-focus ? Theme.focus-width : 0;
+        border-color: Theme.focus-ring;
+        border-radius: max(0, root.radius - root.inset);
+    }
+}
+
+// A clickable button. `primary` gives the accent style used for the one main
+// action on a screen.
+export component Button inherits Rectangle {
+    in property <string> text;
+    in property <bool> primary;
+    in property <bool> enabled: true;
+    callback clicked();
+
+    min-height: Theme.button-height;
+    min-width: Theme.button-min-width;
+    horizontal-stretch: 0;
+    border-radius: Theme.radius-m;
+    border-width: fs.has-focus ? Theme.focus-width : Theme.border-width;
+    border-color: fs.has-focus ? Theme.focus-ring : (primary ? transparent : Theme.border);
+    background: !enabled ? Theme.surface
+        : primary ? (ta.has-hover ? Theme.accent-hover : Theme.accent)
+        : (ta.has-hover ? Theme.surface-raised : Theme.surface);
+    opacity: enabled ? 1 : 0.5;
+
+    accessible-role: button;
+    accessible-label: text;
+    accessible-enabled: enabled;
+    accessible-action-default => { if (enabled) { root.clicked(); } }
+
+    ta := TouchArea {
+        enabled: root.enabled;
+        mouse-cursor: pointer;
+        clicked => { fs.focus(); root.clicked(); }
+    }
+    fs := FocusScope {
+        enabled: root.enabled;
+        // One click acts; the click handler above moves focus itself.
+        focus-on-click: false;
+        key-pressed(event) => {
+            if (event.text == " " || event.text == "\n") {
+                root.clicked();
+                return accept;
+            }
+            reject
+        }
+    }
+    HorizontalLayout {
+        padding-left: Theme.space-m;
+        padding-right: Theme.space-m;
+        Text {
+            text: root.text;
+            color: root.primary && root.enabled ? Theme.on-accent : Theme.text;
+            font-size: Theme.font-body;
+            font-weight: root.primary ? Theme.weight-bold : Theme.weight-normal;
+            horizontal-alignment: center;
+            vertical-alignment: center;
+        }
+    }
+}
+
+// A sidebar entry: an icon and its name. With the sidebar collapsed only
+// the icon shows; `hovered` tells the window where to put the name.
+export component NavItem inherits Rectangle {
+    in property <string> text;
+    in property <string> icon;
+    in property <bool> selected;
+    in property <bool> collapsed;
+    // A quieter look (the collapse button).
+    in property <bool> muted;
+    callback clicked();
+    // The pointer came or went; `y` is the item's middle in the window.
+    callback hovered(bool, length);
+
+    height: Theme.nav-item-height;
+    border-radius: Theme.radius-m;
+    background: selected || ta.has-hover ? Theme.surface-raised : transparent;
+    border-width: fs.has-focus ? Theme.focus-width : 0;
+    border-color: Theme.focus-ring;
+    clip: true;
+
+    accessible-role: button;
+    accessible-label: text;
+    accessible-item-selected: selected;
+    accessible-action-default => { root.clicked(); }
+
+    ta := TouchArea {
+        mouse-cursor: pointer;
+        clicked => { root.clicked(); }
+        changed has-hover => {
+            root.hovered(self.has-hover, root.absolute-position.y + root.height / 2);
+        }
+    }
+    fs := FocusScope {
+        focus-on-click: false;
+        key-pressed(event) => {
+            if (event.text == " " || event.text == "\n") {
+                root.clicked();
+                return accept;
+            }
+            reject
+        }
+    }
+    // Selection marker
+    Rectangle {
+        x: 0;
+        width: Theme.space-xs;
+        height: parent.height - 2 * Theme.space-s;
+        border-radius: Theme.radius-s;
+        background: root.selected ? Theme.accent : transparent;
+    }
+    // The icon stays put while the sidebar opens and closes.
+    Path {
+        x: (Theme.sidebar-collapsed-width - 2 * Theme.space-s - Theme.icon-size) / 2;
+        width: Theme.icon-size;
+        height: Theme.icon-size;
+        viewbox-width: 24;
+        viewbox-height: 24;
+        commands: root.icon;
+        fill: root.selected ? Theme.accent : (root.muted ? Theme.text-muted : Theme.text);
+        stroke-width: 0;
+        accessible-role: none;
+    }
+    Text {
+        x: Theme.sidebar-collapsed-width - 2 * Theme.space-s + Theme.space-xs;
+        width: max(0px, parent.width - self.x - Theme.space-s);
+        text: root.text;
+        color: root.muted ? Theme.text-muted : Theme.text;
+        font-size: Theme.font-body;
+        font-weight: root.selected ? Theme.weight-bold : Theme.weight-normal;
+        vertical-alignment: center;
+        overflow: elide;
+        opacity: root.collapsed ? 0 : 1;
+        animate opacity { duration: Theme.pop-animation; }
+        accessible-role: none;
+    }
+}
+
+// A row of mutually exclusive choices (used for the theme picker).
+export component ChoiceButton inherits Button {
+    in property <bool> chosen;
+    primary: chosen;
+    accessible-checkable: true;
+    accessible-checked: chosen;
+}
+
+// A horizontal bar showing `value` (0 to 1) that the user can click or drag.
+// While dragging it shows the drag position; `dragged` reports it as it
+// moves and `released` when the button is let go.
+export component SeekBar inherits Rectangle {
+    in property <float> value;
+    in property <string> label;
+    // How far an arrow key moves it.
+    in property <float> step: 0.05;
+    callback dragged(float);
+    callback released(float);
+    // A key or a screen reader moved it: as a click there.
+    function moved-to(v: float) {
+        root.dragged(clamp(v, 0, 1));
+        root.released(clamp(v, 0, 1));
+    }
+
+    property <float> drag-value: self.width > 0 ? clamp(ta.mouse-x / self.width, 0, 1) : 0;
+    property <float> shown: ta.pressed ? drag-value : clamp(value, 0, 1);
+
+    height: Theme.seek-bar-height;
+    accessible-role: slider;
+    accessible-label: label;
+    accessible-value: round(shown * 100) + "%";
+    accessible-action-increment => { root.moved-to(root.value + root.step); }
+    accessible-action-decrement => { root.moved-to(root.value - root.step); }
+
+    Rectangle {
+        y: (parent.height - Theme.seek-track-height) / 2;
+        height: Theme.seek-track-height;
+        border-radius: Theme.seek-track-height / 2;
+        background: Theme.border;
+    }
+    Rectangle {
+        x: 0;
+        y: (parent.height - Theme.seek-track-height) / 2;
+        width: parent.width * root.shown;
+        height: Theme.seek-track-height;
+        border-radius: Theme.seek-track-height / 2;
+        background: Theme.accent;
+    }
+    Rectangle {
+        x: parent.width * root.shown - Theme.seek-handle-size / 2;
+        y: (parent.height - Theme.seek-handle-size) / 2;
+        width: Theme.seek-handle-size;
+        height: Theme.seek-handle-size;
+        border-radius: Theme.seek-handle-size / 2;
+        background: ta.has-hover || ta.pressed ? Theme.accent-hover : Theme.accent;
+    }
+    ta := TouchArea {
+        mouse-cursor: pointer;
+        moved => {
+            if (self.pressed) {
+                root.dragged(root.drag-value);
+            }
+        }
+        pointer-event(e) => {
+            if (e.kind == PointerEventKind.down) {
+                root.dragged(root.drag-value);
+            }
+            if (e.kind == PointerEventKind.up) {
+                root.released(root.drag-value);
+            }
+        }
+    }
+    // Left and right arrows (Home and End: start and end).
+    fs := FocusScope {
+        focus-on-click: false;
+        key-pressed(event) => {
+            if (event.text == Key.RightArrow || event.text == Key.UpArrow) {
+                root.moved-to(root.value + root.step);
+                return accept;
+            }
+            if (event.text == Key.LeftArrow || event.text == Key.DownArrow) {
+                root.moved-to(root.value - root.step);
+                return accept;
+            }
+            if (event.text == Key.Home) {
+                root.moved-to(0);
+                return accept;
+            }
+            if (event.text == Key.End) {
+                root.moved-to(1);
+                return accept;
+            }
+            reject
+        }
+    }
+    Rectangle {
+        y: -Theme.focus-width;
+        height: parent.height + 2 * Theme.focus-width;
+        x: -Theme.focus-width;
+        width: parent.width + 2 * Theme.focus-width;
+        border-width: fs.has-focus ? Theme.focus-width : 0;
+        border-color: Theme.focus-ring;
+        border-radius: Theme.radius-s;
+    }
+}
+
+// Icon shapes (24 x 24 view box). From Google's Material Icons, Apache
+// License 2.0 (see crates/ui/ui/icons-licence.md).
+export global Icons {
+    out property <string> play: "M8 5v14l11-7z";
+    out property <string> pause: "M6 19h4V5H6v14zm8-14v14h4V5h-4z";
+    out property <string> previous: "M6 6h2v12H6zm3.5 6l8.5 6V6z";
+    out property <string> next: "M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z";
+    out property <string> shuffle: "M10.59 9.17L5.41 4 4 5.41l5.17 5.17 1.42-1.41zM14.5 4l2.04 2.04L4 18.59 5.41 20 17.96 7.46 20 9.5V4h-5.5zm.33 9.41l-1.41 1.41 3.13 3.13L14.5 20H20v-5.5l-2.04 2.04-3.13-3.13z";
+    out property <string> repeat: "M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z";
+    out property <string> repeat-one: "M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4zm-4-2V9h-1l-2 1v1h1.5v4H13z";
+    out property <string> volume: "M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z";
+    out property <string> volume-low: "M18.5 12c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM5 9v6h4l5 5V4L9 9H5z";
+    out property <string> volume-off: "M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z";
+    out property <string> fullscreen: "M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z";
+    out property <string> fullscreen-exit: "M5 16h3v3h2v-5H5v2zm3-8H5v2h5V5H8v3zm6 11h2v-3h3v-2h-5v5zm2-11V5h-2v5h5V8h-3z";
+    // "notes": lines of text, for a song's lyrics.
+    out property <string> lyrics: "M3 18h12v-2H3v2zM3 6v2h18V6H3zm0 7h18v-2H3v2z";
+    out property <string> edit: "M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z";
+    out property <string> back: "M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z";
+    out property <string> expand: "M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z";
+    out property <string> collapse: "M12 8l-6 6 1.41 1.41L12 10.83l4.59 4.58L18 14z";
+    out property <string> music: "M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z";
+    out property <string> upload: "M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z";
+    out property <string> settings: "M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z";
+    // Sidebar: close (« ) and open (» ).
+    out property <string> sidebar-close: "M18.41 16.59L13.82 12l4.59-4.59L17 6l-6 6 6 6zM6 6h2v12H6z";
+    out property <string> sidebar-open: "M5.59 7.41L10.18 12l-4.59 4.59L7 18l6-6-6-6zM16 6h2v12h-2z";
+    out property <string> refresh: "M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z";
+    out property <string> eject: "M5 17h14v2H5zm7-12L5.33 15h13.34z";
+    // Bringing music from the server; all there; the server failed.
+    out property <string> cloud-download: "M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z";
+    out property <string> cloud-done: "M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM10 17l-3.5-3.5 1.41-1.41L10 14.17 15.18 9l1.41 1.41L10 17z";
+    out property <string> cloud-off: "M19.35 10.04C18.67 6.59 15.64 4 12 4c-1.48 0-2.85.43-4.01 1.17l1.46 1.46C10.21 6.23 11.08 6 12 6c3.04 0 5.5 2.46 5.5 5.5v.5H19c1.66 0 3 1.34 3 3 0 1.13-.64 2.11-1.56 2.62l1.45 1.45C23.16 18.16 24 16.68 24 15c0-2.64-2.05-4.78-4.65-4.96zM3 5.27l2.75 2.74C2.56 8.15 0 10.77 0 14c0 3.31 2.69 6 6 6h11.73l2 2L21 20.73 4.27 4 3 5.27zM7.73 10l8 8H6c-2.21 0-4-1.79-4-4s1.79-4 4-4h1.73z";
+    // "album": a CD, for choosing which album or release a disc is.
+    out property <string> disc: "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 14.5c-2.49 0-4.5-2.01-4.5-4.5S9.51 7.5 12 7.5s4.5 2.01 4.5 4.5-2.01 4.5-4.5 4.5zm0-5.5c-.55 0-1 .45-1 1s.45 1 1 1 1-.45 1-1-.45-1-1-1z";
+}
+
+// A round button showing one icon. `label` is what screen readers say and
+// what the tooltip shows when the pointer rests on it.
+// `active` marks a mode that is on (shuffle, repeat); `primary` is the big
+// play/pause button.
+export component IconButton inherits Rectangle {
+    in property <string> icon;
+    in property <string> label;
+    in property <bool> active;
+    in property <bool> primary;
+    in property <bool> enabled: true;
+    // Inside list rows.
+    in property <bool> small;
+    callback clicked();
+
+    width: primary ? Theme.icon-button-large : small ? Theme.icon-button-small : Theme.icon-button-size;
+    height: self.width;
+    border-radius: self.width / 2;
+    background: primary ? (!enabled ? Theme.surface-raised : ta.has-hover ? Theme.accent-hover : Theme.accent)
+        : (enabled && ta.has-hover ? Theme.surface-raised : transparent);
+    border-width: fs.has-focus ? Theme.focus-width : 0;
+    border-color: Theme.focus-ring;
+    opacity: enabled ? 1 : 0.4;
+
+    accessible-role: button;
+    accessible-label: label;
+    accessible-enabled: enabled;
+    accessible-checkable: !primary;
+    accessible-checked: active;
+    accessible-action-default => { if (enabled) { root.clicked(); } }
+
+    Path {
+        width: root.small ? Theme.icon-size-small : Theme.icon-size;
+        height: self.width;
+        viewbox-width: 24;
+        viewbox-height: 24;
+        commands: root.icon;
+        fill: root.primary && root.enabled ? Theme.on-accent : (root.active ? Theme.accent : Theme.text);
+        stroke-width: 0;
+    }
+    // A dot under an active mode, so "on" does not rely on colour alone.
+    if root.active && !root.primary: Rectangle {
+        y: parent.height - Theme.space-s;
+        width: Theme.space-xs;
+        height: Theme.space-xs;
+        border-radius: Theme.space-xs / 2;
+        background: Theme.accent;
+    }
+    ta := TouchArea {
+        enabled: root.enabled;
+        mouse-cursor: pointer;
+        clicked => { fs.focus(); root.clicked(); }
+    }
+    fs := FocusScope {
+        enabled: root.enabled;
+        focus-on-click: false;
+        key-pressed(event) => {
+            if (event.text == " " || event.text == "\n") {
+                root.clicked();
+                return accept;
+            }
+            reject
+        }
+    }
+    // Slint's own tooltip (it follows the system's light or dark look).
+    // Last, so it is on top: it sees the pointer and passes it on.
+    // Text put into `@markdown` with \{} stays plain, so names with * or _
+    // show as they are. (Custom content would be sized from Slint's frame,
+    // not from the content: an empty box.)
+    Tooltip { text: @markdown("\{root.label}"); }
+}
+
+// A small button for actions inside list rows ("Lyrics", "Edit").
+export component SmallButton inherits Rectangle {
+    in property <string> text;
+    in property <string> label: text;
+    callback clicked();
+    height: Theme.small-button-height;
+    min-width: Theme.small-button-min-width;
+    border-radius: Theme.radius-s;
+    border-width: Theme.border-width;
+    border-color: Theme.border;
+    background: ta.has-hover ? Theme.surface-raised : Theme.surface;
+    accessible-role: button;
+    accessible-label: label;
+    accessible-action-default => { root.clicked(); }
+    ta := TouchArea {
+        mouse-cursor: pointer;
+        clicked => { root.clicked(); }
+    }
+    HorizontalLayout {
+        padding-left: Theme.space-s;
+        padding-right: Theme.space-s;
+        Text {
+            text: root.text;
+            color: Theme.text;
+            font-size: Theme.font-small;
+            horizontal-alignment: center;
+            vertical-alignment: center;
+        }
+    }
+    KeyFocus {
+        radius: Theme.radius-s;
+        activated => { root.clicked(); }
+    }
+}
+
+// A turning three-quarter ring: something is being looked up.
+export component Spinner inherits Rectangle {
+    width: Theme.spinner-size;
+    height: Theme.spinner-size;
+    accessible-role: none;
+    Path {
+        width: parent.width;
+        height: parent.height;
+        viewbox-width: 24;
+        viewbox-height: 24;
+        commands: "M12 3 A9 9 0 1 1 3 12";
+        stroke: Theme.accent;
+        stroke-width: Theme.spinner-stroke;
+        fill: transparent;
+        transform-origin: { x: self.width / 2, y: self.height / 2 };
+        transform-rotation: Math.mod(animation-tick() / Theme.spinner-turn, 1) * 360deg;
+        accessible-role: none;
+    }
+}

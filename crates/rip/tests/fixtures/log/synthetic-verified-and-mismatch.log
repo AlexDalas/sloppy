@@ -1,0 +1,114 @@
+cyanrip 0.9.3 (523e132)
+System device:  /dev/sr0
+Device model:   HL-DT-ST BD-RE BP60NB10   1.00 SCSI CD-ROM
+Offset:         +6 samples
+Overread:       +0 frames
+Overread mode:  fill with silence in lead-in/lead-out
+Speed:          default (unchangeable)
+C2 errors:      supported by drive
+Paranoia level: max
+Frame retries:  10
+HDCD decoding:  disabled
+Album Art:      none
+Outputs:        flac
+Disc tracks:    3
+Tracks to rip:  all
+DiscID:         abcDEFghiJKLmnoPQRstuVWXyz0-
+CDDB ID:        1a0b2c03
+Disc MCN:       0724384260729
+AccurateRip:    found
+Total time:     00:10:00.000
+
+Gaps:
+    None signalled
+
+Tracks:
+Track 1 ripped and encoded successfully!
+Summary:
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:20.000
+    Samples:     8820000
+    Frames:      15000
+    Pregap LSN:  none
+    Start LSN:   0
+    End LSN:     14999
+
+  EAC CRC32:     1A2B3C4D
+  Accurip:       disc found in database (max confidence: 25)
+    Accurip v1:  0BADF00D (accurately ripped, confidence 12)
+    Accurip v2:  DEADBEEF (accurately ripped, confidence 25)
+
+  Metadata:
+    track:      1
+    tracktotal: 3
+    discid:     abcDEFghiJKLmnoPQRstuVWXyz0-
+    isrc:       GBAYE0000351
+
+  File(s):
+    disc/01.flac
+
+Track 2 ripped and encoded successfully!
+Summary:
+
+  Preemphasis:   present (TOC) (deemphasis applied)
+
+  Properties:
+    Duration:    00:03:20.000
+    Samples:     8820000
+    Frames:      15000
+    Pregap LSN:  none
+    Start LSN:   15000
+    End LSN:     29999
+
+  EAC CRC32:     00C0FFEE (after 3 rips)
+  Accurip:       disc found in database (max confidence: 25)
+    Accurip v1:  11111111 (not found, either a new pressing, or bad rip)
+    Accurip v2:  22222222 (not found, either a new pressing, or bad rip)
+    Accurip 450: 33333333 (matches Accurip DB, confidence 20, track is partially accurately ripped)
+
+  Metadata:
+    track:      2
+    isrc:       000000000000
+
+  File(s):
+    disc/02.flac
+
+Track 3 ripped and encoded successfully!
+Summary:
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:20.000
+    Samples:     8820000
+    Frames:      15000
+    Pregap LSN:  29900 (duration: 00:00:01.000)
+    Start LSN:   30000
+    End LSN:     44999
+
+  EAC CRC32:     44444444
+  Accurip:       disc found in database (max confidence: 25)
+    Accurip v1:  55555555 (not found, either a new pressing, or bad rip)
+    Accurip v2:  66666666 (not found, either a new pressing, or bad rip)
+    Accurip 450: 77777777 (not found)
+
+  Metadata:
+    track:      3
+
+  File(s):
+    disc/03.flac
+
+Tracks ripped accurately: 1/3
+Tracks ripped partially accurately: 1/2
+
+Paranoia status counts:
+  READ:          45000
+  VERIFY:        44000
+  FIXUP_EDGE:    12
+
+Ripping errors: 2
+Ripping finished at 2026-12-06T19:00:00
+Log FUN512: notARealHash

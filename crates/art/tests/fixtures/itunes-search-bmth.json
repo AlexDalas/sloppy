@@ -1,0 +1,10 @@
+
+
+
+{
+ "resultCount":1,
+ "results": [
+{"wrapperType":"collection", "collectionType":"Album", "artistId":121043936, "collectionId":1814668286, "amgArtistId":831398, "artistName":"Bring Me The Horizon", "collectionName":"POST HUMAN: SURVIVAL HORROR", "collectionCensoredName":"POST HUMAN: SURVIVAL HORROR", "artistViewUrl":"https://music.apple.com/au/artist/bring-me-the-horizon/121043936?uo=4", "collectionViewUrl":"https://music.apple.com/au/album/post-human-survival-horror/1814668286?uo=4", "artworkUrl60":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/e9/51/6de951c4-fddb-52f0-fb25-84f21a86b778/196873186061.jpg/60x60bb.jpg", "artworkUrl100":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/e9/51/6de951c4-fddb-52f0-fb25-84f21a86b778/196873186061.jpg/100x100bb.jpg", "collectionPrice":9.99, "collectionExplicitness":"cleaned", "contentAdvisoryRating":"Clean", "trackCount":9, "copyright":"℗ 2020 Sony Music Entertainment UK Limited", "country":"AUS", "currency":"AUD", "releaseDate":"2020-10-29T07:00:00Z", "primaryGenreName":"Rock"}]
+}
+
+

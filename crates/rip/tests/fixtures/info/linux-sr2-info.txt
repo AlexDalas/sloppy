@@ -1,0 +1,585 @@
+Checking /dev/sr2 for cdrom...
+		CDROM sensed: HL-DT-ST BD-RE BP60NB10   1.00 SCSI CD-ROM
+
+
+Opening drive...
+MusicBrainz URL:
+https://musicbrainz.org/cdtoc/attach?toc=1+21+333604+151+17250+32775+49243+67097+83606+102150+117445+132940+148410+164906+182696+197500+211507+231845+245388+263111+277069+290536+304540+319933&tracks=21&id=MPhWXYM03Ja6EnKkIBreI1IRUj4-
+Release ID unavailable, cannot search Cover Art DB!
+Unable to get AccuRIP DB data: missing entry!
+Log(s) will be written to:
+    Unknown disc (MPHW) [FLAC]/Unknown disc (MPHW).log
+CUE files will be written to:
+    Unknown disc (MPHW) [FLAC]/Unknown disc (MPHW).cue
+cyanrip 0.9.3 (523e132)
+System device:  /dev/sr2
+Device model:   HL-DT-ST BD-RE BP60NB10   1.00 SCSI CD-ROM
+Offset:         +0 samples
+Overread:       +0 frames
+Overread mode:  fill with silence in lead-in/lead-out
+Speed:          default (unchangeable)
+C2 errors:      supported by drive
+Paranoia level: max
+Frame retries:  10
+HDCD decoding:  disabled
+Album Art:      none
+Outputs:        flac
+Disc tracks:    21
+Tracks to rip:  all
+DiscID:         MPhWXYM03Ja6EnKkIBreI1IRUj4-
+CDDB ID:        36115E15
+Album:          Unknown disc (MPHW)
+AccurateRip:    not found
+Total time:     01:14:06.444
+
+Gaps:
+    1 frame unmarked gap between lead-in and track 1, marking as a pregap
+    1 frame pregap in track 1, unmerged
+
+Tracks:
+Track 1 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:47.180
+    Samples:     10054212
+    Frames:      17099
+    Pregap LSN:  0 (duration: 00:00:00.000)
+    Start LSN:   1
+    End LSN:     17099
+  Accurip:       not found
+
+  Metadata:
+    track:      1
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/01 - Unknown track.flac
+
+Track 2 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:27.180
+    Samples:     9128700
+    Frames:      15525
+    Pregap LSN:  none
+    Start LSN:   17100
+    End LSN:     32624
+  Accurip:       not found
+
+  Metadata:
+    track:      2
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/02 - Unknown track.flac
+
+Track 3 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:39.180
+    Samples:     9683184
+    Frames:      16468
+    Pregap LSN:  none
+    Start LSN:   32625
+    End LSN:     49092
+  Accurip:       not found
+
+  Metadata:
+    track:      3
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/03 - Unknown track.flac
+
+Track 4 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:58.180
+    Samples:     10498152
+    Frames:      17854
+    Pregap LSN:  none
+    Start LSN:   49093
+    End LSN:     66946
+  Accurip:       not found
+
+  Metadata:
+    track:      4
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/04 - Unknown track.flac
+
+Track 5 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:40.180
+    Samples:     9707292
+    Frames:      16509
+    Pregap LSN:  none
+    Start LSN:   66947
+    End LSN:     83455
+  Accurip:       not found
+
+  Metadata:
+    track:      5
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/05 - Unknown track.flac
+
+Track 6 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:07.240
+    Samples:     10903872
+    Frames:      18544
+    Pregap LSN:  none
+    Start LSN:   83456
+    End LSN:     101999
+  Accurip:       not found
+
+  Metadata:
+    track:      6
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/06 - Unknown track.flac
+
+Track 7 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:23.180
+    Samples:     8993460
+    Frames:      15295
+    Pregap LSN:  none
+    Start LSN:   102000
+    End LSN:     117294
+  Accurip:       not found
+
+  Metadata:
+    track:      7
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/07 - Unknown track.flac
+
+Track 8 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:26.180
+    Samples:     9111060
+    Frames:      15495
+    Pregap LSN:  none
+    Start LSN:   117295
+    End LSN:     132789
+  Accurip:       not found
+
+  Metadata:
+    track:      8
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/08 - Unknown track.flac
+
+Track 9 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:26.180
+    Samples:     9096360
+    Frames:      15470
+    Pregap LSN:  none
+    Start LSN:   132790
+    End LSN:     148259
+  Accurip:       not found
+
+  Metadata:
+    track:      9
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/09 - Unknown track.flac
+
+Track 10 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:39.180
+    Samples:     9699648
+    Frames:      16496
+    Pregap LSN:  none
+    Start LSN:   148260
+    End LSN:     164755
+  Accurip:       not found
+
+  Metadata:
+    track:      10
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/10 - Unknown track.flac
+
+Track 11 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:57.180
+    Samples:     10460520
+    Frames:      17790
+    Pregap LSN:  none
+    Start LSN:   164756
+    End LSN:     182545
+  Accurip:       not found
+
+  Metadata:
+    track:      11
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/11 - Unknown track.flac
+
+Track 12 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:17.180
+    Samples:     8704752
+    Frames:      14804
+    Pregap LSN:  none
+    Start LSN:   182546
+    End LSN:     197349
+  Accurip:       not found
+
+  Metadata:
+    track:      12
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/12 - Unknown track.flac
+
+Track 13 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:06.180
+    Samples:     8236116
+    Frames:      14007
+    Pregap LSN:  none
+    Start LSN:   197350
+    End LSN:     211356
+  Accurip:       not found
+
+  Metadata:
+    track:      13
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/13 - Unknown track.flac
+
+Track 14 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:31.240
+    Samples:     11958744
+    Frames:      20338
+    Pregap LSN:  none
+    Start LSN:   211357
+    End LSN:     231694
+  Accurip:       not found
+
+  Metadata:
+    track:      14
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/14 - Unknown track.flac
+
+Track 15 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:00.180
+    Samples:     7963284
+    Frames:      13543
+    Pregap LSN:  none
+    Start LSN:   231695
+    End LSN:     245237
+  Accurip:       not found
+
+  Metadata:
+    track:      15
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/15 - Unknown track.flac
+
+Track 16 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:56.180
+    Samples:     10421124
+    Frames:      17723
+    Pregap LSN:  none
+    Start LSN:   245238
+    End LSN:     262960
+  Accurip:       not found
+
+  Metadata:
+    track:      16
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/16 - Unknown track.flac
+
+Track 17 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:06.180
+    Samples:     8207304
+    Frames:      13958
+    Pregap LSN:  none
+    Start LSN:   262961
+    End LSN:     276918
+  Accurip:       not found
+
+  Metadata:
+    track:      17
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/17 - Unknown track.flac
+
+Track 18 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:02:59.120
+    Samples:     7918596
+    Frames:      13467
+    Pregap LSN:  none
+    Start LSN:   276919
+    End LSN:     290385
+  Accurip:       not found
+
+  Metadata:
+    track:      18
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/18 - Unknown track.flac
+
+Track 19 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:06.180
+    Samples:     8234352
+    Frames:      14004
+    Pregap LSN:  none
+    Start LSN:   290386
+    End LSN:     304389
+  Accurip:       not found
+
+  Metadata:
+    track:      19
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/19 - Unknown track.flac
+
+Track 20 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:25.180
+    Samples:     9051084
+    Frames:      15393
+    Pregap LSN:  none
+    Start LSN:   304390
+    End LSN:     319782
+  Accurip:       not found
+
+  Metadata:
+    track:      20
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/20 - Unknown track.flac
+
+Track 21 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:02.180
+    Samples:     8038548
+    Frames:      13671
+    Pregap LSN:  none
+    Start LSN:   319783
+    End LSN:     333453
+  Accurip:       not found
+
+  Metadata:
+    track:      21
+    tracktotal: 21
+    discid:     MPhWXYM03Ja6EnKkIBreI1IRUj4-
+    cddb:       36115E15
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (MPHW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (MPHW) [FLAC]/21 - Unknown track.flac
+

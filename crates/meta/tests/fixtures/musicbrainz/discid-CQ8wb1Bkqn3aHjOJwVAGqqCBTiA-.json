@@ -1,0 +1,1356 @@
+{
+ "releases": [
+  {
+   "release-events": [
+    {
+     "date": "2021-01-22",
+     "area": {
+      "name": "Europe",
+      "type": null,
+      "sort-name": "Europe",
+      "disambiguation": "",
+      "iso-3166-1-codes": [
+       "XE"
+      ],
+      "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+      "type-id": null
+     }
+    }
+   ],
+   "cover-art-archive": {
+    "back": false,
+    "darkened": false,
+    "front": true,
+    "count": 2,
+    "artwork": true
+   },
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "title": "POST HUMAN: SURVIVAL HORROR",
+   "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+   "release-group": {
+    "first-release-date": "2020-10-29",
+    "primary-type": "Album",
+    "id": "2d1d9561-4c16-41d4-8234-dfe30c6334eb",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Bring Me the Horizon",
+      "artist": {
+       "type": "Group",
+       "name": "Bring Me the Horizon",
+       "country": "GB",
+       "disambiguation": "",
+       "sort-name": "Bring Me the Horizon",
+       "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "secondary-types": [],
+    "title": "POST HUMAN: SURVIVAL HORROR",
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "secondary-type-ids": []
+   },
+   "disambiguation": "",
+   "media": [
+    {
+     "discs": [
+      {
+       "offsets": [
+        150,
+        12509,
+        34422,
+        50547,
+        67087,
+        73556,
+        90059,
+        105773,
+        126661
+       ],
+       "id": "CQ8wb1Bkqn3aHjOJwVAGqqCBTiA-",
+       "sectors": 144900,
+       "offset-count": 9
+      }
+     ],
+     "tracks": [
+      {
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "Bring Me the Horizon",
+          "disambiguation": "",
+          "country": "GB",
+          "name": "Bring Me the Horizon",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e"
+         },
+         "joinphrase": "",
+         "name": "Bring Me the Horizon"
+        }
+       ],
+       "id": "55d85aea-37df-478b-89c9-ccfc51b01111",
+       "number": "1",
+       "recording": {
+        "video": false,
+        "isrcs": [
+         "GBARL2001274"
+        ],
+        "length": 164786,
+        "first-release-date": "2020-10-30",
+        "disambiguation": "explicit",
+        "title": "Dear Diary,",
+        "artist-credit": [
+         {
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "disambiguation": "",
+           "country": "GB",
+           "sort-name": "Bring Me the Horizon",
+           "type": "Group",
+           "name": "Bring Me the Horizon"
+          },
+          "joinphrase": "",
+          "name": "Bring Me the Horizon"
+         }
+        ],
+        "id": "a57d030d-24a5-4ba5-a4ac-fc3e3587d4bd"
+       },
+       "title": "Dear Diary,",
+       "position": 1,
+       "length": 164786
+      },
+      {
+       "length": 292173,
+       "position": 2,
+       "title": "Parasite Eve",
+       "number": "2",
+       "recording": {
+        "length": 292053,
+        "isrcs": [
+         "GBARL2000489",
+         "GBARL2001475"
+        ],
+        "video": false,
+        "first-release-date": "2020-06-25",
+        "title": "Parasite Eve",
+        "disambiguation": "explicit",
+        "id": "69af97b4-3e71-43d6-9993-2c5a93092731",
+        "artist-credit": [
+         {
+          "name": "Bring Me the Horizon",
+          "joinphrase": "",
+          "artist": {
+           "name": "Bring Me the Horizon",
+           "type": "Group",
+           "sort-name": "Bring Me the Horizon",
+           "country": "GB",
+           "disambiguation": "",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ]
+       },
+       "artist-credit": [
+        {
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+          "sort-name": "Bring Me the Horizon",
+          "country": "GB",
+          "disambiguation": "",
+          "name": "Bring Me the Horizon",
+          "type": "Group"
+         },
+         "joinphrase": "",
+         "name": "Bring Me the Horizon"
+        }
+       ],
+       "id": "046a2afc-ccbf-470f-81b7-e7c90d6b2a19"
+      },
+      {
+       "position": 3,
+       "title": "Teardrops",
+       "recording": {
+        "length": 215000,
+        "isrcs": [
+         "GBARL2001273"
+        ],
+        "video": false,
+        "first-release-date": "2020-10-22",
+        "title": "Teardrops",
+        "disambiguation": "explicit",
+        "id": "127842b6-6a9e-44ad-9ec0-27b451df7362",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "Bring Me the Horizon",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "country": "GB",
+           "disambiguation": "",
+           "sort-name": "Bring Me the Horizon",
+           "type": "Group",
+           "name": "Bring Me the Horizon"
+          }
+         }
+        ]
+       },
+       "number": "3",
+       "id": "e0d0293a-84e3-44e5-891f-6d90ed38ee37",
+       "artist-credit": [
+        {
+         "artist": {
+          "type": "Group",
+          "name": "Bring Me the Horizon",
+          "disambiguation": "",
+          "country": "GB",
+          "sort-name": "Bring Me the Horizon",
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "joinphrase": "",
+         "name": "Bring Me the Horizon"
+        }
+       ],
+       "length": 215000
+      },
+      {
+       "title": "Obey",
+       "position": 4,
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "Bring Me the Horizon",
+          "country": "GB",
+          "disambiguation": "",
+          "name": "Bring Me the Horizon",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e"
+         },
+         "joinphrase": " with ",
+         "name": "Bring Me the Horizon"
+        },
+        {
+         "artist": {
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "id": "97529a9e-4b5a-4a9c-9c08-c42401d1c268",
+          "sort-name": "YUNGBLUD",
+          "disambiguation": "English musician Dominic Richard Harrison",
+          "country": "GB",
+          "name": "YUNGBLUD",
+          "type": "Person"
+         },
+         "joinphrase": "",
+         "name": "YUNGBLUD"
+        }
+       ],
+       "id": "33c2bd8a-d31b-4ed4-88fd-157c97347f14",
+       "recording": {
+        "first-release-date": "2020-09-02",
+        "video": false,
+        "isrcs": [
+         "GBARL2000962"
+        ],
+        "length": 220533,
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "name": "Bring Me the Horizon",
+           "country": "GB",
+           "disambiguation": "",
+           "sort-name": "Bring Me the Horizon",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "name": "Bring Me the Horizon",
+          "joinphrase": " with "
+         },
+         {
+          "joinphrase": "",
+          "name": "YUNGBLUD",
+          "artist": {
+           "country": "GB",
+           "disambiguation": "English musician Dominic Richard Harrison",
+           "sort-name": "YUNGBLUD",
+           "type": "Person",
+           "name": "YUNGBLUD",
+           "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+           "id": "97529a9e-4b5a-4a9c-9c08-c42401d1c268"
+          }
+         }
+        ],
+        "id": "b1704dab-d714-4da9-a7cd-0a9021f9458f",
+        "disambiguation": "explicit",
+        "title": "Obey"
+       },
+       "number": "4",
+       "length": 220533
+      },
+      {
+       "length": 86253,
+       "recording": {
+        "id": "9efb98cb-f456-498e-a6e2-90fac0bc2246",
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "name": "Bring Me the Horizon",
+           "country": "GB",
+           "disambiguation": "",
+           "sort-name": "Bring Me the Horizon"
+          },
+          "name": "Bring Me the Horizon",
+          "joinphrase": ""
+         }
+        ],
+        "title": "Itch for the Cure (When Will We Be Free?)",
+        "disambiguation": "",
+        "first-release-date": "2020-10-29",
+        "length": 86093,
+        "isrcs": [
+         "GBARL2001275"
+        ],
+        "video": false
+       },
+       "number": "5",
+       "id": "2821fd20-5db7-4286-afa0-a75387d78c26",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "Bring Me the Horizon",
+         "artist": {
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Bring Me the Horizon",
+          "type": "Group",
+          "sort-name": "Bring Me the Horizon",
+          "disambiguation": "",
+          "country": "GB"
+         }
+        }
+       ],
+       "position": 5,
+       "title": "Itch for the Cure (When Will We Be Free?)"
+      },
+      {
+       "artist-credit": [
+        {
+         "joinphrase": " feat. ",
+         "name": "Bring Me the Horizon",
+         "artist": {
+          "type": "Group",
+          "name": "Bring Me the Horizon",
+          "country": "GB",
+          "disambiguation": "",
+          "sort-name": "Bring Me the Horizon",
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        },
+        {
+         "joinphrase": "",
+         "name": "BABYMETAL",
+         "artist": {
+          "disambiguation": "",
+          "country": "JP",
+          "sort-name": "BABYMETAL",
+          "type": "Group",
+          "name": "BABYMETAL",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "27e2997f-f7a1-4353-bcc4-57b9274fa9a4"
+         }
+        }
+       ],
+       "id": "6aafac62-b0fe-4970-95d9-2836371f4e62",
+       "recording": {
+        "first-release-date": "2020-10-30",
+        "length": 220000,
+        "isrcs": [
+         "GBARL2001276"
+        ],
+        "video": false,
+        "artist-credit": [
+         {
+          "joinphrase": " feat. ",
+          "name": "Bring Me the Horizon",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "disambiguation": "",
+           "country": "GB",
+           "sort-name": "Bring Me the Horizon",
+           "type": "Group",
+           "name": "Bring Me the Horizon"
+          }
+         },
+         {
+          "joinphrase": "",
+          "name": "BABYMETAL",
+          "artist": {
+           "sort-name": "BABYMETAL",
+           "disambiguation": "",
+           "country": "JP",
+           "name": "BABYMETAL",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "27e2997f-f7a1-4353-bcc4-57b9274fa9a4"
+          }
+         }
+        ],
+        "id": "35253585-d752-4cd6-884c-2ee1e5a5d495",
+        "title": "Kingslayer",
+        "disambiguation": "explicit"
+       },
+       "number": "6",
+       "title": "Kingslayer",
+       "position": 6,
+       "length": 220040
+      },
+      {
+       "position": 7,
+       "title": "1x1",
+       "recording": {
+        "length": 209520,
+        "isrcs": [
+         "GBARL2001277"
+        ],
+        "video": false,
+        "first-release-date": "2020-10-30",
+        "title": "1x1",
+        "disambiguation": "explicit",
+        "artist-credit": [
+         {
+          "joinphrase": " feat. ",
+          "name": "Bring Me the Horizon",
+          "artist": {
+           "name": "Bring Me the Horizon",
+           "type": "Group",
+           "sort-name": "Bring Me the Horizon",
+           "disambiguation": "",
+           "country": "GB",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         },
+         {
+          "name": "Nova Twins",
+          "joinphrase": "",
+          "artist": {
+           "country": "GB",
+           "disambiguation": "",
+           "sort-name": "Nova Twins",
+           "type": "Group",
+           "name": "Nova Twins",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "6a81fbbc-acea-4221-9199-957842125078"
+          }
+         }
+        ],
+        "id": "ac750bcc-5fb5-4d56-97fc-573a8f3c0267"
+       },
+       "number": "7",
+       "artist-credit": [
+        {
+         "joinphrase": " feat. ",
+         "name": "Bring Me the Horizon",
+         "artist": {
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "name": "Bring Me the Horizon",
+          "country": "GB",
+          "disambiguation": "",
+          "sort-name": "Bring Me the Horizon"
+         }
+        },
+        {
+         "artist": {
+          "type": "Group",
+          "name": "Nova Twins",
+          "country": "GB",
+          "disambiguation": "",
+          "sort-name": "Nova Twins",
+          "id": "6a81fbbc-acea-4221-9199-957842125078",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "name": "Nova Twins",
+         "joinphrase": ""
+        }
+       ],
+       "id": "6bac3847-5024-4266-a1f5-988e1995c480",
+       "length": 209520
+      },
+      {
+       "length": 278506,
+       "title": "Ludens",
+       "position": 8,
+       "id": "fbaf4421-a55e-4781-afaa-f38653be50c3",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "Bring Me the Horizon",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+          "country": "GB",
+          "disambiguation": "",
+          "sort-name": "Bring Me the Horizon",
+          "type": "Group",
+          "name": "Bring Me the Horizon"
+         }
+        }
+       ],
+       "number": "8",
+       "recording": {
+        "id": "44db6871-6e7b-4ae6-905d-754d89f59bd3",
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "",
+           "country": "GB",
+           "sort-name": "Bring Me the Horizon",
+           "type": "Group",
+           "name": "Bring Me the Horizon",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e"
+          },
+          "joinphrase": "",
+          "name": "Bring Me the Horizon"
+         }
+        ],
+        "disambiguation": "uncensored",
+        "title": "Ludens",
+        "first-release-date": "2019-11-07",
+        "video": false,
+        "isrcs": [
+         "GBARL1900912"
+        ],
+        "length": 278426
+       }
+      },
+      {
+       "length": 243186,
+       "position": 9,
+       "title": "One Day the Only Butterflies Left Will Be in Your Chest as You March Towards Your Death",
+       "number": "9",
+       "recording": {
+        "isrcs": [
+         "GBARL2001278"
+        ],
+        "length": 243173,
+        "video": false,
+        "first-release-date": "2020-10-30",
+        "title": "One Day the Only Butterflies Left Will Be in Your Chest as You March Towards Your Death",
+        "disambiguation": "explicit",
+        "id": "1bdb9084-a6c6-456d-9202-f4debbe7e43f",
+        "artist-credit": [
+         {
+          "joinphrase": " feat. ",
+          "name": "Bring Me the Horizon",
+          "artist": {
+           "type": "Group",
+           "name": "Bring Me the Horizon",
+           "country": "GB",
+           "disambiguation": "",
+           "sort-name": "Bring Me the Horizon",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         },
+         {
+          "artist": {
+           "id": "7ee89158-3446-4044-bb88-0dcc4d4cd6c0",
+           "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+           "name": "Amy Lee",
+           "type": "Person",
+           "sort-name": "Lee, Amy",
+           "disambiguation": "singer and keyboardist of Evanescence",
+           "country": "US"
+          },
+          "name": "Amy Lee",
+          "joinphrase": ""
+         }
+        ]
+       },
+       "artist-credit": [
+        {
+         "name": "Bring Me the Horizon",
+         "joinphrase": " feat. ",
+         "artist": {
+          "country": "GB",
+          "disambiguation": "",
+          "sort-name": "Bring Me the Horizon",
+          "type": "Group",
+          "name": "Bring Me the Horizon",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e"
+         }
+        },
+        {
+         "name": "Amy Lee",
+         "joinphrase": "",
+         "artist": {
+          "disambiguation": "singer and keyboardist of Evanescence",
+          "country": "US",
+          "sort-name": "Lee, Amy",
+          "type": "Person",
+          "name": "Amy Lee",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "id": "7ee89158-3446-4044-bb88-0dcc4d4cd6c0"
+         }
+        }
+       ],
+       "id": "0acd3ec3-02ab-42ff-947d-66c196123bd8"
+      }
+     ],
+     "title": "",
+     "track-offset": 0,
+     "position": 1,
+     "format": "CD",
+     "id": "f0e7ac4f-142d-388c-ad24-734ad7af9962",
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "track-count": 9
+    }
+   ],
+   "artist-credit": [
+    {
+     "name": "Bring Me the Horizon",
+     "joinphrase": "",
+     "artist": {
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+      "disambiguation": "",
+      "country": "GB",
+      "sort-name": "Bring Me the Horizon",
+      "type": "Group",
+      "name": "Bring Me the Horizon"
+     }
+    }
+   ],
+   "date": "2021-01-22",
+   "country": "XE",
+   "label-info": [
+    {
+     "label": {
+      "disambiguation": "RCA Records: simple ‘RCA’ or ‘RCA’ with lightning bolt in circle",
+      "sort-name": "RCA",
+      "type": "Imprint",
+      "name": "RCA",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "id": "1ca5ed29-e00b-4ea5-b817-0bcca0e04946",
+      "label-code": 316
+     },
+     "catalog-number": "19439804612"
+    },
+    {
+     "label": {
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+      "label-code": 10746,
+      "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+      "sort-name": "Sony Music",
+      "type": "Imprint",
+      "name": "Sony Music"
+     },
+     "catalog-number": "19439804612"
+    }
+   ],
+   "quality": "normal",
+   "packaging": "Cardboard/Paper Sleeve",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "barcode": "194398046129",
+   "id": "c9db6c5d-c190-426b-88c2-e09bef0a8e20",
+   "asin": "B08L1L8LMJ",
+   "status": "Official"
+  },
+  {
+   "date": "2021-01-22",
+   "country": "US",
+   "quality": "normal",
+   "label-info": [
+    {
+     "catalog-number": "19439804612",
+     "label": {
+      "sort-name": "Columbia",
+      "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+      "name": "Columbia",
+      "type": "Imprint",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "label-code": 162,
+      "id": "011d1192-6f65-45bd-85c4-0400dd45693e"
+     }
+    }
+   ],
+   "packaging": "Cardboard/Paper Sleeve",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "barcode": "194398046129",
+   "id": "4c2cf16f-07a0-47e7-ad9c-d1adbba0b7f3",
+   "asin": null,
+   "status": "Official",
+   "release-events": [
+    {
+     "area": {
+      "type-id": null,
+      "id": "489ce91b-6658-3307-9877-795b68554c98",
+      "iso-3166-1-codes": [
+       "US"
+      ],
+      "disambiguation": "",
+      "sort-name": "United States",
+      "type": null,
+      "name": "United States"
+     },
+     "date": "2021-01-22"
+    }
+   ],
+   "cover-art-archive": {
+    "darkened": false,
+    "front": false,
+    "back": false,
+    "artwork": false,
+    "count": 0
+   },
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   },
+   "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+   "release-group": {
+    "primary-type": "Album",
+    "first-release-date": "2020-10-29",
+    "title": "POST HUMAN: SURVIVAL HORROR",
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "secondary-type-ids": [],
+    "secondary-types": [],
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "Bring Me the Horizon",
+       "type": "Group",
+       "sort-name": "Bring Me the Horizon",
+       "disambiguation": "",
+       "country": "GB"
+      },
+      "name": "Bring Me the Horizon",
+      "joinphrase": ""
+     }
+    ],
+    "id": "2d1d9561-4c16-41d4-8234-dfe30c6334eb"
+   },
+   "title": "POST HUMAN: SURVIVAL HORROR",
+   "media": [
+    {
+     "title": "",
+     "position": 1,
+     "track-offset": 0,
+     "format": "CD",
+     "id": "daa1b5e7-58f4-3d7f-91e2-055a85614f29",
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "track-count": 9,
+     "discs": [
+      {
+       "sectors": 144900,
+       "offset-count": 9,
+       "id": "CQ8wb1Bkqn3aHjOJwVAGqqCBTiA-",
+       "offsets": [
+        150,
+        12509,
+        34422,
+        50547,
+        67087,
+        73556,
+        90059,
+        105773,
+        126661
+       ]
+      }
+     ],
+     "tracks": [
+      {
+       "length": 164786,
+       "recording": {
+        "disambiguation": "explicit",
+        "title": "Dear Diary,",
+        "id": "a57d030d-24a5-4ba5-a4ac-fc3e3587d4bd",
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "name": "Bring Me the Horizon",
+           "disambiguation": "",
+           "country": "GB",
+           "sort-name": "Bring Me the Horizon"
+          },
+          "name": "Bring Me the Horizon",
+          "joinphrase": ""
+         }
+        ],
+        "video": false,
+        "length": 164786,
+        "isrcs": [
+         "GBARL2001274"
+        ],
+        "first-release-date": "2020-10-30"
+       },
+       "number": "1",
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "Bring Me the Horizon",
+          "country": "GB",
+          "disambiguation": "",
+          "name": "Bring Me the Horizon",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e"
+         },
+         "joinphrase": "",
+         "name": "Bring Me the Horizon"
+        }
+       ],
+       "id": "355984e9-0d1b-4329-8ee2-fe16ff7b6ff1",
+       "position": 1,
+       "title": "Dear Diary,"
+      },
+      {
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "Bring Me the Horizon",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+          "sort-name": "Bring Me the Horizon",
+          "country": "GB",
+          "disambiguation": "",
+          "name": "Bring Me the Horizon",
+          "type": "Group"
+         }
+        }
+       ],
+       "id": "157bdddd-e3b3-4b2a-8657-0e5a196d05a5",
+       "recording": {
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "Bring Me the Horizon",
+          "artist": {
+           "name": "Bring Me the Horizon",
+           "type": "Group",
+           "sort-name": "Bring Me the Horizon",
+           "country": "GB",
+           "disambiguation": "",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "id": "69af97b4-3e71-43d6-9993-2c5a93092731",
+        "title": "Parasite Eve",
+        "disambiguation": "explicit",
+        "first-release-date": "2020-06-25",
+        "isrcs": [
+         "GBARL2000489",
+         "GBARL2001475"
+        ],
+        "length": 292053,
+        "video": false
+       },
+       "number": "2",
+       "title": "Parasite Eve",
+       "position": 2,
+       "length": 292173
+      },
+      {
+       "title": "Teardrops",
+       "position": 3,
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "Bring Me the Horizon",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+          "sort-name": "Bring Me the Horizon",
+          "country": "GB",
+          "disambiguation": "",
+          "name": "Bring Me the Horizon",
+          "type": "Group"
+         }
+        }
+       ],
+       "id": "7287b80a-955e-48e6-ab07-c77ae79533ef",
+       "recording": {
+        "title": "Teardrops",
+        "disambiguation": "explicit",
+        "artist-credit": [
+         {
+          "name": "Bring Me the Horizon",
+          "joinphrase": "",
+          "artist": {
+           "type": "Group",
+           "name": "Bring Me the Horizon",
+           "disambiguation": "",
+           "country": "GB",
+           "sort-name": "Bring Me the Horizon",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "id": "127842b6-6a9e-44ad-9ec0-27b451df7362",
+        "isrcs": [
+         "GBARL2001273"
+        ],
+        "length": 215000,
+        "video": false,
+        "first-release-date": "2020-10-22"
+       },
+       "number": "3",
+       "length": 215000
+      },
+      {
+       "length": 220533,
+       "title": "Obey",
+       "position": 4,
+       "artist-credit": [
+        {
+         "name": "Bring Me the Horizon",
+         "joinphrase": " with ",
+         "artist": {
+          "sort-name": "Bring Me the Horizon",
+          "disambiguation": "",
+          "country": "GB",
+          "name": "Bring Me the Horizon",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e"
+         }
+        },
+        {
+         "artist": {
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "id": "97529a9e-4b5a-4a9c-9c08-c42401d1c268",
+          "sort-name": "YUNGBLUD",
+          "country": "GB",
+          "disambiguation": "English musician Dominic Richard Harrison",
+          "name": "YUNGBLUD",
+          "type": "Person"
+         },
+         "joinphrase": "",
+         "name": "YUNGBLUD"
+        }
+       ],
+       "id": "4fd9f250-3738-4303-9885-2ef48946118d",
+       "recording": {
+        "length": 220533,
+        "isrcs": [
+         "GBARL2000962"
+        ],
+        "video": false,
+        "first-release-date": "2020-09-02",
+        "title": "Obey",
+        "disambiguation": "explicit",
+        "artist-credit": [
+         {
+          "joinphrase": " with ",
+          "name": "Bring Me the Horizon",
+          "artist": {
+           "sort-name": "Bring Me the Horizon",
+           "country": "GB",
+           "disambiguation": "",
+           "name": "Bring Me the Horizon",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e"
+          }
+         },
+         {
+          "artist": {
+           "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+           "id": "97529a9e-4b5a-4a9c-9c08-c42401d1c268",
+           "country": "GB",
+           "disambiguation": "English musician Dominic Richard Harrison",
+           "sort-name": "YUNGBLUD",
+           "type": "Person",
+           "name": "YUNGBLUD"
+          },
+          "name": "YUNGBLUD",
+          "joinphrase": ""
+         }
+        ],
+        "id": "b1704dab-d714-4da9-a7cd-0a9021f9458f"
+       },
+       "number": "4"
+      },
+      {
+       "length": 86253,
+       "position": 5,
+       "title": "Itch for the Cure (When Will We Be Free?)",
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "name": "Bring Me the Horizon",
+           "country": "GB",
+           "disambiguation": "",
+           "sort-name": "Bring Me the Horizon"
+          },
+          "joinphrase": "",
+          "name": "Bring Me the Horizon"
+         }
+        ],
+        "id": "9efb98cb-f456-498e-a6e2-90fac0bc2246",
+        "title": "Itch for the Cure (When Will We Be Free?)",
+        "disambiguation": "",
+        "first-release-date": "2020-10-29",
+        "isrcs": [
+         "GBARL2001275"
+        ],
+        "length": 86093,
+        "video": false
+       },
+       "number": "5",
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "Bring Me the Horizon",
+          "disambiguation": "",
+          "country": "GB",
+          "name": "Bring Me the Horizon",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e"
+         },
+         "name": "Bring Me the Horizon",
+         "joinphrase": ""
+        }
+       ],
+       "id": "b5788049-8a72-4bfc-bb3c-3f76bb625ba8"
+      },
+      {
+       "length": 220040,
+       "position": 6,
+       "title": "Kingslayer",
+       "number": "6",
+       "recording": {
+        "disambiguation": "explicit",
+        "title": "Kingslayer",
+        "id": "35253585-d752-4cd6-884c-2ee1e5a5d495",
+        "artist-credit": [
+         {
+          "joinphrase": " feat. ",
+          "name": "Bring Me the Horizon",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "sort-name": "Bring Me the Horizon",
+           "country": "GB",
+           "disambiguation": "",
+           "name": "Bring Me the Horizon",
+           "type": "Group"
+          }
+         },
+         {
+          "artist": {
+           "id": "27e2997f-f7a1-4353-bcc4-57b9274fa9a4",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "name": "BABYMETAL",
+           "country": "JP",
+           "disambiguation": "",
+           "sort-name": "BABYMETAL"
+          },
+          "name": "BABYMETAL",
+          "joinphrase": ""
+         }
+        ],
+        "video": false,
+        "length": 220000,
+        "isrcs": [
+         "GBARL2001276"
+        ],
+        "first-release-date": "2020-10-30"
+       },
+       "artist-credit": [
+        {
+         "name": "Bring Me the Horizon",
+         "joinphrase": " feat. ",
+         "artist": {
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Bring Me the Horizon",
+          "type": "Group",
+          "sort-name": "Bring Me the Horizon",
+          "disambiguation": "",
+          "country": "GB"
+         }
+        },
+        {
+         "artist": {
+          "name": "BABYMETAL",
+          "type": "Group",
+          "sort-name": "BABYMETAL",
+          "country": "JP",
+          "disambiguation": "",
+          "id": "27e2997f-f7a1-4353-bcc4-57b9274fa9a4",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "joinphrase": "",
+         "name": "BABYMETAL"
+        }
+       ],
+       "id": "cdee61d8-3843-411e-9605-506fb6084c7b"
+      },
+      {
+       "length": 209520,
+       "position": 7,
+       "title": "1x1",
+       "number": "7",
+       "recording": {
+        "first-release-date": "2020-10-30",
+        "length": 209520,
+        "isrcs": [
+         "GBARL2001277"
+        ],
+        "video": false,
+        "artist-credit": [
+         {
+          "name": "Bring Me the Horizon",
+          "joinphrase": " feat. ",
+          "artist": {
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "Bring Me the Horizon",
+           "type": "Group",
+           "sort-name": "Bring Me the Horizon",
+           "disambiguation": "",
+           "country": "GB"
+          }
+         },
+         {
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "6a81fbbc-acea-4221-9199-957842125078",
+           "sort-name": "Nova Twins",
+           "disambiguation": "",
+           "country": "GB",
+           "name": "Nova Twins",
+           "type": "Group"
+          },
+          "joinphrase": "",
+          "name": "Nova Twins"
+         }
+        ],
+        "id": "ac750bcc-5fb5-4d56-97fc-573a8f3c0267",
+        "title": "1x1",
+        "disambiguation": "explicit"
+       },
+       "id": "3d8022b9-ad73-4383-a98e-c9c5e2081583",
+       "artist-credit": [
+        {
+         "name": "Bring Me the Horizon",
+         "joinphrase": " feat. ",
+         "artist": {
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "name": "Bring Me the Horizon",
+          "country": "GB",
+          "disambiguation": "",
+          "sort-name": "Bring Me the Horizon"
+         }
+        },
+        {
+         "artist": {
+          "id": "6a81fbbc-acea-4221-9199-957842125078",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Nova Twins",
+          "type": "Group",
+          "sort-name": "Nova Twins",
+          "country": "GB",
+          "disambiguation": ""
+         },
+         "joinphrase": "",
+         "name": "Nova Twins"
+        }
+       ]
+      },
+      {
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "Bring Me the Horizon",
+         "artist": {
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Bring Me the Horizon",
+          "type": "Group",
+          "sort-name": "Bring Me the Horizon",
+          "country": "GB",
+          "disambiguation": ""
+         }
+        }
+       ],
+       "id": "f9ee583f-83ea-4895-bca3-f6ce1c505d3e",
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "name": "Bring Me the Horizon",
+           "type": "Group",
+           "sort-name": "Bring Me the Horizon",
+           "country": "GB",
+           "disambiguation": "",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "name": "Bring Me the Horizon",
+          "joinphrase": ""
+         }
+        ],
+        "id": "44db6871-6e7b-4ae6-905d-754d89f59bd3",
+        "title": "Ludens",
+        "disambiguation": "uncensored",
+        "first-release-date": "2019-11-07",
+        "isrcs": [
+         "GBARL1900912"
+        ],
+        "length": 278426,
+        "video": false
+       },
+       "number": "8",
+       "title": "Ludens",
+       "position": 8,
+       "length": 278506
+      },
+      {
+       "recording": {
+        "first-release-date": "2020-10-30",
+        "length": 243173,
+        "isrcs": [
+         "GBARL2001278"
+        ],
+        "video": false,
+        "artist-credit": [
+         {
+          "joinphrase": " feat. ",
+          "name": "Bring Me the Horizon",
+          "artist": {
+           "type": "Group",
+           "name": "Bring Me the Horizon",
+           "disambiguation": "",
+           "country": "GB",
+           "sort-name": "Bring Me the Horizon",
+           "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         },
+         {
+          "artist": {
+           "name": "Amy Lee",
+           "type": "Person",
+           "sort-name": "Lee, Amy",
+           "disambiguation": "singer and keyboardist of Evanescence",
+           "country": "US",
+           "id": "7ee89158-3446-4044-bb88-0dcc4d4cd6c0",
+           "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "name": "Amy Lee",
+          "joinphrase": ""
+         }
+        ],
+        "id": "1bdb9084-a6c6-456d-9202-f4debbe7e43f",
+        "title": "One Day the Only Butterflies Left Will Be in Your Chest as You March Towards Your Death",
+        "disambiguation": "explicit"
+       },
+       "number": "9",
+       "id": "4785e2d2-c617-458b-b64d-9f52faa3a503",
+       "artist-credit": [
+        {
+         "name": "Bring Me the Horizon",
+         "joinphrase": " feat. ",
+         "artist": {
+          "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Bring Me the Horizon",
+          "type": "Group",
+          "sort-name": "Bring Me the Horizon",
+          "country": "GB",
+          "disambiguation": ""
+         }
+        },
+        {
+         "joinphrase": "",
+         "name": "Amy Lee",
+         "artist": {
+          "name": "Amy Lee",
+          "type": "Person",
+          "sort-name": "Lee, Amy",
+          "disambiguation": "singer and keyboardist of Evanescence",
+          "country": "US",
+          "id": "7ee89158-3446-4044-bb88-0dcc4d4cd6c0",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+         }
+        }
+       ],
+       "position": 9,
+       "title": "One Day the Only Butterflies Left Will Be in Your Chest as You March Towards Your Death",
+       "length": 243186
+      }
+     ]
+    }
+   ],
+   "disambiguation": "",
+   "artist-credit": [
+    {
+     "name": "Bring Me the Horizon",
+     "joinphrase": "",
+     "artist": {
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+      "country": "GB",
+      "disambiguation": "",
+      "sort-name": "Bring Me the Horizon",
+      "type": "Group",
+      "name": "Bring Me the Horizon"
+     }
+    }
+   ]
+  }
+ ],
+ "offsets": [
+  150,
+  12509,
+  34422,
+  50547,
+  67087,
+  73556,
+  90059,
+  105773,
+  126661
+ ],
+ "offset-count": 9,
+ "sectors": 144900,
+ "id": "CQ8wb1Bkqn3aHjOJwVAGqqCBTiA-"
+}

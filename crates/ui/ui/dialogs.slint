@@ -1,0 +1,416 @@
+// Dialogs shared by screens: cards, a modal frame, the release picker.
+// All values are Theme tokens.
+
+import { LineEdit, ScrollView } from "std-widgets.slint";
+import { Theme } from "theme.slint";
+import { Button, FieldFrame, Heading, KeyFocus, Label, Spinner } from "widgets.slint";
+
+export struct ReleaseItem {
+    id: string,
+    title: string,
+    artist: string,
+    // "2004 · US · Reprise Records · CD · 13 tracks"
+    detail: string,
+}
+
+export component Card inherits Rectangle {
+    in property <brush> edge: Theme.border;
+    background: Theme.surface;
+    border-radius: Theme.radius-m;
+    border-width: Theme.border-width;
+    border-color: root.edge;
+}
+
+// A modal frame over the page: dims what is behind and catches its clicks.
+// It takes the keyboard focus when it opens, so Tab starts inside it;
+// Escape calls `escape` (the dialog's Cancel, where it has one).
+export component Dialog inherits Rectangle {
+    in property <length> dialog-width: Theme.dialog-width;
+    in property <length> dialog-height;
+    callback escape();
+    background: Theme.scrim;
+    TouchArea { }
+    keys := FocusScope {
+        focus-on-click: false;
+        init => { self.focus(); }
+        key-pressed(event) => {
+            if (event.text == Key.Escape) {
+                root.escape();
+                return accept;
+            }
+            reject
+        }
+        Card {
+            width: min(root.dialog-width, root.width);
+            height: root.dialog-height > 0 ? min(root.dialog-height, root.height) : self.preferred-height;
+            @children
+        }
+    }
+}
+
+// "Which album is this?": MusicBrainz releases as cards.
+// The lyrics and cover pickers' own search, opened by "Search by name":
+// a box across the top, which takes the keyboard when it appears.
+component SearchBar inherits HorizontalLayout {
+    in property <string> placeholder;
+    in property <bool> searching;
+    // The last words searched for, to change rather than type again.
+    in property <string> searched;
+    callback search(string);
+    spacing: Theme.space-s;
+    FieldFrame {
+        horizontal-stretch: 1;
+        q := LineEdit {
+            placeholder-text: root.placeholder;
+            accessible-label: root.placeholder;
+            text: root.searched;
+            enabled: !root.searching;
+            init => { self.focus(); }
+            accepted(text) => { if (text != "" && !root.searching) { root.search(text); } }
+        }
+    }
+    if root.searching: VerticalLayout {
+        alignment: center;
+        Spinner { }
+    }
+    Button {
+        text: "Search";
+        primary: true;
+        enabled: q.text != "" && !root.searching;
+        clicked => { root.search(q.text); }
+    }
+}
+
+export component ReleasePicker inherits Dialog {
+    in property <[ReleaseItem]> choices;
+    in property <string> chosen-id;
+    in property <string> intro;
+    in property <bool> allow-none;
+    callback choose(string);
+    callback none();
+    callback cancel();
+    escape => { root.cancel(); }
+    dialog-width: Theme.picker-width;
+    dialog-height: Theme.picker-max-height;
+    VerticalLayout {
+        padding: Theme.space-l;
+        spacing: Theme.space-m;
+        Heading { text: "Which album is this?"; }
+        Label { text: root.intro; color: Theme.text-muted; }
+        ScrollView {
+            vertical-stretch: 1;
+            // Cards keep their own height when there are only a few.
+            VerticalLayout {
+                alignment: start;
+                spacing: Theme.space-s;
+                for c in root.choices: Rectangle {
+                    border-radius: Theme.radius-m;
+                    border-width: c.id == root.chosen-id ? Theme.focus-width : 0;
+                    border-color: Theme.accent;
+                    background: ta.has-hover ? Theme.surface-raised : Theme.bg;
+                    accessible-role: button;
+                    accessible-label: c.title + " by " + c.artist + ", " + c.detail;
+                    accessible-action-default => { root.choose(c.id); }
+                    ta := TouchArea {
+                        mouse-cursor: pointer;
+                        clicked => { root.choose(c.id); }
+                    }
+                    KeyFocus {
+                        inset: 2 * Theme.focus-width;
+                        activated => { root.choose(c.id); }
+                    }
+                    VerticalLayout {
+                        padding: Theme.space-m;
+                        spacing: Theme.space-xs;
+                        Text {
+                            text: c.title + " – " + c.artist;
+                            color: Theme.text;
+                            font-weight: Theme.weight-bold;
+                            wrap: word-wrap;
+                        }
+                        Text {
+                            text: c.id == root.chosen-id ? c.detail + " · in use" : c.detail;
+                            color: Theme.text-muted;
+                            wrap: word-wrap;
+                        }
+                    }
+                }
+            }
+        }
+        HorizontalLayout {
+            alignment: end;
+            spacing: Theme.space-s;
+            Button { text: "Cancel"; clicked => { root.cancel(); } }
+            if root.allow-none: Button { text: "None of these"; clicked => { root.none(); } }
+        }
+    }
+}
+
+// A form with labelled text fields and Save / Cancel.
+export component EditDialog inherits Dialog {
+    in property <string> title;
+    in property <[string]> labels;
+    in-out property <[string]> values;
+    callback save([string]);
+    callback cancel();
+    escape => { root.cancel(); }
+    VerticalLayout {
+        padding: Theme.space-l;
+        spacing: Theme.space-m;
+        Heading { text: root.title; }
+        for l[i] in root.labels: VerticalLayout {
+            spacing: Theme.space-xs;
+            Label { text: l; color: Theme.text-muted; }
+            FieldFrame {
+                LineEdit {
+                    text: root.values[i];
+                    accessible-label: l;
+                    edited(t) => { root.values[i] = t; }
+                }
+            }
+        }
+        HorizontalLayout {
+            alignment: end;
+            spacing: Theme.space-s;
+            Button { text: "Cancel"; clicked => { root.cancel(); } }
+            Button { text: "Save"; primary: true; clicked => { root.save(root.values); } }
+        }
+    }
+}
+
+// One LRCLIB record in the lyrics picker.
+export struct LyricsItem {
+    id: int,
+    // "Helena – My Chemical Romance"
+    title: string,
+    // "Three Cheers for Sweet Revenge · 3:23 · Synced · 1 s off"
+    detail: string,
+    // The first lines.
+    preview: string,
+    // All the words, verses apart (shown once it is clicked).
+    words: string,
+    fits: bool,
+    in-use: bool,
+}
+
+// "Which lyrics?": LRCLIB's records for a song, best fit first. Clicking
+// one shows all its words; "Use these lyrics" saves it.
+export component LyricsPicker inherits Dialog {
+    in property <string> song-title;
+    in property <[LyricsItem]> choices;
+    // The user's own search: running, and the last words searched for.
+    in property <bool> searching;
+    in property <string> searched;
+    callback choose(int);
+    callback search(string);
+    callback cancel();
+    escape => { root.cancel(); }
+    // The record whose words are shown (-1: none yet).
+    in-out property <int> picked: -1;
+    in-out property <bool> search-open;
+    dialog-width: Theme.picker-width;
+    dialog-height: Theme.picker-max-height;
+    VerticalLayout {
+        padding: Theme.space-l;
+        spacing: Theme.space-m;
+        Heading { text: "Lyrics for “" + root.song-title + "”"; wrap: word-wrap; }
+        Label {
+            text: root.searching ? "Looking for “" + root.searched + "”..."
+                : root.searched == ""
+                ? "From LRCLIB, the best fit first: synced lyrics whose length matches the song's. Click one to read it, then use it."
+                : root.choices.length == 0
+                ? "Nothing was found for “" + root.searched + "”. Try other words."
+                : "Found for “" + root.searched + "”, the best fit first. Click one to read it, then use it.";
+            color: Theme.text-muted;
+        }
+        if root.search-open || root.searched != "": SearchBar {
+            placeholder: "Song and artist";
+            searching: root.searching;
+            searched: root.searched;
+            search(text) => { root.picked = -1; root.search(text); }
+        }
+        ScrollView {
+            vertical-stretch: 1;
+            // Cards keep their own height when there are only a few.
+            VerticalLayout {
+                alignment: start;
+                spacing: Theme.space-s;
+                for c[i] in root.choices: Rectangle {
+                    border-radius: Theme.radius-m;
+                    border-width: c.in-use || c.id == root.picked ? Theme.focus-width : 0;
+                    border-color: c.id == root.picked ? Theme.text : Theme.accent;
+                    background: c.id == root.picked || ta.has-hover ? Theme.surface-raised : Theme.bg;
+                    accessible-role: button;
+                    accessible-label: c.title + ", " + c.detail;
+                    accessible-item-selected: c.id == root.picked;
+                    accessible-action-default => { root.picked = c.id; }
+                    ta := TouchArea {
+                        mouse-cursor: pointer;
+                        clicked => { root.picked = c.id; }
+                    }
+                    KeyFocus {
+                        inset: 2 * Theme.focus-width;
+                        activated => { root.picked = c.id; }
+                    }
+                    VerticalLayout {
+                        padding: Theme.space-m;
+                        spacing: Theme.space-xs;
+                        Text {
+                            text: (i == 0 && c.fits ? "Best fit: " : "") + c.title;
+                            color: Theme.text;
+                            font-weight: Theme.weight-bold;
+                            wrap: word-wrap;
+                        }
+                        Text {
+                            text: c.in-use ? c.detail + " · in use" : c.detail;
+                            color: c.fits ? Theme.text-muted : Theme.danger;
+                            wrap: word-wrap;
+                        }
+                        if c.id != root.picked && c.preview != "": Text {
+                            text: c.preview;
+                            color: Theme.text-muted;
+                            font-italic: true;
+                            overflow: elide;
+                        }
+                        // The whole song, to check it is the right one.
+                        if c.id == root.picked: Text {
+                            text: c.words != "" ? c.words : "No words: LRCLIB lists this song as instrumental.";
+                            color: Theme.text;
+                            wrap: word-wrap;
+                            accessible-role: text;
+                            accessible-label: "Lyrics: " + self.text;
+                        }
+                    }
+                }
+            }
+        }
+        HorizontalLayout {
+            spacing: Theme.space-s;
+            if !root.search-open && root.searched == "": Button {
+                text: "Search by name";
+                clicked => { root.search-open = true; }
+            }
+            Rectangle { horizontal-stretch: 1; }
+            Button { text: "Cancel"; clicked => { root.cancel(); } }
+            Button {
+                text: "Use these lyrics";
+                primary: true;
+                enabled: root.picked >= 0;
+                clicked => { root.choose(root.picked); }
+            }
+        }
+    }
+}
+
+export struct CoverItem {
+    id: int,
+    // "Apple Music", "Cover Art Archive"
+    source: string,
+    label: string,
+    thumb: image,
+    best: bool,
+}
+
+// Click the album's cover: covers from Apple Music and the Cover Art
+// Archive, or a picture of the user's own.
+export component CoverPicker inherits Dialog {
+    in property <string> album-title;
+    in property <[CoverItem]> choices;
+    // The user's own search: running, and the last words searched for.
+    in property <bool> searching;
+    in property <string> searched;
+    callback choose(int);
+    callback own-picture();
+    callback search(string);
+    callback cancel();
+    escape => { root.cancel(); }
+    in-out property <bool> search-open;
+    dialog-width: Theme.picker-width;
+    dialog-height: Theme.picker-max-height;
+    VerticalLayout {
+        padding: Theme.space-l;
+        spacing: Theme.space-m;
+        Heading { text: "Cover for “" + root.album-title + "”"; wrap: word-wrap; }
+        Label {
+            text: root.searching ? "Looking for “" + root.searched + "”..."
+                : root.searched != "" && root.choices.length == 0
+                ? "Nothing was found for “" + root.searched + "”. Try other words, or use a picture of your own."
+                : root.searched != ""
+                ? "Found on Apple Music for “" + root.searched + "”. Pick a cover, or use a picture of your own."
+                : root.choices.length > 0
+                ? "Pick a cover, search by name, or use a picture of your own. It is saved in the album's folder and in its songs."
+                : "No covers were found online. Search by name, or use a picture of your own.";
+            color: Theme.text-muted;
+        }
+        if root.search-open || root.searched != "": SearchBar {
+            placeholder: "Album and artist";
+            searching: root.searching;
+            searched: root.searched;
+            search(text) => { root.search(text); }
+        }
+        ScrollView {
+            vertical-stretch: 1;
+            // Cards keep their own height when there are only a few.
+            VerticalLayout {
+                alignment: start;
+                spacing: Theme.space-s;
+                for c in root.choices: Rectangle {
+                    border-radius: Theme.radius-m;
+                    border-width: c.best ? Theme.focus-width : 0;
+                    border-color: Theme.accent;
+                    background: ta.has-hover ? Theme.surface-raised : Theme.bg;
+                    accessible-role: button;
+                    accessible-label: c.source + ": " + c.label;
+                    accessible-action-default => { root.choose(c.id); }
+                    ta := TouchArea {
+                        mouse-cursor: pointer;
+                        clicked => { root.choose(c.id); }
+                    }
+                    KeyFocus {
+                        inset: 2 * Theme.focus-width;
+                        activated => { root.choose(c.id); }
+                    }
+                    HorizontalLayout {
+                        padding: Theme.space-s;
+                        spacing: Theme.space-m;
+                        Rectangle {
+                            width: Theme.cover-choice-size;
+                            height: Theme.cover-choice-size;
+                            border-radius: Theme.radius-s;
+                            clip: true;
+                            background: Theme.surface-raised;
+                            Image {
+                                source: c.thumb;
+                                width: parent.width;
+                                height: parent.height;
+                                image-fit: cover;
+                                accessible-role: none;
+                            }
+                        }
+                        VerticalLayout {
+                            alignment: center;
+                            spacing: Theme.space-xs;
+                            horizontal-stretch: 1;
+                            Text {
+                                text: c.best ? "Best match · " + c.source : c.source;
+                                color: Theme.text;
+                                font-weight: Theme.weight-bold;
+                            }
+                            Text { text: c.label; color: Theme.text-muted; wrap: word-wrap; }
+                        }
+                    }
+                }
+            }
+        }
+        HorizontalLayout {
+            spacing: Theme.space-s;
+            if !root.search-open && root.searched == "": Button {
+                text: "Search by name";
+                clicked => { root.search-open = true; }
+            }
+            Rectangle { horizontal-stretch: 1; }
+            Button { text: "Use a picture of my own..."; clicked => { root.own-picture(); } }
+            Button { text: "Cancel"; clicked => { root.cancel(); } }
+        }
+    }
+}

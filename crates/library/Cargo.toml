@@ -1,0 +1,22 @@
+[package]
+name = "sloppy-library"
+description = "The music folder: moving albums in (M2); SQLite index, scanner, file watcher and view queries (M4)."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+sloppy-tags.workspace = true
+rusqlite.workspace = true
+image.workspace = true
+notify.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

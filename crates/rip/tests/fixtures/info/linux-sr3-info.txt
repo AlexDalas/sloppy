@@ -1,0 +1,559 @@
+Checking /dev/sr3 for cdrom...
+		CDROM sensed: HL-DT-ST DVDRAM GP60NB50  RF02 SCSI CD-ROM
+
+
+Opening drive...
+MusicBrainz URL:
+https://musicbrainz.org/cdtoc/attach?toc=1+20+324586+151+22551+38127+49926+66590+87334+103898+118689+134741+148186+164710+178392+195302+208256+222164+240483+255504+269929+286929+302543&tracks=20&id=t5twmmx9Arj2gMm._t3QBUtmuj8-
+Release ID unavailable, cannot search Cover Art DB!
+Unable to get AccuRIP DB data: missing entry!
+Log(s) will be written to:
+    Unknown disc (T5TW) [FLAC]/Unknown disc (T5TW).log
+CUE files will be written to:
+    Unknown disc (T5TW) [FLAC]/Unknown disc (T5TW).cue
+cyanrip 0.9.3 (523e132)
+System device:  /dev/sr3
+Device model:   HL-DT-ST DVDRAM GP60NB50  RF02 SCSI CD-ROM
+Offset:         +0 samples
+Overread:       +0 frames
+Overread mode:  fill with silence in lead-in/lead-out
+Speed:          default (unchangeable)
+C2 errors:      supported by drive
+Paranoia level: max
+Frame retries:  10
+HDCD decoding:  disabled
+Album Art:      none
+Outputs:        flac
+Disc tracks:    20
+Tracks to rip:  all
+DiscID:         t5twmmx9Arj2gMm._t3QBUtmuj8-
+CDDB ID:        3E10E514
+Album:          Unknown disc (T5TW)
+AccurateRip:    not found
+Total time:     01:12:05.432
+
+Gaps:
+    1 frame unmarked gap between lead-in and track 1, marking as a pregap
+    1 frame pregap in track 1, unmerged
+
+Tracks:
+Track 1 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:58.240
+    Samples:     13171200
+    Frames:      22400
+    Pregap LSN:  0 (duration: 00:00:00.000)
+    Start LSN:   1
+    End LSN:     22400
+  Accurip:       not found
+
+  Metadata:
+    track:      1
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/01 - Unknown track.flac
+
+Track 2 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:27.180
+    Samples:     9158688
+    Frames:      15576
+    Pregap LSN:  none
+    Start LSN:   22401
+    End LSN:     37976
+  Accurip:       not found
+
+  Metadata:
+    track:      2
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/02 - Unknown track.flac
+
+Track 3 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:02:37.120
+    Samples:     6937812
+    Frames:      11799
+    Pregap LSN:  none
+    Start LSN:   37977
+    End LSN:     49775
+  Accurip:       not found
+
+  Metadata:
+    track:      3
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/03 - Unknown track.flac
+
+Track 4 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:42.180
+    Samples:     9798432
+    Frames:      16664
+    Pregap LSN:  none
+    Start LSN:   49776
+    End LSN:     66439
+  Accurip:       not found
+
+  Metadata:
+    track:      4
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/04 - Unknown track.flac
+
+Track 5 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:36.240
+    Samples:     12197472
+    Frames:      20744
+    Pregap LSN:  none
+    Start LSN:   66440
+    End LSN:     87183
+  Accurip:       not found
+
+  Metadata:
+    track:      5
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/05 - Unknown track.flac
+
+Track 6 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:40.180
+    Samples:     9739632
+    Frames:      16564
+    Pregap LSN:  none
+    Start LSN:   87184
+    End LSN:     103747
+  Accurip:       not found
+
+  Metadata:
+    track:      6
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/06 - Unknown track.flac
+
+Track 7 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:17.180
+    Samples:     8697108
+    Frames:      14791
+    Pregap LSN:  none
+    Start LSN:   103748
+    End LSN:     118538
+  Accurip:       not found
+
+  Metadata:
+    track:      7
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/07 - Unknown track.flac
+
+Track 8 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:34.180
+    Samples:     9438576
+    Frames:      16052
+    Pregap LSN:  none
+    Start LSN:   118539
+    End LSN:     134590
+  Accurip:       not found
+
+  Metadata:
+    track:      8
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/08 - Unknown track.flac
+
+Track 9 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:02:59.120
+    Samples:     7905660
+    Frames:      13445
+    Pregap LSN:  none
+    Start LSN:   134591
+    End LSN:     148035
+  Accurip:       not found
+
+  Metadata:
+    track:      9
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/09 - Unknown track.flac
+
+Track 10 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:40.180
+    Samples:     9716112
+    Frames:      16524
+    Pregap LSN:  none
+    Start LSN:   148036
+    End LSN:     164559
+  Accurip:       not found
+
+  Metadata:
+    track:      10
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/10 - Unknown track.flac
+
+Track 11 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:02.180
+    Samples:     8045016
+    Frames:      13682
+    Pregap LSN:  none
+    Start LSN:   164560
+    End LSN:     178241
+  Accurip:       not found
+
+  Metadata:
+    track:      11
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/11 - Unknown track.flac
+
+Track 12 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:45.180
+    Samples:     9943080
+    Frames:      16910
+    Pregap LSN:  none
+    Start LSN:   178242
+    End LSN:     195151
+  Accurip:       not found
+
+  Metadata:
+    track:      12
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/12 - Unknown track.flac
+
+Track 13 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:02:52.120
+    Samples:     7616952
+    Frames:      12954
+    Pregap LSN:  none
+    Start LSN:   195152
+    End LSN:     208105
+  Accurip:       not found
+
+  Metadata:
+    track:      13
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/13 - Unknown track.flac
+
+Track 14 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:05.180
+    Samples:     8177904
+    Frames:      13908
+    Pregap LSN:  none
+    Start LSN:   208106
+    End LSN:     222013
+  Accurip:       not found
+
+  Metadata:
+    track:      14
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/14 - Unknown track.flac
+
+Track 15 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:04.240
+    Samples:     10771572
+    Frames:      18319
+    Pregap LSN:  none
+    Start LSN:   222014
+    End LSN:     240332
+  Accurip:       not found
+
+  Metadata:
+    track:      15
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/15 - Unknown track.flac
+
+Track 16 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:20.180
+    Samples:     8832348
+    Frames:      15021
+    Pregap LSN:  none
+    Start LSN:   240333
+    End LSN:     255353
+  Accurip:       not found
+
+  Metadata:
+    track:      16
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/16 - Unknown track.flac
+
+Track 17 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:12.180
+    Samples:     8481900
+    Frames:      14425
+    Pregap LSN:  none
+    Start LSN:   255354
+    End LSN:     269778
+  Accurip:       not found
+
+  Metadata:
+    track:      17
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/17 - Unknown track.flac
+
+Track 18 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:46.180
+    Samples:     9996000
+    Frames:      17000
+    Pregap LSN:  none
+    Start LSN:   269779
+    End LSN:     286778
+  Accurip:       not found
+
+  Metadata:
+    track:      18
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/18 - Unknown track.flac
+
+Track 19 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:28.180
+    Samples:     9181032
+    Frames:      15614
+    Pregap LSN:  none
+    Start LSN:   286779
+    End LSN:     302392
+  Accurip:       not found
+
+  Metadata:
+    track:      19
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/19 - Unknown track.flac
+
+Track 20 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:53.240
+    Samples:     12961284
+    Frames:      22043
+    Pregap LSN:  none
+    Start LSN:   302393
+    End LSN:     324435
+  Accurip:       not found
+
+  Metadata:
+    track:      20
+    tracktotal: 20
+    discid:     t5twmmx9Arj2gMm._t3QBUtmuj8-
+    cddb:       3E10E514
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (T5TW)
+    title:      Unknown track
+    isrc:       000000000000
+
+  File(s):
+    Unknown disc (T5TW) [FLAC]/20 - Unknown track.flac
+

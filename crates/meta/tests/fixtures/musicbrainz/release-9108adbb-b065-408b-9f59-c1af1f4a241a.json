@@ -1,0 +1,2486 @@
+{
+ "id": "9108adbb-b065-408b-9f59-c1af1f4a241a",
+ "packaging": "Jewel Case",
+ "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+ "release-events": [
+  {
+   "date": "2004-06-08",
+   "area": {
+    "name": "United States",
+    "disambiguation": "",
+    "iso-3166-1-codes": [
+     "US"
+    ],
+    "type": null,
+    "type-id": null,
+    "sort-name": "United States",
+    "id": "489ce91b-6658-3307-9877-795b68554c98"
+   }
+  }
+ ],
+ "artist-credit": [
+  {
+   "joinphrase": "",
+   "name": "My Chemical Romance",
+   "artist": {
+    "name": "My Chemical Romance",
+    "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+    "genres": [
+     {
+      "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+      "count": 11,
+      "name": "alternative rock",
+      "disambiguation": ""
+     },
+     {
+      "count": 11,
+      "name": "emo",
+      "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+      "disambiguation": ""
+     },
+     {
+      "id": "17466ce1-b750-4f75-9341-c68b16531ba3",
+      "count": 1,
+      "name": "emo pop",
+      "disambiguation": ""
+     },
+     {
+      "disambiguation": "",
+      "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab",
+      "name": "hard rock",
+      "count": 1
+     },
+     {
+      "id": "ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7",
+      "name": "indie rock",
+      "count": 1,
+      "disambiguation": ""
+     },
+     {
+      "disambiguation": "",
+      "name": "pop punk",
+      "count": 14,
+      "id": "60e21d01-ce21-4127-86b7-aada79558dab"
+     },
+     {
+      "disambiguation": "",
+      "id": "30335a76-0814-4202-b8a1-31d8b987e4d8",
+      "count": 1,
+      "name": "pop screamo"
+     },
+     {
+      "disambiguation": "",
+      "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e",
+      "name": "post-hardcore",
+      "count": 5
+     },
+     {
+      "count": 1,
+      "name": "post-punk revival",
+      "id": "b8495241-e3c7-445b-82db-cea5ebe9ea7a",
+      "disambiguation": ""
+     },
+     {
+      "id": "618704fc-daac-44a2-92c9-89e3b1a2fc8c",
+      "count": 1,
+      "name": "power pop",
+      "disambiguation": ""
+     },
+     {
+      "disambiguation": "",
+      "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+      "count": 9,
+      "name": "rock"
+     },
+     {
+      "name": "rock opera",
+      "count": 1,
+      "id": "baaf713d-1e4e-459e-a058-60d89ce1f9df",
+      "disambiguation": ""
+     }
+    ],
+    "disambiguation": "",
+    "type": "Group",
+    "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+    "aliases": [
+     {
+      "primary": false,
+      "locale": "en",
+      "name": "MCR",
+      "sort-name": "MCR",
+      "type": "Artist name",
+      "ended": false,
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "begin": null,
+      "end": null
+     },
+     {
+      "begin": null,
+      "end": null,
+      "name": "My Chem",
+      "locale": "en",
+      "primary": false,
+      "ended": false,
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "type": "Artist name",
+      "sort-name": "My Chem"
+     }
+    ],
+    "country": "US",
+    "sort-name": "My Chemical Romance"
+   }
+  }
+ ],
+ "genres": [
+  {
+   "count": 1,
+   "name": "post-hardcore",
+   "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e",
+   "disambiguation": ""
+  }
+ ],
+ "cover-art-archive": {
+  "darkened": false,
+  "front": true,
+  "back": true,
+  "artwork": true,
+  "count": 3
+ },
+ "aliases": [],
+ "title": "Three Cheers for Sweet Revenge",
+ "disambiguation": "",
+ "relations": [
+  {
+   "attribute-values": {},
+   "attribute-ids": {},
+   "artist": {
+    "country": null,
+    "sort-name": "Galle, Matt",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "disambiguation": "",
+    "name": "Matt Galle",
+    "id": "add72263-4bb5-4e11-b126-384801c8d6c7"
+   },
+   "target-type": "artist",
+   "direction": "backward",
+   "type": "booking",
+   "ended": false,
+   "type-id": "b0f98226-7121-4db5-a69c-552e6d061da2",
+   "attributes": [],
+   "target-credit": "",
+   "source-credit": "",
+   "end": null,
+   "begin": null
+  },
+  {
+   "attribute-values": {},
+   "artist": {
+    "disambiguation": "graphic designer",
+    "name": "Mark Holley",
+    "id": "a232edfb-270b-4fd6-9b63-b76eea56f90a",
+    "sort-name": "Holley, Mark",
+    "country": null,
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+   },
+   "attribute-ids": {
+    "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+   },
+   "target-type": "artist",
+   "direction": "backward",
+   "end": null,
+   "begin": null,
+   "type": "design",
+   "ended": false,
+   "type-id": "9c02ea37-7680-4fb5-8555-e330c7aa885b",
+   "attributes": [
+    "additional"
+   ],
+   "target-credit": "",
+   "source-credit": ""
+  },
+  {
+   "target-credit": "Paul DeCarlli",
+   "source-credit": "",
+   "type": "editor",
+   "ended": false,
+   "type-id": "f30c29d3-a3f1-420d-9b6c-a750fd6bc2aa",
+   "attributes": [],
+   "begin": null,
+   "end": null,
+   "target-type": "artist",
+   "direction": "backward",
+   "attribute-values": {},
+   "artist": {
+    "disambiguation": "",
+    "id": "69383c3f-4aba-4bc2-a88e-bbb3bb4ccbc7",
+    "name": "Paul DeCarli",
+    "sort-name": "DeCarli, Paul",
+    "country": null,
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "type": "Person"
+   },
+   "attribute-ids": {}
+  },
+  {
+   "type": "engineer",
+   "ended": false,
+   "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc",
+   "attributes": [
+    "additional"
+   ],
+   "target-credit": "",
+   "source-credit": "",
+   "end": null,
+   "begin": null,
+   "attribute-values": {},
+   "artist": {
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "type": "Person",
+    "sort-name": "Miller, Eric",
+    "country": "US",
+    "id": "53270d5c-0a19-48ab-bcdd-bd37638ae495",
+    "name": "Eric Miller",
+    "disambiguation": "engineer"
+   },
+   "attribute-ids": {
+    "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+   },
+   "target-type": "artist",
+   "direction": "backward"
+  },
+  {
+   "direction": "backward",
+   "target-type": "artist",
+   "artist": {
+    "sort-name": "Way, Gerard",
+    "country": "US",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "disambiguation": "",
+    "name": "Gerard Way",
+    "id": "53dc88bd-cdcb-440d-81aa-51a40ef07848"
+   },
+   "attribute-ids": {},
+   "attribute-values": {},
+   "begin": null,
+   "end": null,
+   "source-credit": "",
+   "target-credit": "",
+   "attributes": [],
+   "ended": false,
+   "type-id": "a6029157-d96b-4dc3-9f73-f99f76423d11",
+   "type": "illustration"
+  },
+  {
+   "end": null,
+   "begin": null,
+   "type-id": "67555849-61e5-455b-96e3-29733f0115f5",
+   "ended": false,
+   "type": "instrument",
+   "attributes": [
+    "Hammond organ"
+   ],
+   "attribute-credits": {
+    "Hammond organ": "1958 Hammond B3"
+   },
+   "source-credit": "",
+   "target-credit": "",
+   "attribute-values": {},
+   "artist": {
+    "disambiguation": "",
+    "id": "b5e3ed58-fad5-4fd4-b375-b74e56ea0db8",
+    "name": "Howard Benson",
+    "country": "US",
+    "sort-name": "Benson, Howard",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "type": "Person"
+   },
+   "attribute-ids": {
+    "Hammond organ": "0fa6ef90-4c92-4456-9965-ad3f96c51db3"
+   },
+   "direction": "backward",
+   "target-type": "artist"
+  },
+  {
+   "attribute-values": {},
+   "artist": {
+    "name": "Tom Baker",
+    "id": "23436c74-76aa-42be-b738-4cf319a8dae0",
+    "disambiguation": "mastering engineer",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "country": "US",
+    "sort-name": "Baker, Tom"
+   },
+   "attribute-ids": {},
+   "target-type": "artist",
+   "direction": "backward",
+   "type": "mastering",
+   "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+   "ended": false,
+   "attributes": [],
+   "target-credit": "",
+   "source-credit": "",
+   "end": null,
+   "begin": null
+  },
+  {
+   "end": null,
+   "begin": null,
+   "attributes": [],
+   "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+   "ended": false,
+   "type": "photography",
+   "source-credit": "",
+   "target-credit": "",
+   "artist": {
+    "disambiguation": "",
+    "id": "c7d747c9-efeb-4aea-a0b6-ed82c93f5014",
+    "name": "Justin Borucki",
+    "sort-name": "Borucki, Justin",
+    "country": null,
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "type": "Person"
+   },
+   "attribute-ids": {},
+   "attribute-values": {},
+   "direction": "backward",
+   "target-type": "artist"
+  },
+  {
+   "begin": null,
+   "end": null,
+   "target-credit": "Paul DeCarlli",
+   "source-credit": "",
+   "attributes": [],
+   "type": "programming",
+   "type-id": "617063ad-dbb5-4877-9ba0-ba2b9198d5a7",
+   "ended": false,
+   "target-type": "artist",
+   "direction": "backward",
+   "artist": {
+    "name": "Paul DeCarli",
+    "id": "69383c3f-4aba-4bc2-a88e-bbb3bb4ccbc7",
+    "disambiguation": "",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "country": null,
+    "sort-name": "DeCarli, Paul"
+   },
+   "attribute-ids": {},
+   "attribute-values": {}
+  },
+  {
+   "end": "2004",
+   "label": {
+    "type-id": null,
+    "type": null,
+    "label-code": 322,
+    "sort-name": "Reprise Records",
+    "id": "af6d6f49-2b4d-40fe-86d4-241906772b59",
+    "name": "Reprise Records",
+    "disambiguation": ""
+   },
+   "begin": "2004",
+   "attributes": [],
+   "ended": true,
+   "type-id": "2ed5a497-4f85-4b3f-831e-d341ad28c544",
+   "type": "copyright",
+   "source-credit": "",
+   "target-credit": "",
+   "attribute-ids": {},
+   "attribute-values": {},
+   "direction": "backward",
+   "target-type": "label"
+  },
+  {
+   "begin": null,
+   "end": null,
+   "source-credit": "",
+   "target-credit": "",
+   "attributes": [],
+   "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+   "ended": false,
+   "type": "amazon asin",
+   "url": {
+    "resource": "https://www.amazon.com/gp/product/B00025ETIW",
+    "id": "e35a8c4f-d7b2-496a-baac-b3e521bc9365"
+   },
+   "direction": "forward",
+   "target-type": "url",
+   "attribute-ids": {},
+   "attribute-values": {}
+  },
+  {
+   "source-credit": "",
+   "target-credit": "",
+   "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+   "ended": false,
+   "type": "discogs",
+   "attributes": [],
+   "begin": null,
+   "end": null,
+   "direction": "forward",
+   "target-type": "url",
+   "attribute-values": {},
+   "attribute-ids": {},
+   "url": {
+    "resource": "https://www.discogs.com/release/533922",
+    "id": "05acf390-aa8b-4021-a6cd-008952cfc3f0"
+   }
+  }
+ ],
+ "country": "US",
+ "media": [
+  {
+   "track-count": 13,
+   "track-offset": 0,
+   "discs": [
+    {
+     "offsets": [
+      150,
+      15515,
+      26080,
+      39810,
+      52993,
+      67285,
+      82696,
+      99180,
+      103621,
+      120356,
+      133075,
+      149044,
+      163303
+     ],
+     "id": "1XuwSX3lpzX8muogy3q3WbLwCjA-",
+     "offset-count": 13,
+     "sectors": 180689
+    },
+    {
+     "id": "CcIn7Q4pv122cwPiqQxlcmga9.s-",
+     "sectors": 178845,
+     "offset-count": 13,
+     "offsets": [
+      150,
+      15362,
+      25775,
+      39352,
+      52382,
+      66520,
+      81777,
+      98107,
+      102395,
+      118977,
+      131542,
+      147357,
+      161462
+     ]
+    },
+    {
+     "id": "P2kHpFObMzXKGVHQ1O1I4aFZ5_E-",
+     "sectors": 179831,
+     "offset-count": 13,
+     "offsets": [
+      150,
+      15492,
+      25918,
+      39505,
+      52623,
+      66731,
+      82128,
+      98551,
+      102976,
+      119715,
+      132436,
+      148305,
+      162464
+     ]
+    },
+    {
+     "offsets": [
+      150,
+      15362,
+      25775,
+      39352,
+      52382,
+      66520,
+      81777,
+      98107,
+      102395,
+      118977,
+      131542,
+      147357,
+      161462
+     ],
+     "id": "RTTQydye6u0M2V9lfQGPwBZ2H0w-",
+     "sectors": 178844,
+     "offset-count": 13
+    },
+    {
+     "offsets": [
+      150,
+      15512,
+      25932,
+      39528,
+      52658,
+      66776,
+      82183,
+      98600,
+      103038,
+      119770,
+      132485,
+      148346,
+      162516
+     ],
+     "sectors": 179893,
+     "offset-count": 13,
+     "id": "k4Mcm94v2LCw_YYXFJcdBhE7Ioo-"
+    }
+   ],
+   "id": "165d8bcb-2e02-3888-a365-7e6407dc3228",
+   "format": "CD",
+   "position": 1,
+   "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+   "tracks": [
+    {
+     "id": "36a6e17e-e703-386e-97ce-425e0b401cea",
+     "artist-credit": [
+      {
+       "name": "My Chemical Romance",
+       "joinphrase": "",
+       "artist": {
+        "country": "US",
+        "sort-name": "My Chemical Romance",
+        "aliases": [
+         {
+          "primary": false,
+          "locale": "en",
+          "name": "MCR",
+          "sort-name": "MCR",
+          "type": "Artist name",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "begin": null,
+          "end": null
+         },
+         {
+          "end": null,
+          "begin": null,
+          "sort-name": "My Chem",
+          "ended": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "type": "Artist name",
+          "locale": "en",
+          "primary": false,
+          "name": "My Chem"
+         }
+        ],
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "disambiguation": "",
+        "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+        "name": "My Chemical Romance"
+       }
+      }
+     ],
+     "number": "1",
+     "recording": {
+      "length": 204040,
+      "title": "Helena",
+      "disambiguation": "",
+      "aliases": [
+       {
+        "name": "Helena (Live)",
+        "locale": null,
+        "primary": null,
+        "ended": false,
+        "type-id": null,
+        "type": null,
+        "sort-name": "Helena (Live)",
+        "begin": null,
+        "end": null
+       },
+       {
+        "name": "Helena (So Long & Goodnight)",
+        "locale": null,
+        "primary": null,
+        "type-id": null,
+        "ended": false,
+        "type": null,
+        "sort-name": "Helena (So Long & Goodnight)",
+        "begin": null,
+        "end": null
+       }
+      ],
+      "first-release-date": "2004-06-08",
+      "video": false,
+      "isrcs": [
+       "USRE10400656",
+       "USRE11300593",
+       "USRE11600521"
+      ],
+      "id": "c9bc8da1-94ee-4a08-a7cb-ae3000fc721a",
+      "genres": [
+       {
+        "disambiguation": "",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "count": 2,
+        "name": "alternative rock"
+       },
+       {
+        "disambiguation": "",
+        "count": 2,
+        "name": "emo",
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a"
+       },
+       {
+        "count": 1,
+        "name": "emo pop",
+        "id": "17466ce1-b750-4f75-9341-c68b16531ba3",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "id": "911c7bbb-172d-4df8-9478-dbff4296e791",
+        "count": 1,
+        "name": "pop"
+       },
+       {
+        "disambiguation": "",
+        "id": "60e21d01-ce21-4127-86b7-aada79558dab",
+        "count": 1,
+        "name": "pop punk"
+       },
+       {
+        "name": "punk",
+        "count": 2,
+        "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3",
+        "disambiguation": ""
+       },
+       {
+        "id": "bd7e1d40-43b1-4ba5-97b3-05b891466962",
+        "name": "punk rock",
+        "count": 1,
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "count": 4,
+        "name": "rock",
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+       },
+       {
+        "id": "8fea0cb0-4205-49cb-95e8-bc1122857c7d",
+        "count": 1,
+        "name": "screamo",
+        "disambiguation": ""
+       }
+      ],
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "name": "My Chemical Romance",
+        "artist": {
+         "name": "My Chemical Romance",
+         "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+         "disambiguation": "",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "sort-name": "My Chemical Romance",
+         "country": "US"
+        }
+       }
+      ]
+     },
+     "length": 202826,
+     "title": "Helena",
+     "position": 1
+    },
+    {
+     "title": "Give ’Em Hell, Kid",
+     "position": 2,
+     "recording": {
+      "length": 138586,
+      "disambiguation": "",
+      "title": "Give ’Em Hell, Kid",
+      "first-release-date": "2004-06-08",
+      "aliases": [
+       {
+        "begin": null,
+        "end": null,
+        "primary": null,
+        "locale": null,
+        "name": "Give 'em Hell, Kid",
+        "sort-name": "Give 'em Hell, Kid",
+        "type": null,
+        "ended": false,
+        "type-id": null
+       },
+       {
+        "name": "Give ’em Hell Kid",
+        "primary": null,
+        "locale": null,
+        "type": null,
+        "ended": false,
+        "type-id": null,
+        "sort-name": "Give ’em Hell Kid",
+        "begin": null,
+        "end": null
+       }
+      ],
+      "video": false,
+      "genres": [
+       {
+        "count": 2,
+        "name": "emo",
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "disambiguation": ""
+       },
+       {
+        "name": "punk",
+        "count": 3,
+        "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3",
+        "disambiguation": ""
+       },
+       {
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "name": "rock",
+        "count": 2,
+        "disambiguation": ""
+       }
+      ],
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "name": "My Chemical Romance",
+        "artist": {
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "country": "US",
+         "sort-name": "My Chemical Romance",
+         "name": "My Chemical Romance",
+         "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+         "disambiguation": ""
+        }
+       }
+      ],
+      "isrcs": [
+       "USRE10400657",
+       "USRE11600522"
+      ],
+      "id": "be676056-65ba-43c9-848a-5c0b68d2ceff"
+     },
+     "number": "2",
+     "length": 138840,
+     "id": "a43d7f3b-48d4-3c4c-9730-dc4f88a3a3fd",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "aliases": [
+         {
+          "end": null,
+          "begin": null,
+          "sort-name": "MCR",
+          "type": "Artist name",
+          "ended": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "primary": false,
+          "locale": "en",
+          "name": "MCR"
+         },
+         {
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "type": "Artist name",
+          "sort-name": "My Chem",
+          "name": "My Chem",
+          "locale": "en",
+          "primary": false,
+          "end": null,
+          "begin": null
+         }
+        ],
+        "sort-name": "My Chemical Romance",
+        "country": "US",
+        "name": "My Chemical Romance",
+        "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+        "disambiguation": ""
+       },
+       "name": "My Chemical Romance",
+       "joinphrase": ""
+      }
+     ]
+    },
+    {
+     "title": "To the End",
+     "position": 3,
+     "recording": {
+      "video": false,
+      "aliases": [],
+      "first-release-date": "2004-06-08",
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "name": "My Chemical Romance",
+        "artist": {
+         "name": "My Chemical Romance",
+         "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+         "disambiguation": "",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "country": "US",
+         "sort-name": "My Chemical Romance"
+        }
+       }
+      ],
+      "genres": [
+       {
+        "disambiguation": "",
+        "name": "alternative punk",
+        "count": 1,
+        "id": "e096efc6-6c9c-4240-b627-d7bbb5e8fa2a"
+       },
+       {
+        "count": 1,
+        "name": "alternative rock",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "disambiguation": ""
+       },
+       {
+        "name": "emo",
+        "count": 2,
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "disambiguation": ""
+       },
+       {
+        "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3",
+        "count": 2,
+        "name": "punk",
+        "disambiguation": ""
+       },
+       {
+        "name": "rock",
+        "count": 2,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": ""
+       }
+      ],
+      "id": "24e96a88-a9a7-4c56-ab2a-4dc4a5991608",
+      "isrcs": [
+       "USRE10400658",
+       "USRE11600523"
+      ],
+      "length": 181026,
+      "disambiguation": "",
+      "title": "To the End"
+     },
+     "number": "3",
+     "length": 181026,
+     "id": "a3cf1194-3321-3535-aa19-e87f0523dfb4",
+     "artist-credit": [
+      {
+       "name": "My Chemical Romance",
+       "joinphrase": "",
+       "artist": {
+        "aliases": [
+         {
+          "begin": null,
+          "end": null,
+          "primary": false,
+          "locale": "en",
+          "name": "MCR",
+          "sort-name": "MCR",
+          "type": "Artist name",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false
+         },
+         {
+          "name": "My Chem",
+          "primary": false,
+          "locale": "en",
+          "type": "Artist name",
+          "ended": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "sort-name": "My Chem",
+          "begin": null,
+          "end": null
+         }
+        ],
+        "sort-name": "My Chemical Romance",
+        "country": "US",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "disambiguation": "",
+        "name": "My Chemical Romance",
+        "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+       }
+      }
+     ]
+    },
+    {
+     "title": "You Know What They Do to Guys Like Us in Prison",
+     "position": 4,
+     "recording": {
+      "video": false,
+      "first-release-date": "2004-06-08",
+      "aliases": [
+       {
+        "primary": null,
+        "locale": null,
+        "name": "You Know What They Do to Guys Like Us in Prison (Live)",
+        "sort-name": "You Know What They Do to Guys Like Us in Prison (Live)",
+        "type": null,
+        "ended": false,
+        "type-id": null,
+        "begin": null,
+        "end": null
+       }
+      ],
+      "artist-credit": [
+       {
+        "artist": {
+         "disambiguation": "",
+         "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+         "name": "My Chemical Romance",
+         "sort-name": "My Chemical Romance",
+         "country": "US",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "type": "Group"
+        },
+        "joinphrase": "",
+        "name": "My Chemical Romance"
+       }
+      ],
+      "genres": [
+       {
+        "count": 1,
+        "name": "alternative punk",
+        "id": "e096efc6-6c9c-4240-b627-d7bbb5e8fa2a",
+        "disambiguation": ""
+       },
+       {
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "count": 2,
+        "name": "alternative rock",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "name": "emo",
+        "count": 2
+       },
+       {
+        "disambiguation": "",
+        "name": "pop",
+        "count": 1,
+        "id": "911c7bbb-172d-4df8-9478-dbff4296e791"
+       },
+       {
+        "disambiguation": "",
+        "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3",
+        "name": "punk",
+        "count": 2
+       },
+       {
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "name": "rock",
+        "count": 2,
+        "disambiguation": ""
+       }
+      ],
+      "id": "ba140a00-afe4-4cfb-bb84-c67d3b0f8f49",
+      "isrcs": [
+       "USRE10400559",
+       "USRE10400659",
+       "USRE11300594",
+       "USRE11600524"
+      ],
+      "length": 173733,
+      "disambiguation": "",
+      "title": "You Know What They Do to Guys Like Us in Prison"
+     },
+     "number": "4",
+     "length": 173733,
+     "id": "bf4fbcee-2ca6-318d-88b3-91f4db9666fa",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "My Chemical Romance",
+       "artist": {
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "aliases": [
+         {
+          "sort-name": "MCR",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "type": "Artist name",
+          "locale": "en",
+          "primary": false,
+          "name": "MCR",
+          "end": null,
+          "begin": null
+         },
+         {
+          "type": "Artist name",
+          "ended": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "sort-name": "My Chem",
+          "name": "My Chem",
+          "primary": false,
+          "locale": "en",
+          "end": null,
+          "begin": null
+         }
+        ],
+        "country": "US",
+        "sort-name": "My Chemical Romance",
+        "name": "My Chemical Romance",
+        "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+        "disambiguation": ""
+       }
+      }
+     ]
+    },
+    {
+     "artist-credit": [
+      {
+       "name": "My Chemical Romance",
+       "joinphrase": "",
+       "artist": {
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "country": "US",
+        "sort-name": "My Chemical Romance",
+        "aliases": [
+         {
+          "sort-name": "MCR",
+          "type": "Artist name",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "primary": false,
+          "locale": "en",
+          "name": "MCR",
+          "end": null,
+          "begin": null
+         },
+         {
+          "end": null,
+          "begin": null,
+          "sort-name": "My Chem",
+          "type": "Artist name",
+          "ended": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "primary": false,
+          "locale": "en",
+          "name": "My Chem"
+         }
+        ],
+        "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+        "name": "My Chemical Romance",
+        "disambiguation": ""
+       }
+      }
+     ],
+     "id": "81d5d8b5-22a6-38cc-a7b1-4f67646e89b1",
+     "length": 188506,
+     "recording": {
+      "genres": [
+       {
+        "disambiguation": "",
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "name": "emo",
+        "count": 1
+       },
+       {
+        "disambiguation": "",
+        "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3",
+        "count": 2,
+        "name": "punk"
+       },
+       {
+        "disambiguation": "",
+        "name": "rock",
+        "count": 2,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+       }
+      ],
+      "artist-credit": [
+       {
+        "name": "My Chemical Romance",
+        "joinphrase": "",
+        "artist": {
+         "sort-name": "My Chemical Romance",
+         "country": "US",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "disambiguation": "",
+         "name": "My Chemical Romance",
+         "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+        }
+       }
+      ],
+      "isrcs": [
+       "USRE10400660",
+       "USRE11300595",
+       "USRE11600525"
+      ],
+      "id": "7f2c0c19-3238-4f12-b66a-caed83dcbe31",
+      "first-release-date": "2004-06-08",
+      "aliases": [
+       {
+        "begin": null,
+        "end": null,
+        "name": "I'm Not OK (I Promise)",
+        "primary": null,
+        "locale": null,
+        "type": null,
+        "type-id": null,
+        "ended": false,
+        "sort-name": "I'm Not OK (I Promise)"
+       },
+       {
+        "name": "I'm Not Okay (I Promise)",
+        "primary": null,
+        "locale": null,
+        "type": null,
+        "ended": false,
+        "type-id": null,
+        "sort-name": "I'm Not Okay (I Promise)",
+        "begin": null,
+        "end": null
+       },
+       {
+        "sort-name": "I’m Not Okay",
+        "type": null,
+        "type-id": null,
+        "ended": false,
+        "primary": null,
+        "locale": null,
+        "name": "I’m Not Okay",
+        "end": null,
+        "begin": null
+       },
+       {
+        "begin": null,
+        "end": null,
+        "name": "I’m Not Okay (I Promise)",
+        "primary": null,
+        "locale": null,
+        "type": null,
+        "ended": false,
+        "type-id": null,
+        "sort-name": "I’m Not Okay (I Promise)"
+       },
+       {
+        "ended": false,
+        "type-id": null,
+        "type": null,
+        "sort-name": "I’m Not Okay (I Promise) (Live)",
+        "name": "I’m Not Okay (I Promise) (Live)",
+        "locale": null,
+        "primary": null,
+        "end": null,
+        "begin": null
+       }
+      ],
+      "video": false,
+      "disambiguation": "",
+      "title": "I’m Not Okay (I Promise)",
+      "length": 188506
+     },
+     "number": "5",
+     "position": 5,
+     "title": "I’m Not Okay (I Promise)"
+    },
+    {
+     "number": "6",
+     "recording": {
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "name": "My Chemical Romance",
+        "artist": {
+         "sort-name": "My Chemical Romance",
+         "country": "US",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "disambiguation": "",
+         "name": "My Chemical Romance",
+         "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+        }
+       }
+      ],
+      "genres": [
+       {
+        "count": 2,
+        "name": "alternative rock",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "count": 3,
+        "name": "emo"
+       },
+       {
+        "disambiguation": "",
+        "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e",
+        "name": "post-hardcore",
+        "count": 1
+       },
+       {
+        "disambiguation": "",
+        "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3",
+        "name": "punk",
+        "count": 2
+       },
+       {
+        "count": 2,
+        "name": "rock",
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": ""
+       },
+       {
+        "id": "8fea0cb0-4205-49cb-95e8-bc1122857c7d",
+        "name": "screamo",
+        "count": 1,
+        "disambiguation": ""
+       }
+      ],
+      "id": "80d26588-e7b2-4685-b0d9-0ad635e19bd8",
+      "isrcs": [
+       "USRE10400661",
+       "USRE10500797",
+       "USRE11600526"
+      ],
+      "video": false,
+      "aliases": [
+       {
+        "name": "The Ghost of You (Live)",
+        "primary": null,
+        "locale": null,
+        "type": null,
+        "ended": false,
+        "type-id": null,
+        "sort-name": "The Ghost of You (Live)",
+        "begin": null,
+        "end": null
+       }
+      ],
+      "first-release-date": "2004-06-08",
+      "disambiguation": "",
+      "title": "The Ghost of You",
+      "length": 202771
+     },
+     "length": 203426,
+     "title": "The Ghost of You",
+     "position": 6,
+     "id": "bd4528ac-61fb-36f5-a9c2-b47b40bbe658",
+     "artist-credit": [
+      {
+       "name": "My Chemical Romance",
+       "joinphrase": "",
+       "artist": {
+        "sort-name": "My Chemical Romance",
+        "country": "US",
+        "aliases": [
+         {
+          "end": null,
+          "begin": null,
+          "sort-name": "MCR",
+          "type": "Artist name",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "primary": false,
+          "locale": "en",
+          "name": "MCR"
+         },
+         {
+          "type": "Artist name",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "sort-name": "My Chem",
+          "name": "My Chem",
+          "primary": false,
+          "locale": "en",
+          "end": null,
+          "begin": null
+         }
+        ],
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "disambiguation": "",
+        "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+        "name": "My Chemical Romance"
+       }
+      }
+     ]
+    },
+    {
+     "id": "c3f4bb7a-775f-3267-ac41-618309b2cc31",
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "My Chemical Romance",
+        "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+        "disambiguation": "",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "aliases": [
+         {
+          "end": null,
+          "begin": null,
+          "type": "Artist name",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "sort-name": "MCR",
+          "name": "MCR",
+          "primary": false,
+          "locale": "en"
+         },
+         {
+          "type": "Artist name",
+          "ended": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "sort-name": "My Chem",
+          "name": "My Chem",
+          "primary": false,
+          "locale": "en",
+          "end": null,
+          "begin": null
+         }
+        ],
+        "sort-name": "My Chemical Romance",
+        "country": "US"
+       },
+       "name": "My Chemical Romance",
+       "joinphrase": ""
+      }
+     ],
+     "number": "7",
+     "recording": {
+      "length": 217733,
+      "title": "The Jetset Life Is Gonna Kill You",
+      "disambiguation": "",
+      "video": false,
+      "first-release-date": "2004-06-08",
+      "aliases": [],
+      "id": "5d8edbf7-69c0-402b-b29a-67e67d7fac3d",
+      "isrcs": [
+       "USRE10400662",
+       "USRE11600527"
+      ],
+      "artist-credit": [
+       {
+        "artist": {
+         "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+         "name": "My Chemical Romance",
+         "disambiguation": "",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "type": "Group",
+         "sort-name": "My Chemical Romance",
+         "country": "US"
+        },
+        "joinphrase": "",
+        "name": "My Chemical Romance"
+       }
+      ],
+      "genres": [
+       {
+        "disambiguation": "",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "count": 1,
+        "name": "alternative rock"
+       },
+       {
+        "name": "emo",
+        "count": 2,
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3",
+        "name": "punk",
+        "count": 2
+       },
+       {
+        "disambiguation": "",
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "count": 2,
+        "name": "rock"
+       }
+      ]
+     },
+     "length": 217733,
+     "title": "The Jetset Life Is Gonna Kill You",
+     "position": 7
+    },
+    {
+     "position": 8,
+     "title": "Interlude",
+     "length": 57173,
+     "number": "8",
+     "recording": {
+      "title": "Interlude",
+      "disambiguation": "",
+      "length": 57173,
+      "id": "f513057d-d42a-4560-9b83-b6f1a61455bb",
+      "isrcs": [
+       "USRE10400663",
+       "USRE11600528"
+      ],
+      "artist-credit": [
+       {
+        "name": "My Chemical Romance",
+        "joinphrase": "",
+        "artist": {
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "type": "Group",
+         "country": "US",
+         "sort-name": "My Chemical Romance",
+         "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+         "name": "My Chemical Romance",
+         "disambiguation": ""
+        }
+       }
+      ],
+      "genres": [
+       {
+        "count": 2,
+        "name": "emo",
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3",
+        "name": "punk",
+        "count": 5
+       },
+       {
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "name": "rock",
+        "count": 2,
+        "disambiguation": ""
+       }
+      ],
+      "video": false,
+      "aliases": [],
+      "first-release-date": "2004-06-08"
+     },
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "My Chemical Romance",
+       "artist": {
+        "disambiguation": "",
+        "name": "My Chemical Romance",
+        "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+        "aliases": [
+         {
+          "sort-name": "MCR",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "type": "Artist name",
+          "locale": "en",
+          "primary": false,
+          "name": "MCR",
+          "end": null,
+          "begin": null
+         },
+         {
+          "sort-name": "My Chem",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "type": "Artist name",
+          "locale": "en",
+          "primary": false,
+          "name": "My Chem",
+          "end": null,
+          "begin": null
+         }
+        ],
+        "country": "US",
+        "sort-name": "My Chemical Romance",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+       }
+      }
+     ],
+     "id": "d3af2767-1f30-31a9-b3dd-63296c29842c"
+    },
+    {
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "country": "US",
+        "sort-name": "My Chemical Romance",
+        "aliases": [
+         {
+          "begin": null,
+          "end": null,
+          "primary": false,
+          "locale": "en",
+          "name": "MCR",
+          "sort-name": "MCR",
+          "type": "Artist name",
+          "ended": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+         },
+         {
+          "type": "Artist name",
+          "ended": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "sort-name": "My Chem",
+          "name": "My Chem",
+          "primary": false,
+          "locale": "en",
+          "end": null,
+          "begin": null
+         }
+        ],
+        "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+        "name": "My Chemical Romance",
+        "disambiguation": ""
+       },
+       "joinphrase": "",
+       "name": "My Chemical Romance"
+      }
+     ],
+     "id": "1afd8b15-5639-3d6b-a757-a7230b5d7051",
+     "position": 9,
+     "title": "Thank You for the Venom",
+     "length": 221093,
+     "recording": {
+      "title": "Thank You for the Venom",
+      "disambiguation": "",
+      "length": 221093,
+      "id": "2b8ec7ec-7640-4aaf-b050-60c93e784294",
+      "isrcs": [
+       "USRE10400664",
+       "USRE11600529"
+      ],
+      "artist-credit": [
+       {
+        "artist": {
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "sort-name": "My Chemical Romance",
+         "country": "US",
+         "name": "My Chemical Romance",
+         "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+         "disambiguation": ""
+        },
+        "name": "My Chemical Romance",
+        "joinphrase": ""
+       }
+      ],
+      "genres": [
+       {
+        "disambiguation": "",
+        "name": "alternative rock",
+        "count": 2,
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18"
+       },
+       {
+        "disambiguation": "",
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "name": "emo",
+        "count": 3
+       },
+       {
+        "disambiguation": "",
+        "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab",
+        "count": 1,
+        "name": "hard rock"
+       },
+       {
+        "disambiguation": "",
+        "name": "punk",
+        "count": 2,
+        "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3"
+       },
+       {
+        "name": "rock",
+        "count": 2,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": ""
+       }
+      ],
+      "video": false,
+      "aliases": [
+       {
+        "end": null,
+        "begin": null,
+        "type": null,
+        "ended": false,
+        "type-id": null,
+        "sort-name": "Thank You for the Venom (Live)",
+        "name": "Thank You for the Venom (Live)",
+        "primary": null,
+        "locale": null
+       }
+      ],
+      "first-release-date": "2004-06-08"
+     },
+     "number": "9"
+    },
+    {
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "",
+        "name": "My Chemical Romance",
+        "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+        "aliases": [
+         {
+          "type": "Artist name",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "sort-name": "MCR",
+          "name": "MCR",
+          "primary": false,
+          "locale": "en",
+          "end": null,
+          "begin": null
+         },
+         {
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "type": "Artist name",
+          "sort-name": "My Chem",
+          "name": "My Chem",
+          "locale": "en",
+          "primary": false
+         }
+        ],
+        "sort-name": "My Chemical Romance",
+        "country": "US",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+       },
+       "joinphrase": "",
+       "name": "My Chemical Romance"
+      }
+     ],
+     "id": "628161ea-bde8-32f2-8bef-8ba3b4366193",
+     "position": 10,
+     "title": "Hang ’Em High",
+     "length": 167533,
+     "recording": {
+      "artist-credit": [
+       {
+        "name": "My Chemical Romance",
+        "joinphrase": "",
+        "artist": {
+         "disambiguation": "",
+         "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+         "name": "My Chemical Romance",
+         "sort-name": "My Chemical Romance",
+         "country": "US",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "type": "Group"
+        }
+       }
+      ],
+      "genres": [
+       {
+        "name": "emo",
+        "count": 2,
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "count": 3,
+        "name": "punk",
+        "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3"
+       },
+       {
+        "count": 2,
+        "name": "rock",
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": ""
+       }
+      ],
+      "id": "78b7bc78-8222-4c36-a842-07e86b342503",
+      "isrcs": [
+       "USRE10400665",
+       "USRE11600530"
+      ],
+      "video": false,
+      "first-release-date": "2004-06-08",
+      "aliases": [
+       {
+        "begin": null,
+        "end": null,
+        "locale": null,
+        "primary": null,
+        "name": "Hang 'em High",
+        "sort-name": "Hang 'em High",
+        "type-id": null,
+        "ended": false,
+        "type": null
+       }
+      ],
+      "disambiguation": "",
+      "title": "Hang ’Em High",
+      "length": 167533
+     },
+     "number": "10"
+    },
+    {
+     "length": 210866,
+     "recording": {
+      "first-release-date": "2004-06-08",
+      "aliases": [
+       {
+        "end": null,
+        "begin": null,
+        "type": null,
+        "type-id": null,
+        "ended": false,
+        "sort-name": "It's Not a Fashion Statement, It's a Death Wish",
+        "name": "It's Not a Fashion Statement, It's a Death Wish",
+        "primary": null,
+        "locale": null
+       }
+      ],
+      "video": false,
+      "isrcs": [
+       "USRE10400666",
+       "USRE11600531"
+      ],
+      "id": "e7ff15f6-bdd4-49ac-8310-475189b7e54a",
+      "genres": [
+       {
+        "disambiguation": "",
+        "count": 1,
+        "name": "alternative rock",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18"
+       },
+       {
+        "count": 1,
+        "name": "emo",
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3",
+        "count": 3,
+        "name": "punk"
+       },
+       {
+        "name": "rock",
+        "count": 2,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": ""
+       }
+      ],
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "name": "My Chemical Romance",
+        "artist": {
+         "name": "My Chemical Romance",
+         "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+         "disambiguation": "",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "country": "US",
+         "sort-name": "My Chemical Romance"
+        }
+       }
+      ],
+      "length": 210866,
+      "title": "It’s Not a Fashion Statement, It’s a Deathwish",
+      "disambiguation": ""
+     },
+     "number": "11",
+     "position": 11,
+     "title": "It’s Not a Fashion Statement, It’s a Deathwish",
+     "artist-credit": [
+      {
+       "name": "My Chemical Romance",
+       "joinphrase": "",
+       "artist": {
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "aliases": [
+         {
+          "name": "MCR",
+          "primary": false,
+          "locale": "en",
+          "type": "Artist name",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "sort-name": "MCR",
+          "begin": null,
+          "end": null
+         },
+         {
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "type": "Artist name",
+          "sort-name": "My Chem",
+          "name": "My Chem",
+          "locale": "en",
+          "primary": false,
+          "end": null,
+          "begin": null
+         }
+        ],
+        "sort-name": "My Chemical Romance",
+        "country": "US",
+        "name": "My Chemical Romance",
+        "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+        "disambiguation": ""
+       }
+      }
+     ],
+     "id": "057ae001-6103-3097-9a3f-30fdaf117445"
+    },
+    {
+     "title": "Cemetery Drive",
+     "position": 12,
+     "recording": {
+      "title": "Cemetery Drive",
+      "disambiguation": "",
+      "length": 188066,
+      "isrcs": [
+       "USRE10400667",
+       "USRE11600532"
+      ],
+      "id": "2fa14586-f809-4e7d-8db1-5c9d1418d45b",
+      "genres": [
+       {
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "count": 1,
+        "name": "alternative rock",
+        "disambiguation": ""
+       },
+       {
+        "name": "emo",
+        "count": 2,
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3",
+        "name": "punk",
+        "count": 2
+       },
+       {
+        "disambiguation": "",
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "count": 2,
+        "name": "rock"
+       }
+      ],
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "name": "My Chemical Romance",
+        "artist": {
+         "sort-name": "My Chemical Romance",
+         "country": "US",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "disambiguation": "",
+         "name": "My Chemical Romance",
+         "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+        }
+       }
+      ],
+      "first-release-date": "2004-06-08",
+      "aliases": [],
+      "video": false
+     },
+     "number": "12",
+     "length": 188066,
+     "id": "e99c1607-4c31-3f1b-917f-1897490a4f83",
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "",
+        "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+        "name": "My Chemical Romance",
+        "sort-name": "My Chemical Romance",
+        "country": "US",
+        "aliases": [
+         {
+          "end": null,
+          "begin": null,
+          "sort-name": "MCR",
+          "type": "Artist name",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "primary": false,
+          "locale": "en",
+          "name": "MCR"
+         },
+         {
+          "end": null,
+          "begin": null,
+          "type": "Artist name",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "sort-name": "My Chem",
+          "name": "My Chem",
+          "primary": false,
+          "locale": "en"
+         }
+        ],
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group"
+       },
+       "name": "My Chemical Romance",
+       "joinphrase": ""
+      }
+     ]
+    },
+    {
+     "id": "66958326-659f-33bf-a66e-bc9504513f16",
+     "artist-credit": [
+      {
+       "name": "My Chemical Romance",
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "",
+        "name": "My Chemical Romance",
+        "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+        "aliases": [
+         {
+          "end": null,
+          "begin": null,
+          "sort-name": "MCR",
+          "type": "Artist name",
+          "ended": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "primary": false,
+          "locale": "en",
+          "name": "MCR"
+         },
+         {
+          "begin": null,
+          "end": null,
+          "name": "My Chem",
+          "locale": "en",
+          "primary": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "ended": false,
+          "type": "Artist name",
+          "sort-name": "My Chem"
+         }
+        ],
+        "sort-name": "My Chemical Romance",
+        "country": "US",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+       }
+      }
+     ],
+     "recording": {
+      "length": 231773,
+      "title": "I Never Told You What I Do for a Living",
+      "disambiguation": "",
+      "aliases": [],
+      "first-release-date": "2004-06-08",
+      "video": false,
+      "isrcs": [
+       "USRE10400668",
+       "USRE11600533"
+      ],
+      "id": "5d2523c0-a914-4a3a-ba31-991eb9a81bc9",
+      "genres": [
+       {
+        "count": 1,
+        "name": "alternative rock",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "count": 2,
+        "name": "emo",
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a"
+       },
+       {
+        "disambiguation": "",
+        "name": "punk",
+        "count": 2,
+        "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3"
+       },
+       {
+        "disambiguation": "",
+        "name": "rock",
+        "count": 2,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+       }
+      ],
+      "artist-credit": [
+       {
+        "name": "My Chemical Romance",
+        "joinphrase": "",
+        "artist": {
+         "country": "US",
+         "sort-name": "My Chemical Romance",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "disambiguation": "",
+         "name": "My Chemical Romance",
+         "id": "c07f0676-9143-4217-8a9f-4c26bd636f13"
+        }
+       }
+      ]
+     },
+     "number": "13",
+     "length": 231773,
+     "title": "I Never Told You What I Do for a Living",
+     "position": 13
+    }
+   ],
+   "title": ""
+  }
+ ],
+ "asin": "B00025ETIW",
+ "text-representation": {
+  "language": "eng",
+  "script": "Latn"
+ },
+ "release-group": {
+  "id": "1d563513-87dc-308f-8bac-418fab4054cf",
+  "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+  "secondary-types": [],
+  "artist-credit": [
+   {
+    "joinphrase": "",
+    "name": "My Chemical Romance",
+    "artist": {
+     "country": "US",
+     "sort-name": "My Chemical Romance",
+     "aliases": [
+      {
+       "locale": "en",
+       "primary": false,
+       "name": "MCR",
+       "sort-name": "MCR",
+       "ended": false,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "type": "Artist name",
+       "begin": null,
+       "end": null
+      },
+      {
+       "begin": null,
+       "end": null,
+       "name": "My Chem",
+       "primary": false,
+       "locale": "en",
+       "type": "Artist name",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "ended": false,
+       "sort-name": "My Chem"
+      }
+     ],
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "type": "Group",
+     "disambiguation": "",
+     "id": "c07f0676-9143-4217-8a9f-4c26bd636f13",
+     "name": "My Chemical Romance"
+    }
+   }
+  ],
+  "genres": [
+   {
+    "disambiguation": "",
+    "count": 3,
+    "name": "alternative punk",
+    "id": "e096efc6-6c9c-4240-b627-d7bbb5e8fa2a"
+   },
+   {
+    "disambiguation": "",
+    "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+    "count": 3,
+    "name": "emo"
+   },
+   {
+    "count": 3,
+    "name": "emo pop",
+    "id": "17466ce1-b750-4f75-9341-c68b16531ba3",
+    "disambiguation": ""
+   },
+   {
+    "disambiguation": "",
+    "id": "60e21d01-ce21-4127-86b7-aada79558dab",
+    "name": "pop punk",
+    "count": 5
+   },
+   {
+    "disambiguation": "",
+    "count": 1,
+    "name": "pop rock",
+    "id": "797e2e85-5ffd-495c-a757-8b4079052f0e"
+   },
+   {
+    "id": "30335a76-0814-4202-b8a1-31d8b987e4d8",
+    "name": "pop screamo",
+    "count": 2,
+    "disambiguation": ""
+   },
+   {
+    "name": "post-hardcore",
+    "count": 2,
+    "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e",
+    "disambiguation": ""
+   },
+   {
+    "disambiguation": "",
+    "count": 3,
+    "name": "punk",
+    "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3"
+   },
+   {
+    "count": 3,
+    "name": "rock",
+    "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+    "disambiguation": ""
+   }
+  ],
+  "primary-type": "Album",
+  "secondary-type-ids": [],
+  "aliases": [],
+  "first-release-date": "2004-01-08",
+  "title": "Three Cheers for Sweet Revenge",
+  "disambiguation": "",
+  "relations": [
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "attributes": [],
+    "type": "artists and repertoire",
+    "ended": false,
+    "type-id": "25dd0db4-189f-436c-a610-aacb979f13e2",
+    "begin": null,
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-ids": {},
+    "artist": {
+     "sort-name": "Aaronson, Craig",
+     "country": "US",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Craig Aaronson",
+     "id": "1978b4cf-5158-4599-9937-cf49a13b0526"
+    },
+    "attribute-values": {}
+   },
+   {
+    "begin": null,
+    "end": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "type-id": "01018437-91d8-36b9-bf89-3f885d53b5bd",
+    "type": "part of",
+    "attributes": [
+     "number"
+    ],
+    "ordering-key": 34,
+    "series": {
+     "type": "Release group series",
+     "type-id": "4c1c4949-7b6c-3a2d-9d54-a50a27e4fa77",
+     "name": "40 Best Albums of the Year",
+     "id": "7bf99362-575b-45b4-bc10-9781ce40381c",
+     "disambiguation": "SPIN magazine, 2005-01"
+    },
+    "direction": "forward",
+    "target-type": "series",
+    "attribute-values": {
+     "number": "34"
+    },
+    "attribute-ids": {
+     "number": "a59c5830-5ec7-38fe-9a21-c7ea54f6650a"
+    }
+   },
+   {
+    "url": {
+     "id": "7378bed8-914b-447d-b2a4-33d0f5068853",
+     "resource": "https://www.allmusic.com/album/mw0000738265"
+    },
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type": "allmusic",
+    "ended": false,
+    "type-id": "a50a1d20-2b20-4d2c-9a29-eb771dd78386",
+    "attributes": []
+   },
+   {
+    "url": {
+     "resource": "https://www.last.fm/music/My+Chemical+Romance/Three+Cheers+for+Sweet+Revenge",
+     "id": "48dc6492-48b4-4bbd-8abc-539dfe2e6ba0"
+    },
+    "direction": "forward",
+    "target-type": "url",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "begin": null,
+    "end": null,
+    "source-credit": "",
+    "target-credit": "",
+    "type-id": "5849de4a-78ae-4876-975d-2181107e70b7",
+    "ended": false,
+    "type": "discography entry",
+    "attributes": []
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "type": "discogs",
+    "ended": false,
+    "type-id": "99e550f3-5ab4-3110-b5b9-fe01d970b126",
+    "attributes": [],
+    "begin": null,
+    "end": null,
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "url": {
+     "resource": "https://www.discogs.com/master/729401",
+     "id": "91d4ac87-7cc5-4dc1-bbfd-429b4f818d28"
+    }
+   },
+   {
+    "begin": null,
+    "end": null,
+    "source-credit": "",
+    "target-credit": "",
+    "attributes": [],
+    "ended": false,
+    "type-id": "156344d3-da8b-40c6-8b10-7b1c22727124",
+    "type": "lyrics",
+    "url": {
+     "id": "38b100c6-997e-4117-9e9b-36867d04d06f",
+     "resource": "https://genius.com/albums/My-chemical-romance/Three-cheers-for-sweet-revenge"
+    },
+    "direction": "forward",
+    "target-type": "url",
+    "attribute-ids": {},
+    "attribute-values": {}
+   },
+   {
+    "direction": "forward",
+    "target-type": "url",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "url": {
+     "resource": "https://rateyourmusic.com/release/album/my-chemical-romance/three-cheers-for-sweet-revenge/",
+     "id": "5648a2f0-f5ac-4202-8fef-8840b94baa9f"
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "attributes": [],
+    "ended": false,
+    "type-id": "38320e40-9f4a-3ae7-8cb2-3f3c9c5d856d",
+    "type": "other databases",
+    "begin": null,
+    "end": null
+   },
+   {
+    "direction": "forward",
+    "target-type": "url",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "url": {
+     "id": "e87793c6-da0c-4dc2-ad1e-1b8bb534dc5b",
+     "resource": "https://www.musik-sammler.de/album/my-chemical-romance-three-cheers-for-sweet-revenge-69441/"
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "type-id": "38320e40-9f4a-3ae7-8cb2-3f3c9c5d856d",
+    "ended": false,
+    "type": "other databases",
+    "attributes": [],
+    "begin": null,
+    "end": null
+   },
+   {
+    "url": {
+     "id": "b6f4cfe5-f274-4cbf-b4a7-4275e0bdad80",
+     "resource": "https://www.offiziellecharts.de/charts/album-details-11860"
+    },
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "source-credit": "",
+    "attributes": [],
+    "type": "other databases",
+    "ended": false,
+    "type-id": "38320e40-9f4a-3ae7-8cb2-3f3c9c5d856d"
+   },
+   {
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "url": {
+     "resource": "https://www.spirit-of-rock.com/en/album/Three_Cheers_for_Sweet_Revenge/3222",
+     "id": "b5c38399-f9ea-4178-98c2-073c79a2f0a2"
+    },
+    "target-credit": "",
+    "source-credit": "",
+    "type": "other databases",
+    "ended": false,
+    "type-id": "38320e40-9f4a-3ae7-8cb2-3f3c9c5d856d",
+    "attributes": [],
+    "begin": null,
+    "end": null
+   },
+   {
+    "url": {
+     "resource": "https://pitchfork.com/reviews/albums/my-chemical-romance-three-cheers-for-sweet-revenge/",
+     "id": "eddb80c9-bd51-4b22-a1bf-2fd4bc486466"
+    },
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type": "review",
+    "ended": false,
+    "type-id": "c3ac9c3b-f546-4d15-873f-b294d2c1b708",
+    "attributes": []
+   },
+   {
+    "end": null,
+    "begin": null,
+    "type-id": "b988d08c-5d86-4a57-9557-c83b399e3580",
+    "ended": false,
+    "type": "wikidata",
+    "attributes": [],
+    "source-credit": "",
+    "target-credit": "",
+    "url": {
+     "resource": "https://www.wikidata.org/wiki/Q854644",
+     "id": "a8de6f7e-1fd6-49ed-9827-48b8f9b3b3e7"
+    },
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward",
+    "target-type": "url"
+   }
+  ]
+ },
+ "status": "Official",
+ "barcode": "093624861522",
+ "date": "2004-06-08",
+ "label-info": [
+  {
+   "catalog-number": "48615-2",
+   "label": {
+    "name": "Reprise Records",
+    "id": "af6d6f49-2b4d-40fe-86d4-241906772b59",
+    "genres": [
+     {
+      "name": "alternative rock",
+      "count": 2,
+      "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+      "disambiguation": ""
+     },
+     {
+      "id": "89255676-1f14-4dd8-bbad-fca839d6aff4",
+      "name": "electronic",
+      "count": 2,
+      "disambiguation": ""
+     },
+     {
+      "disambiguation": "",
+      "id": "52faa157-6bad-4d86-a0ab-d4dec7d2513c",
+      "count": 1,
+      "name": "hip hop"
+     },
+     {
+      "disambiguation": "",
+      "id": "911c7bbb-172d-4df8-9478-dbff4296e791",
+      "name": "pop",
+      "count": 1
+     },
+     {
+      "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3",
+      "name": "punk",
+      "count": 1,
+      "disambiguation": ""
+     },
+     {
+      "disambiguation": "",
+      "count": 2,
+      "name": "rock",
+      "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+     },
+     {
+      "disambiguation": "",
+      "name": "ska",
+      "count": 1,
+      "id": "65877068-2116-4af6-89a2-838179a7e103"
+     },
+     {
+      "count": 1,
+      "name": "synth-pop",
+      "id": "988e91a3-3341-416d-b7f8-7dbef6848dac",
+      "disambiguation": ""
+     }
+    ],
+    "disambiguation": "",
+    "type": null,
+    "type-id": null,
+    "aliases": [
+     {
+      "name": "Reprise",
+      "primary": null,
+      "locale": null,
+      "type": null,
+      "ended": false,
+      "type-id": null,
+      "sort-name": "Reprise",
+      "begin": null,
+      "end": null
+     }
+    ],
+    "label-code": 322,
+    "sort-name": "Reprise Records"
+   }
+  }
+ ],
+ "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+ "quality": "normal"
+}

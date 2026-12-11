@@ -1,0 +1,213 @@
+// The only file allowed to contain colour and size literals.
+// Screens must
+// reference Theme.* tokens only (enforced by scripts/check-theme-literals.sh).
+
+import { Palette } from "std-widgets.slint";
+
+export enum ThemeMode { system, light, dark }
+
+export global Theme {
+    // Set from Rust when the user picks a theme.
+    in-out property <ThemeMode> mode: ThemeMode.system;
+    // App-level text scaling (Settings > Appearance > Text size), 1 to
+    // 1.5. Sizes that hold text grow with it; the rest stay put.
+    in-out property <float> text-scale: 1.0;
+
+    // "System" follows the OS colour scheme live via Slint's Palette.
+    // Rust also sets Palette.color-scheme to the user's pick, so the
+    // built-in text boxes and drop-downs match (they follow Palette, not
+    // Theme). For "System" it sets it back to `unknown`, which makes the
+    // Fluent palette follow the OS again; its background then tells which.
+    out property <bool> dark: mode == ThemeMode.dark
+        || (mode == ThemeMode.system && (Palette.color-scheme == ColorScheme.dark
+            || (Palette.color-scheme == ColorScheme.unknown && Palette.background == fluent-dark-bg)));
+    // The Fluent style's dark window background (Slint 1.19 styling.slint).
+    property <brush> fluent-dark-bg: #1c1c1c;
+
+    // Colours
+    out property <brush> bg: dark ? #121212 : #ffffff;
+    out property <brush> surface: dark ? #1e1e1e : #f3f3f3;
+    out property <brush> surface-raised: dark ? #2a2a2a : #e6e6e6;
+    out property <brush> border: dark ? #3a3a3a : #d0d0d0;
+    out property <brush> text: dark ? #f0f0f0 : #1a1a1a;
+    out property <brush> text-muted: dark ? #a0a0a0 : #5a5a5a;
+    out property <brush> accent: dark ? #5aa9ff : #0060c0;
+    out property <brush> accent-hover: dark ? #7dbcff : #004f9e;
+    out property <brush> on-accent: dark ? #000000 : #ffffff;
+    out property <brush> danger: dark ? #ff6b6b : #c42b1c;
+    out property <brush> success: dark ? #6ccb5f : #107c10;
+    out property <brush> focus-ring: accent;
+    // Text boxes. The Fluent style's own box is nearly white with a faint
+    // edge, which vanishes on the light theme's grey cards (the Windows test PC
+    // PC, 8 Dec 2026), so every text box sits in a frame of these.
+    out property <brush> field-bg: dark ? #2b2b2b : #ffffff;
+    out property <brush> field-border: dark ? #707070 : #8a8a8a;
+
+    // Type scale
+    out property <length> font-small: 12px * text-scale;
+    out property <length> font-body: 15px * text-scale;
+    out property <length> font-title: 22px * text-scale;
+    out property <length> font-display: 30px * text-scale;
+    out property <int> weight-normal: 400;
+    out property <int> weight-semibold: 600;
+    out property <int> weight-bold: 700;
+
+    // Spacing, radii, borders
+    out property <length> space-xs: 4px;
+    out property <length> space-s: 8px;
+    out property <length> space-m: 16px;
+    out property <length> space-l: 24px;
+    out property <length> space-xl: 40px;
+    out property <length> radius-s: 4px;
+    out property <length> radius-m: 8px;
+    out property <length> border-width: 1px;
+    out property <length> focus-width: 2px;
+
+    // Component sizes
+    out property <length> sidebar-width: 220px + (text-scale - 1) * 160px;
+    // Icons only.
+    out property <length> sidebar-collapsed-width: 64px;
+    // The app's name at the top of the sidebar (and the room it takes).
+    out property <length> font-app-name: 18px * text-scale;
+    out property <length> sidebar-header-height: 72px * text-scale;
+    // The folded sidebar's "CD" badge in place of the name.
+    out property <length> sidebar-badge-size: 36px;
+    out property <duration> sidebar-animation: 180ms;
+    out property <length> nav-item-height: 44px * text-scale;
+    out property <length> button-height: 44px * text-scale;
+    out property <length> button-min-width: 120px * text-scale;
+    out property <length> now-playing-height: 96px;
+    // Fits a 1366 x 768 laptop at 125% scaling (the Windows test PC): about
+    // 1078 x 529 inside the window frame, above the taskbar.
+    out property <length> window-min-width: 960px;
+    out property <length> window-min-height: 520px;
+    // Opening size; above compact-*, so the drive list shows, not the
+    // drive menu. Smaller screens: the window is fitted to the screen on
+    // Windows (crates/app/src/window_size.rs).
+    out property <length> window-width: 1100px;
+    out property <length> window-height: 720px;
+    out property <length> content-max-width: 720px;
+
+    // Music screens
+    out property <length> album-tile-width: 160px;
+    out property <length> album-cover-large: 240px;
+    out property <length> album-cover-medium: 160px;
+    // Below this window size, covers get smaller.
+    out property <length> compact-width: 1000px * text-scale;
+    out property <length> compact-height: 700px * text-scale;
+    out property <length> artist-list-width: 260px;
+    out property <length> row-height: 40px * text-scale;
+    out property <length> track-number-width: 40px;
+    out property <length> duration-width: 56px * text-scale;
+    out property <length> bitrate-width: 90px * text-scale;
+    out property <length> search-width: 280px * text-scale;
+    out property <length> sort-width: 180px * text-scale;
+
+    // Now playing
+    out property <length> bar-cover-size: 56px;
+    // Now Playing screen. The cover and the words follow the window: the
+    // cover fills the left part (less room for the words under it), the
+    // lyrics grow with the height. Sizes are clamped to these bounds.
+    // The left part's share of the width.
+    out property <float> now-side-ratio: 0.44;
+    out property <length> now-cover-min: 200px;
+    out property <length> now-cover-max: 560px;
+    // Kept free under the cover for the title, artist and album.
+    out property <length> now-info-room: 190px * text-scale;
+    out property <length> now-side-padding: 64px;
+    out property <length> now-cover-radius: 12px;
+    out property <length> now-cover-shadow-blur: 56px;
+    out property <length> now-cover-shadow-y: 18px;
+    out property <brush> now-cover-shadow: dark ? #000000b0 : #00000048;
+    // Paused, the cover sinks back a little.
+    out property <float> now-cover-paused-scale: 0.93;
+    out property <duration> now-cover-animation: 450ms;
+    out property <length> now-info-gap: 12px;
+    out property <length> now-text-spacing: 6px;
+    out property <length> now-columns-gap: 24px;
+    // Title and artist as parts of the cover's size, then clamped.
+    out property <float> now-title-ratio: 0.07;
+    out property <length> font-now-title-max: 34px * text-scale;
+    out property <float> now-artist-ratio: 0.045;
+    out property <length> font-now-artist-max: 22px * text-scale;
+    // The cover's colours stretched behind the screen, under this veil.
+    out property <brush> now-wash-veil: dark ? #121212b8 : #ffffffb0;
+    // The bottom bar over the wash.
+    out property <brush> now-bar-over-wash: dark ? #00000050 : #ffffff70;
+    out property <length> icon-size: 24px;
+    out property <length> icon-size-small: 20px;
+    // The turning ring shown while something is looked up online.
+    out property <length> spinner-size: 18px;
+    out property <length> spinner-stroke: 2.5px;
+    out property <duration> spinner-turn: 900ms;
+    out property <length> icon-button-size: 40px;
+    out property <length> icon-button-large: 48px;
+    out property <length> icon-button-small: 32px;
+    // Each side of the bottom bar (cover and title, volume): the same
+    // width, so the play controls stay in the middle.
+    out property <length> bar-side-min-width: 180px;
+    out property <length> seek-bar-height: 20px;
+    out property <length> seek-track-height: 4px;
+    out property <length> seek-handle-size: 12px;
+    // Play controls and seek bar in the bottom bar (the sides take the rest).
+    out property <length> bar-controls-width: 380px;
+    out property <length> bar-volume-width: 90px;
+    // Lyrics: the font follows the screen's height, between these sizes.
+    out property <length> font-lyric: 18px * text-scale;
+    out property <length> font-lyric-max: 36px * text-scale;
+    out property <float> lyric-font-ratio: 0.042;
+    // Line gap and line width, as parts of the font size.
+    out property <float> lyric-spacing-ratio: 0.6;
+    out property <float> lyric-width-ems: 22;
+    // Synced lyrics: the sung line is bright and full size; the others
+    // fade with their distance from it and shrink a little.
+    out property <float> lyric-near-opacity: 0.5;
+    out property <float> lyric-opacity-step: 0.08;
+    out property <float> lyric-far-opacity: 0.2;
+    out property <float> lyric-hover-opacity: 0.85;
+    out property <float> lyric-other-scale: 0.92;
+    out property <duration> lyric-animation: 450ms;
+    out property <duration> lyric-scroll-animation: 600ms;
+    // The Music screen's back arrow sliding in and out.
+    out property <duration> pop-animation: 150ms;
+    out property <duration> lyric-follow-delay: 10ms;
+
+    // Small buttons inside list rows
+    out property <length> small-button-height: 30px * text-scale;
+    out property <length> small-button-min-width: 64px;
+    out property <length> dialog-width: 520px * text-scale;
+    // Settings: a part's title bar, and the labels before drop-downs.
+    out property <length> settings-header-height: 60px * text-scale;
+    out property <length> settings-label-width: 150px * text-scale;
+    out property <length> settings-field-width: 320px * text-scale;
+    out property <length> settings-short-field-width: 120px * text-scale;
+
+    // CD screen
+    out property <brush> scrim: dark ? #000000b0 : #00000070;
+    // Text on the scrim (the cover's "Change cover").
+    out property <brush> on-scrim: #ffffff;
+    out property <length> cd-cover-size: 200px;
+    // The empty cover's disc, as a part of the cover's size.
+    out property <float> cover-placeholder-ratio: 0.4;
+    // The list of drives down the left (two or more drives).
+    // 300 fitted "F: HL-DT-ST DVDRAM GP65NB60" but squeezed the track list
+    // at 1100 wide; the letter comes first, so a cut-off name still says
+    // which drive it is.
+    out property <length> drive-list-width: 260px;
+    out property <length> drive-row-height: 64px * text-scale;
+    out property <length> drive-progress-height: 3px;
+    // Small window: the drive menu's width.
+    out property <length> drive-menu-width: 360px;
+    // "No CD in the drive": the big disc above the words.
+    out property <length> empty-icon-size: 96px;
+    out property <length> empty-text-width: 420px * text-scale;
+    out property <length> cd-check-width: 40px;
+    out property <length> cd-state-width: 190px * text-scale;
+    // Send screen: an album's "12 files · 312 MB".
+    out property <length> send-files-width: 140px * text-scale;
+    out property <length> cd-progress-height: 6px;
+    out property <length> picker-width: 620px * text-scale;
+    out property <length> cover-choice-size: 96px;
+    out property <length> picker-max-height: 520px;
+    out property <length> names-field-width: 320px * text-scale;
+}

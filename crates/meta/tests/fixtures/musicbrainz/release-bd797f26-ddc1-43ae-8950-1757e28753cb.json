@@ -1,0 +1,3048 @@
+{
+ "id": "bd797f26-ddc1-43ae-8950-1757e28753cb",
+ "asin": "B000002LOE",
+ "relations": [
+  {
+   "attributes": [],
+   "end": null,
+   "target-type": "artist",
+   "attribute-ids": {},
+   "artist": {
+    "type": "Person",
+    "sort-name": "Stipe, Michael",
+    "disambiguation": "",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "country": "US",
+    "id": "905a8f9b-03dc-4f47-b9bb-ecce7ea13ab1",
+    "name": "Michael Stipe"
+   },
+   "begin": null,
+   "source-credit": "",
+   "type": "art direction",
+   "target-credit": "",
+   "type-id": "f3b80a09-5ebf-4ad2-9c46-3e6bce971d1b",
+   "attribute-values": {},
+   "direction": "backward",
+   "ended": false
+  },
+  {
+   "direction": "backward",
+   "ended": false,
+   "attribute-values": {},
+   "type-id": "307e95dd-88b5-419b-8223-b146d4a0d439",
+   "target-credit": "",
+   "source-credit": "",
+   "type": "design/illustration",
+   "artist": {
+    "disambiguation": "",
+    "type": "Person",
+    "sort-name": "Stipe, Michael",
+    "name": "Michael Stipe",
+    "id": "905a8f9b-03dc-4f47-b9bb-ecce7ea13ab1",
+    "country": "US",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+   },
+   "begin": null,
+   "end": null,
+   "target-type": "artist",
+   "attribute-ids": {},
+   "attributes": []
+  },
+  {
+   "artist": {
+    "id": "d3cda86c-63fa-4c58-8db0-b0993e20d08d",
+    "country": "US",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "name": "John Keane",
+    "type": "Person",
+    "disambiguation": "US indie rock producer/engineer",
+    "sort-name": "Keane, John"
+   },
+   "begin": null,
+   "type": "engineer",
+   "source-credit": "",
+   "attributes": [],
+   "attribute-ids": {},
+   "target-type": "artist",
+   "end": null,
+   "attribute-values": {},
+   "ended": false,
+   "direction": "backward",
+   "target-credit": "",
+   "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc"
+  },
+  {
+   "ended": false,
+   "direction": "backward",
+   "attribute-values": {},
+   "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc",
+   "target-credit": "",
+   "type": "engineer",
+   "source-credit": "",
+   "artist": {
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "id": "21020697-4fbb-4453-a800-1915037daa8b",
+    "country": "US",
+    "name": "Ted Malia",
+    "disambiguation": "",
+    "type": "Person",
+    "sort-name": "Malia, Ted"
+   },
+   "begin": null,
+   "attribute-ids": {
+    "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+   },
+   "end": null,
+   "target-type": "artist",
+   "attributes": [
+    "additional"
+   ]
+  },
+  {
+   "attributes": [
+    "additional"
+   ],
+   "end": null,
+   "target-type": "artist",
+   "attribute-ids": {
+    "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+   },
+   "begin": null,
+   "artist": {
+    "disambiguation": "",
+    "sort-name": "Reiter, Michael",
+    "type": "Person",
+    "name": "Michael Reiter",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "id": "c7a34a22-6ad3-42e1-a24d-7571a37d6d83",
+    "country": "US"
+   },
+   "source-credit": "",
+   "type": "engineer",
+   "target-credit": "Mike Reiter",
+   "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc",
+   "attribute-values": {},
+   "direction": "backward",
+   "ended": false
+  },
+  {
+   "target-credit": "",
+   "type-id": "67555849-61e5-455b-96e3-29733f0115f5",
+   "attribute-values": {},
+   "ended": false,
+   "direction": "backward",
+   "attributes": [
+    "percussion"
+   ],
+   "attribute-ids": {
+    "percussion": "8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+   },
+   "attribute-credits": {},
+   "target-type": "artist",
+   "end": null,
+   "begin": null,
+   "artist": {
+    "name": "Bill Berry",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "id": "098ae3cc-2ca3-4fb2-a6d8-2a7c1a6b3565",
+    "country": "US",
+    "sort-name": "Berry, Bill",
+    "type": "Person",
+    "disambiguation": "R.E.M. drummer"
+   },
+   "type": "instrument",
+   "source-credit": ""
+  },
+  {
+   "direction": "backward",
+   "ended": false,
+   "attribute-values": {},
+   "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+   "target-credit": "",
+   "source-credit": "",
+   "type": "mastering",
+   "artist": {
+    "sort-name": "Marcussen, Stephen",
+    "type": "Person",
+    "disambiguation": "mastering engineer",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "country": "US",
+    "id": "f33f3ffc-02db-4fae-b283-f4c6c63bae23",
+    "name": "Stephen Marcussen"
+   },
+   "begin": null,
+   "end": null,
+   "target-type": "artist",
+   "attribute-ids": {},
+   "attributes": []
+  },
+  {
+   "attributes": [
+    "additional"
+   ],
+   "end": null,
+   "target-type": "artist",
+   "attribute-ids": {
+    "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+   },
+   "begin": null,
+   "artist": {
+    "id": "1cf825e3-c058-4aaf-9a8b-36714209768f",
+    "country": null,
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "name": "Dave Friedlander",
+    "type": "Person",
+    "sort-name": "Friedlander, Dave",
+    "disambiguation": ""
+   },
+   "source-credit": "",
+   "type": "mix",
+   "target-credit": "",
+   "type-id": "6cc958c0-533b-4540-a281-058fbb941890",
+   "attribute-values": {},
+   "direction": "backward",
+   "ended": false
+  },
+  {
+   "ended": false,
+   "direction": "backward",
+   "attribute-values": {},
+   "type-id": "6cc958c0-533b-4540-a281-058fbb941890",
+   "target-credit": "",
+   "type": "mix",
+   "source-credit": "",
+   "artist": {
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "country": null,
+    "id": "a76801a7-6649-4110-bbb7-a796ef81bb00",
+    "name": "Tom Garneau",
+    "disambiguation": "",
+    "sort-name": "Garneau, Tom",
+    "type": "Person"
+   },
+   "begin": null,
+   "attribute-ids": {
+    "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+   },
+   "end": null,
+   "target-type": "artist",
+   "attributes": [
+    "additional"
+   ]
+  },
+  {
+   "begin": "1991",
+   "type": "copyright",
+   "label": {
+    "disambiguation": "",
+    "sort-name": "R.E.M./Athens L.L.C.",
+    "type": null,
+    "label-code": null,
+    "name": "R.E.M./Athens L.L.C.",
+    "type-id": null,
+    "id": "d48080ef-38f7-43b6-bfed-768346b083c9"
+   },
+   "source-credit": "",
+   "attributes": [],
+   "attribute-ids": {},
+   "end": "1991",
+   "target-type": "label",
+   "attribute-values": {},
+   "ended": true,
+   "direction": "backward",
+   "target-credit": "R.E.M./Athens Ltd.",
+   "type-id": "2ed5a497-4f85-4b3f-831e-d341ad28c544"
+  },
+  {
+   "end": null,
+   "target-type": "url",
+   "attribute-ids": {},
+   "attributes": [],
+   "source-credit": "",
+   "type": "amazon asin",
+   "begin": null,
+   "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+   "target-credit": "",
+   "direction": "forward",
+   "ended": false,
+   "attribute-values": {},
+   "url": {
+    "id": "f0f2bf8a-e535-432f-888a-0a989dc60002",
+    "resource": "https://www.amazon.co.uk/gp/product/B000002LOE"
+   }
+  },
+  {
+   "url": {
+    "id": "c919bbf7-e0ad-4082-a2fe-08345359aeac",
+    "resource": "https://www.amazon.de/gp/product/B000002LOE"
+   },
+   "attribute-values": {},
+   "ended": false,
+   "direction": "forward",
+   "target-credit": "",
+   "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+   "begin": null,
+   "type": "amazon asin",
+   "source-credit": "",
+   "attributes": [],
+   "attribute-ids": {},
+   "target-type": "url",
+   "end": null
+  },
+  {
+   "direction": "forward",
+   "ended": false,
+   "attribute-values": {},
+   "url": {
+    "resource": "https://www.amazon.fr/gp/product/B000002LOE",
+    "id": "4dec8ddf-9fc0-49b0-9a1b-38c0aa5635ca"
+   },
+   "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+   "target-credit": "",
+   "source-credit": "",
+   "type": "amazon asin",
+   "begin": null,
+   "target-type": "url",
+   "end": null,
+   "attribute-ids": {},
+   "attributes": []
+  },
+  {
+   "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+   "target-credit": "",
+   "ended": false,
+   "direction": "forward",
+   "url": {
+    "resource": "https://www.discogs.com/release/418054",
+    "id": "cb046659-9f7d-4d1b-aa31-4bf93f3c2314"
+   },
+   "attribute-values": {},
+   "attribute-ids": {},
+   "end": null,
+   "target-type": "url",
+   "attributes": [],
+   "type": "discogs",
+   "source-credit": "",
+   "begin": null
+  },
+  {
+   "end": null,
+   "target-type": "url",
+   "attribute-ids": {},
+   "attributes": [],
+   "source-credit": "",
+   "type": "discogs",
+   "begin": null,
+   "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+   "target-credit": "",
+   "direction": "forward",
+   "ended": false,
+   "attribute-values": {},
+   "url": {
+    "id": "f80c2df8-effd-4986-b097-0fc7d18e59ff",
+    "resource": "https://www.discogs.com/release/5036464"
+   }
+  },
+  {
+   "target-credit": "",
+   "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+   "attribute-values": {},
+   "url": {
+    "resource": "https://www.discogs.com/release/8412654",
+    "id": "959f0d3f-5f28-4b1c-a4ff-77ccb98017bf"
+   },
+   "direction": "forward",
+   "ended": false,
+   "attributes": [],
+   "end": null,
+   "target-type": "url",
+   "attribute-ids": {},
+   "begin": null,
+   "source-credit": "",
+   "type": "discogs"
+  },
+  {
+   "type": "other databases",
+   "source-credit": "",
+   "begin": null,
+   "attribute-ids": {},
+   "target-type": "url",
+   "end": null,
+   "attributes": [],
+   "ended": false,
+   "direction": "forward",
+   "url": {
+    "resource": "https://www.musik-sammler.de/media/12211/",
+    "id": "52d5692e-79db-4621-948c-203f6499b73d"
+   },
+   "attribute-values": {},
+   "type-id": "c74dee45-3c85-41e9-a804-92ab1c654446",
+   "target-credit": ""
+  }
+ ],
+ "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+ "quality": "normal",
+ "release-group": {
+  "first-release-date": "1991-03-08",
+  "genres": [
+   {
+    "count": 1,
+    "name": "alternative country",
+    "disambiguation": "",
+    "id": "5f9cba3d-1a9f-46cd-8c49-7ed78d1f3354"
+   },
+   {
+    "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+    "disambiguation": "",
+    "name": "alternative rock",
+    "count": 16
+   },
+   {
+    "count": 3,
+    "name": "jangle pop",
+    "disambiguation": "",
+    "id": "6c207307-cac0-43cf-be8f-e2dde68a92f1"
+   },
+   {
+    "name": "pop rock",
+    "count": 4,
+    "id": "797e2e85-5ffd-495c-a757-8b4079052f0e",
+    "disambiguation": ""
+   },
+   {
+    "count": 11,
+    "name": "rock",
+    "disambiguation": "",
+    "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+   }
+  ],
+  "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+  "secondary-types": [],
+  "relations": [
+   {
+    "type-id": "01018437-91d8-36b9-bf89-3f885d53b5bd",
+    "series": {
+     "name": "Discothèque Idéale Qobuz / Qobuz Ideal Discography",
+     "id": "263a0d87-6208-4534-b766-2c20c86ae3a3",
+     "disambiguation": "",
+     "type": "Release group series",
+     "type-id": "4c1c4949-7b6c-3a2d-9d54-a50a27e4fa77"
+    },
+    "target-credit": "",
+    "ended": false,
+    "direction": "forward",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "end": null,
+    "target-type": "series",
+    "attributes": [],
+    "type": "part of",
+    "ordering-key": 159,
+    "source-credit": "",
+    "begin": null
+   },
+   {
+    "attribute-values": {
+     "number": "1992"
+    },
+    "ended": false,
+    "direction": "forward",
+    "target-credit": "",
+    "type-id": "01018437-91d8-36b9-bf89-3f885d53b5bd",
+    "series": {
+     "disambiguation": "",
+     "type": "Release group award",
+     "type-id": "133524ac-b9e4-4c6f-becb-774ab963de2f",
+     "id": "64249380-b076-4a9d-aa41-e617d81fa1c9",
+     "name": "Grammy Award: Album of the Year nominees"
+    },
+    "begin": null,
+    "type": "part of",
+    "ordering-key": 147,
+    "source-credit": "",
+    "attributes": [
+     "number"
+    ],
+    "attribute-ids": {
+     "number": "a59c5830-5ec7-38fe-9a21-c7ea54f6650a"
+    },
+    "end": null,
+    "target-type": "series"
+   },
+   {
+    "attribute-values": {
+     "number": "1992 winner"
+    },
+    "direction": "forward",
+    "ended": false,
+    "target-credit": "",
+    "series": {
+     "name": "Grammy Award: Best Alternative Music Album nominees",
+     "id": "16a89a2d-1d9e-4a29-a59b-a5e88304a75d",
+     "type-id": "133524ac-b9e4-4c6f-becb-774ab963de2f",
+     "type": "Release group award",
+     "disambiguation": ""
+    },
+    "type-id": "01018437-91d8-36b9-bf89-3f885d53b5bd",
+    "begin": null,
+    "ordering-key": 10,
+    "source-credit": "",
+    "type": "part of",
+    "attributes": [
+     "number"
+    ],
+    "end": null,
+    "target-type": "series",
+    "attribute-ids": {
+     "number": "a59c5830-5ec7-38fe-9a21-c7ea54f6650a"
+    }
+   },
+   {
+    "attribute-values": {
+     "number": "80"
+    },
+    "ended": false,
+    "direction": "forward",
+    "target-credit": "",
+    "series": {
+     "type-id": "4c1c4949-7b6c-3a2d-9d54-a50a27e4fa77",
+     "disambiguation": "",
+     "type": "Release group series",
+     "id": "c664540a-c40a-4e2b-983f-0e343cf3f337",
+     "name": "Jaguaro: One Hundred Albums You Should Remove From Your Collection Immediately"
+    },
+    "type-id": "01018437-91d8-36b9-bf89-3f885d53b5bd",
+    "begin": null,
+    "type": "part of",
+    "source-credit": "",
+    "ordering-key": 84,
+    "attributes": [
+     "number"
+    ],
+    "attribute-ids": {
+     "number": "a59c5830-5ec7-38fe-9a21-c7ea54f6650a"
+    },
+    "target-type": "series",
+    "end": null
+   },
+   {
+    "attributes": [
+     "number"
+    ],
+    "attribute-ids": {
+     "number": "a59c5830-5ec7-38fe-9a21-c7ea54f6650a"
+    },
+    "end": null,
+    "target-type": "series",
+    "begin": null,
+    "type": "part of",
+    "ordering-key": 97,
+    "source-credit": "",
+    "target-credit": "",
+    "series": {
+     "id": "acf170fe-b358-4140-9e32-93a9c7afa544",
+     "disambiguation": "",
+     "type": "Release group series",
+     "type-id": "4c1c4949-7b6c-3a2d-9d54-a50a27e4fa77",
+     "name": "The Guardian 100 Best Albums Ever"
+    },
+    "type-id": "01018437-91d8-36b9-bf89-3f885d53b5bd",
+    "attribute-values": {
+     "number": "97"
+    },
+    "ended": false,
+    "direction": "forward"
+   },
+   {
+    "type": "allmusic",
+    "source-credit": "",
+    "begin": null,
+    "attribute-ids": {},
+    "end": null,
+    "target-type": "url",
+    "attributes": [],
+    "ended": false,
+    "direction": "forward",
+    "url": {
+     "resource": "https://www.allmusic.com/album/mw0000690984",
+     "id": "9b20e911-850d-49c5-9cbc-87524458fbff"
+    },
+    "attribute-values": {},
+    "type-id": "a50a1d20-2b20-4d2c-9a29-eb771dd78386",
+    "target-credit": ""
+   },
+   {
+    "target-type": "url",
+    "end": null,
+    "attribute-ids": {},
+    "attributes": [],
+    "source-credit": "",
+    "type": "discography entry",
+    "begin": null,
+    "type-id": "5849de4a-78ae-4876-975d-2181107e70b7",
+    "target-credit": "",
+    "direction": "forward",
+    "ended": false,
+    "attribute-values": {},
+    "url": {
+     "id": "1629b902-6305-4902-aa5d-3a29a4c0729d",
+     "resource": "https://www.last.fm/music/R.E.M./Out+of+Time"
+    }
+   },
+   {
+    "end": null,
+    "target-type": "url",
+    "attribute-ids": {},
+    "attributes": [],
+    "source-credit": "",
+    "type": "discogs",
+    "begin": null,
+    "type-id": "99e550f3-5ab4-3110-b5b9-fe01d970b126",
+    "target-credit": "",
+    "direction": "forward",
+    "ended": false,
+    "attribute-values": {},
+    "url": {
+     "id": "187a3166-a7d3-4160-8ea2-04600d4fd06f",
+     "resource": "https://www.discogs.com/master/44148"
+    }
+   },
+   {
+    "url": {
+     "id": "72edf3de-5149-4497-af2d-dd62ffb1e075",
+     "resource": "https://genius.com/albums/Rem/Out-of-time"
+    },
+    "attribute-values": {},
+    "ended": false,
+    "direction": "forward",
+    "target-credit": "",
+    "type-id": "156344d3-da8b-40c6-8b10-7b1c22727124",
+    "begin": null,
+    "type": "lyrics",
+    "source-credit": "",
+    "attributes": [],
+    "attribute-ids": {},
+    "end": null,
+    "target-type": "url"
+   },
+   {
+    "url": {
+     "id": "babf01e0-fcf2-4f24-a879-2b019c147b96",
+     "resource": "https://musicmoz.org/Bands_and_Artists/R/R.E.M./Discography/Out_of_Time/"
+    },
+    "attribute-values": {},
+    "ended": false,
+    "direction": "forward",
+    "target-credit": "",
+    "type-id": "38320e40-9f4a-3ae7-8cb2-3f3c9c5d856d",
+    "begin": null,
+    "type": "other databases",
+    "source-credit": "",
+    "attributes": [],
+    "attribute-ids": {},
+    "target-type": "url",
+    "end": null
+   },
+   {
+    "attributes": [],
+    "attribute-ids": {},
+    "target-type": "url",
+    "end": null,
+    "begin": null,
+    "type": "other databases",
+    "source-credit": "",
+    "target-credit": "",
+    "type-id": "38320e40-9f4a-3ae7-8cb2-3f3c9c5d856d",
+    "url": {
+     "resource": "https://rateyourmusic.com/release/album/r_e_m/out-of-time/",
+     "id": "8f593a71-8bf4-41d2-8433-e6b77b55d474"
+    },
+    "attribute-values": {},
+    "ended": false,
+    "direction": "forward"
+   },
+   {
+    "type-id": "38320e40-9f4a-3ae7-8cb2-3f3c9c5d856d",
+    "target-credit": "",
+    "ended": false,
+    "direction": "forward",
+    "url": {
+     "id": "79e482f5-62e4-495c-8191-9d481133b2ea",
+     "resource": "https://www.musik-sammler.de/album/40623/"
+    },
+    "attribute-values": {},
+    "attribute-ids": {},
+    "end": null,
+    "target-type": "url",
+    "attributes": [],
+    "type": "other databases",
+    "source-credit": "",
+    "begin": null
+   },
+   {
+    "type-id": "38320e40-9f4a-3ae7-8cb2-3f3c9c5d856d",
+    "target-credit": "",
+    "ended": false,
+    "direction": "forward",
+    "url": {
+     "id": "be977863-409b-41c0-a78d-bfa618643d99",
+     "resource": "https://www.spirit-of-rock.com/en/album/Out_of_Time/4752"
+    },
+    "attribute-values": {},
+    "attribute-ids": {},
+    "target-type": "url",
+    "end": null,
+    "attributes": [],
+    "type": "other databases",
+    "source-credit": "",
+    "begin": null
+   },
+   {
+    "direction": "forward",
+    "ended": false,
+    "attribute-values": {},
+    "url": {
+     "resource": "https://www.bbc.co.uk/music/reviews/pr3n",
+     "id": "2639bbb7-7389-4319-a643-4ba8203eaf64"
+    },
+    "type-id": "c3ac9c3b-f546-4d15-873f-b294d2c1b708",
+    "target-credit": "",
+    "source-credit": "",
+    "type": "review",
+    "begin": null,
+    "target-type": "url",
+    "end": null,
+    "attribute-ids": {},
+    "attributes": []
+   },
+   {
+    "attribute-ids": {},
+    "target-type": "url",
+    "end": null,
+    "attributes": [],
+    "type": "wikidata",
+    "source-credit": "",
+    "begin": null,
+    "type-id": "b988d08c-5d86-4a57-9557-c83b399e3580",
+    "target-credit": "",
+    "ended": false,
+    "direction": "forward",
+    "url": {
+     "id": "fee996b8-cacd-4ee0-9d80-b87964be42e4",
+     "resource": "https://www.wikidata.org/wiki/Q284854"
+    },
+    "attribute-values": {}
+   }
+  ],
+  "id": "400a5fdd-e616-3598-a9bf-cd8275cb53d0",
+  "secondary-type-ids": [],
+  "artist-credit": [
+   {
+    "artist": {
+     "sort-name": "R.E.M.",
+     "aliases": [
+      {
+       "locale": null,
+       "sort-name": "R E M",
+       "ended": false,
+       "type": null,
+       "primary": null,
+       "begin": null,
+       "end": null,
+       "type-id": null,
+       "name": "R E M"
+      },
+      {
+       "name": "R. E. M.",
+       "type-id": null,
+       "end": null,
+       "begin": null,
+       "primary": null,
+       "sort-name": "R. E. M.",
+       "ended": false,
+       "type": null,
+       "locale": null
+      },
+      {
+       "begin": null,
+       "primary": null,
+       "ended": false,
+       "type": null,
+       "sort-name": "R.E.M",
+       "locale": null,
+       "name": "R.E.M",
+       "type-id": null,
+       "end": null
+      },
+      {
+       "end": null,
+       "type-id": null,
+       "name": "REM",
+       "locale": null,
+       "type": null,
+       "ended": false,
+       "sort-name": "REM",
+       "primary": null,
+       "begin": null
+      },
+      {
+       "locale": "ja",
+       "sort-name": "アール・イー・エム",
+       "ended": false,
+       "type": "Artist name",
+       "primary": true,
+       "begin": null,
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "アール・イー・エム"
+      }
+     ],
+     "disambiguation": "American rock band",
+     "type": "Group",
+     "name": "R.E.M.",
+     "country": "US",
+     "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+    },
+    "name": "R.E.M.",
+    "joinphrase": ""
+   }
+  ],
+  "title": "Out of Time",
+  "primary-type": "Album",
+  "disambiguation": "",
+  "aliases": []
+ },
+ "text-representation": {
+  "language": "eng",
+  "script": "Latn"
+ },
+ "release-events": [
+  {
+   "area": {
+    "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+    "type-id": null,
+    "name": "Germany",
+    "type": null,
+    "sort-name": "Germany",
+    "disambiguation": "",
+    "iso-3166-1-codes": [
+     "DE"
+    ]
+   },
+   "date": "1991-03-08"
+  },
+  {
+   "date": "1991-03-11",
+   "area": {
+    "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+    "type-id": null,
+    "name": "Europe",
+    "sort-name": "Europe",
+    "disambiguation": "",
+    "type": null,
+    "iso-3166-1-codes": [
+     "XE"
+    ]
+   }
+  }
+ ],
+ "media": [
+  {
+   "title": "",
+   "track-offset": 0,
+   "tracks": [
+    {
+     "artist-credit": [
+      {
+       "name": "R.E.M.",
+       "artist": {
+        "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+        "country": "US",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "name": "R.E.M.",
+        "aliases": [
+         {
+          "type": null,
+          "ended": false,
+          "sort-name": "R E M",
+          "locale": null,
+          "begin": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "R E M"
+         },
+         {
+          "name": "R. E. M.",
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "sort-name": "R. E. M.",
+          "locale": null
+         },
+         {
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "R.E.M",
+          "primary": null,
+          "begin": null,
+          "end": null,
+          "type-id": null,
+          "name": "R.E.M"
+         },
+         {
+          "end": null,
+          "type-id": null,
+          "name": "REM",
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "REM",
+          "primary": null,
+          "begin": null
+         },
+         {
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "end": null,
+          "name": "アール・イー・エム",
+          "type": "Artist name",
+          "ended": false,
+          "sort-name": "アール・イー・エム",
+          "locale": "ja",
+          "begin": null,
+          "primary": true
+         }
+        ],
+        "sort-name": "R.E.M.",
+        "disambiguation": "American rock band",
+        "type": "Group"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "position": 1,
+     "number": "1",
+     "id": "88aac9c5-c983-374a-b6b9-c14ba4b45edd",
+     "recording": {
+      "length": 255133,
+      "video": false,
+      "id": "64aad9b3-f3fe-4398-bc00-292bc43f79aa",
+      "genres": [
+       {
+        "disambiguation": "",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "count": 9,
+        "name": "alternative rock"
+       },
+       {
+        "count": 1,
+        "name": "ambient",
+        "id": "608b0471-7531-4854-a348-e698c69cb699",
+        "disambiguation": ""
+       },
+       {
+        "name": "jangle pop",
+        "count": 1,
+        "disambiguation": "",
+        "id": "6c207307-cac0-43cf-be8f-e2dde68a92f1"
+       },
+       {
+        "disambiguation": "",
+        "id": "911c7bbb-172d-4df8-9478-dbff4296e791",
+        "count": 1,
+        "name": "pop"
+       },
+       {
+        "disambiguation": "",
+        "id": "b4b184b7-6224-478e-a273-f9da9ee30136",
+        "name": "rap rock",
+        "count": 1
+       },
+       {
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": "",
+        "name": "rock",
+        "count": 5
+       }
+      ],
+      "first-release-date": "1991-03-08",
+      "isrcs": [
+       "USC4R1605372",
+       "USWB19901520"
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "title": "Radio Song",
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "name": "R.E.M.",
+        "artist": {
+         "sort-name": "R.E.M.",
+         "type": "Group",
+         "disambiguation": "American rock band",
+         "name": "R.E.M.",
+         "country": "US",
+         "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+        }
+       }
+      ]
+     },
+     "length": 256133,
+     "title": "Radio Song"
+    },
+    {
+     "number": "2",
+     "position": 2,
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "R.E.M.",
+       "artist": {
+        "name": "R.E.M.",
+        "country": "US",
+        "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "sort-name": "R.E.M.",
+        "disambiguation": "American rock band",
+        "type": "Group",
+        "aliases": [
+         {
+          "name": "R E M",
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "R E M",
+          "ended": false,
+          "type": null,
+          "locale": null
+         },
+         {
+          "name": "R. E. M.",
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "R. E. M.",
+          "ended": false,
+          "type": null
+         },
+         {
+          "name": "R.E.M",
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "begin": null,
+          "locale": null,
+          "ended": false,
+          "sort-name": "R.E.M",
+          "type": null
+         },
+         {
+          "name": "REM",
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "REM",
+          "ended": false,
+          "type": null
+         },
+         {
+          "name": "アール・イー・エム",
+          "end": null,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "primary": true,
+          "begin": null,
+          "locale": "ja",
+          "type": "Artist name",
+          "ended": false,
+          "sort-name": "アール・イー・エム"
+         }
+        ]
+       }
+      }
+     ],
+     "title": "Losing My Religion",
+     "length": 268906,
+     "recording": {
+      "isrcs": [
+       "USC4R1605373",
+       "USWB10402077",
+       "USWB11102866",
+       "USWB19901521"
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "title": "Losing My Religion",
+      "artist-credit": [
+       {
+        "artist": {
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+         "country": "US",
+         "name": "R.E.M.",
+         "disambiguation": "American rock band",
+         "type": "Group",
+         "sort-name": "R.E.M."
+        },
+        "name": "R.E.M.",
+        "joinphrase": ""
+       }
+      ],
+      "id": "d4e0a590-e461-499a-8f62-b595b6c65ada",
+      "length": 268427,
+      "video": false,
+      "genres": [
+       {
+        "disambiguation": "",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "name": "alternative rock",
+        "count": 18
+       },
+       {
+        "count": 1,
+        "name": "americana",
+        "id": "2c765e49-a12e-45eb-b628-f8b9cc0a0250",
+        "disambiguation": ""
+       },
+       {
+        "id": "f0843e91-c025-4dd7-8aef-6fe3d35470d9",
+        "disambiguation": "",
+        "name": "chamber pop",
+        "count": 1
+       },
+       {
+        "disambiguation": "",
+        "id": "445dc48f-5233-4b4f-987f-867ff9ade836",
+        "name": "folk rock",
+        "count": 1
+       },
+       {
+        "name": "jangle pop",
+        "count": 3,
+        "id": "6c207307-cac0-43cf-be8f-e2dde68a92f1",
+        "disambiguation": ""
+       },
+       {
+        "id": "911c7bbb-172d-4df8-9478-dbff4296e791",
+        "disambiguation": "",
+        "count": 3,
+        "name": "pop"
+       },
+       {
+        "name": "pop rock",
+        "count": 1,
+        "disambiguation": "",
+        "id": "797e2e85-5ffd-495c-a757-8b4079052f0e"
+       },
+       {
+        "count": 7,
+        "name": "rock",
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": ""
+       },
+       {
+        "name": "trance",
+        "count": 1,
+        "id": "2afc2320-384f-43a4-a71e-1b763c485045",
+        "disambiguation": ""
+       }
+      ],
+      "first-release-date": "1991-02"
+     },
+     "id": "5474d71e-511c-39f5-8556-44c5657322da"
+    },
+    {
+     "number": "3",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "sort-name": "R.E.M.",
+        "aliases": [
+         {
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "R E M",
+          "primary": null,
+          "begin": null,
+          "end": null,
+          "type-id": null,
+          "name": "R E M"
+         },
+         {
+          "begin": null,
+          "primary": null,
+          "ended": false,
+          "sort-name": "R. E. M.",
+          "type": null,
+          "locale": null,
+          "name": "R. E. M.",
+          "type-id": null,
+          "end": null
+         },
+         {
+          "name": "R.E.M",
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "R.E.M",
+          "ended": false,
+          "type": null
+         },
+         {
+          "name": "REM",
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "primary": null,
+          "ended": false,
+          "sort-name": "REM",
+          "type": null,
+          "locale": null
+         },
+         {
+          "name": "アール・イー・エム",
+          "end": null,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "primary": true,
+          "begin": null,
+          "locale": "ja",
+          "sort-name": "アール・イー・エム",
+          "ended": false,
+          "type": "Artist name"
+         }
+        ],
+        "disambiguation": "American rock band",
+        "type": "Group",
+        "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+        "country": "US",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "name": "R.E.M."
+       },
+       "name": "R.E.M."
+      }
+     ],
+     "position": 3,
+     "length": 296760,
+     "title": "Low",
+     "id": "65dc9352-bc16-3ea2-bed3-5d5e3eb50ee7",
+     "recording": {
+      "length": 296733,
+      "video": false,
+      "id": "dcff956e-74a0-4d93-8a3d-edd09d75daf8",
+      "genres": [
+       {
+        "count": 10,
+        "name": "alternative rock",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "disambiguation": ""
+       },
+       {
+        "name": "ambient pop",
+        "count": 1,
+        "id": "2cdcecfe-3e7c-4055-ab34-78eceabe4d9b",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "id": "b7ef058e-6d83-4ca4-8123-9724bff4648b",
+        "name": "art rock",
+        "count": 2
+       },
+       {
+        "name": "chamber pop",
+        "count": 1,
+        "disambiguation": "",
+        "id": "f0843e91-c025-4dd7-8aef-6fe3d35470d9"
+       },
+       {
+        "id": "445dc48f-5233-4b4f-987f-867ff9ade836",
+        "disambiguation": "",
+        "name": "folk rock",
+        "count": 1
+       },
+       {
+        "id": "cd99451c-f6d5-47c7-8d49-6c08b51e61aa",
+        "disambiguation": "",
+        "name": "neo-psychedelia",
+        "count": 1
+       },
+       {
+        "id": "f6d8cadd-6a5e-4ec9-9c2b-996b5332a639",
+        "disambiguation": "",
+        "count": 1,
+        "name": "post-punk"
+       },
+       {
+        "disambiguation": "",
+        "id": "0bfffa19-4e4a-4bf7-bf53-6ec44f0a2f8e",
+        "count": 1,
+        "name": "post-rock"
+       },
+       {
+        "disambiguation": "",
+        "id": "2aeb5340-c474-4677-b9a6-35ddac9b6a58",
+        "name": "psychedelic pop",
+        "count": 1
+       },
+       {
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": "",
+        "name": "rock",
+        "count": 6
+       }
+      ],
+      "first-release-date": "1991-03-08",
+      "aliases": [],
+      "disambiguation": "",
+      "isrcs": [
+       "USC4R1605374",
+       "USWB19901522"
+      ],
+      "title": "Low",
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "artist": {
+         "country": "US",
+         "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "name": "R.E.M.",
+         "disambiguation": "American rock band",
+         "sort-name": "R.E.M.",
+         "type": "Group"
+        },
+        "name": "R.E.M."
+       }
+      ]
+     }
+    },
+    {
+     "length": 199733,
+     "title": "Near Wild Heaven",
+     "id": "8378b17d-da9f-3957-b103-9af035eca84b",
+     "recording": {
+      "artist-credit": [
+       {
+        "name": "R.E.M.",
+        "artist": {
+         "name": "R.E.M.",
+         "country": "US",
+         "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "type": "Group",
+         "sort-name": "R.E.M.",
+         "disambiguation": "American rock band"
+        },
+        "joinphrase": ""
+       }
+      ],
+      "isrcs": [
+       "USC4R1605375",
+       "USWB19901523"
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "title": "Near Wild Heaven",
+      "genres": [
+       {
+        "count": 7,
+        "name": "alternative rock",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "id": "f390be72-360b-41bb-a310-6a2e638779d2",
+        "name": "indie pop",
+        "count": 1
+       },
+       {
+        "id": "6c207307-cac0-43cf-be8f-e2dde68a92f1",
+        "disambiguation": "",
+        "name": "jangle pop",
+        "count": 3
+       },
+       {
+        "disambiguation": "",
+        "id": "618704fc-daac-44a2-92c9-89e3b1a2fc8c",
+        "name": "power pop",
+        "count": 1
+       },
+       {
+        "name": "rock",
+        "count": 4,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": ""
+       },
+       {
+        "name": "sunshine pop",
+        "count": 1,
+        "id": "68b80b55-c919-4258-ac7a-55fb6c927ed9",
+        "disambiguation": ""
+       }
+      ],
+      "first-release-date": "1991-03-08",
+      "length": 199360,
+      "video": false,
+      "id": "e267afb8-98f3-409e-82d1-16de477aa5f9"
+     },
+     "number": "4",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "R.E.M.",
+       "artist": {
+        "name": "R.E.M.",
+        "country": "US",
+        "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "sort-name": "R.E.M.",
+        "aliases": [
+         {
+          "end": null,
+          "type-id": null,
+          "name": "R E M",
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "R E M",
+          "primary": null,
+          "begin": null
+         },
+         {
+          "name": "R. E. M.",
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "begin": null,
+          "locale": null,
+          "ended": false,
+          "sort-name": "R. E. M.",
+          "type": null
+         },
+         {
+          "type-id": null,
+          "end": null,
+          "name": "R.E.M",
+          "ended": false,
+          "type": null,
+          "sort-name": "R.E.M",
+          "locale": null,
+          "begin": null,
+          "primary": null
+         },
+         {
+          "ended": false,
+          "type": null,
+          "sort-name": "REM",
+          "locale": null,
+          "begin": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "REM"
+         },
+         {
+          "ended": false,
+          "sort-name": "アール・イー・エム",
+          "type": "Artist name",
+          "locale": "ja",
+          "begin": null,
+          "primary": true,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "end": null,
+          "name": "アール・イー・エム"
+         }
+        ],
+        "disambiguation": "American rock band"
+       }
+      }
+     ],
+     "position": 4
+    },
+    {
+     "position": 5,
+     "artist-credit": [
+      {
+       "name": "R.E.M.",
+       "artist": {
+        "aliases": [
+         {
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "R E M",
+          "primary": null,
+          "begin": null,
+          "end": null,
+          "type-id": null,
+          "name": "R E M"
+         },
+         {
+          "locale": null,
+          "ended": false,
+          "sort-name": "R. E. M.",
+          "type": null,
+          "primary": null,
+          "begin": null,
+          "end": null,
+          "type-id": null,
+          "name": "R. E. M."
+         },
+         {
+          "type-id": null,
+          "end": null,
+          "name": "R.E.M",
+          "type": null,
+          "ended": false,
+          "sort-name": "R.E.M",
+          "locale": null,
+          "begin": null,
+          "primary": null
+         },
+         {
+          "name": "REM",
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "REM",
+          "ended": false,
+          "type": null
+         },
+         {
+          "name": "アール・イー・エム",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "end": null,
+          "begin": null,
+          "primary": true,
+          "type": "Artist name",
+          "ended": false,
+          "sort-name": "アール・イー・エム",
+          "locale": "ja"
+         }
+        ],
+        "sort-name": "R.E.M.",
+        "type": "Group",
+        "disambiguation": "American rock band",
+        "name": "R.E.M.",
+        "country": "US",
+        "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "number": "5",
+     "recording": {
+      "genres": [
+       {
+        "disambiguation": "",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "name": "alternative rock",
+        "count": 6
+       },
+       {
+        "count": 2,
+        "name": "chamber folk",
+        "disambiguation": "",
+        "id": "f0c26658-95b8-46b8-b167-fdc9a659465b"
+       },
+       {
+        "id": "f0843e91-c025-4dd7-8aef-6fe3d35470d9",
+        "disambiguation": "",
+        "name": "chamber pop",
+        "count": 1
+       },
+       {
+        "name": "folk rock",
+        "count": 1,
+        "disambiguation": "",
+        "id": "445dc48f-5233-4b4f-987f-867ff9ade836"
+       },
+       {
+        "disambiguation": "",
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "count": 5,
+        "name": "rock"
+       }
+      ],
+      "first-release-date": "1991-03-08",
+      "id": "52dfd3b8-6124-409c-8b70-44e33bebf0e3",
+      "length": 230573,
+      "video": false,
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "name": "R.E.M.",
+        "artist": {
+         "disambiguation": "American rock band",
+         "type": "Group",
+         "sort-name": "R.E.M.",
+         "name": "R.E.M.",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+         "country": "US"
+        }
+       }
+      ],
+      "aliases": [],
+      "isrcs": [
+       "USC4R1605376",
+       "USWB19901524"
+      ],
+      "disambiguation": "",
+      "title": "Endgame"
+     },
+     "id": "cf0fadcb-055e-39c4-9164-67dbfa0670c7",
+     "title": "Endgame",
+     "length": 230573
+    },
+    {
+     "title": "Shiny Happy People",
+     "length": 226160,
+     "recording": {
+      "title": "Shiny Happy People",
+      "disambiguation": "",
+      "aliases": [],
+      "isrcs": [
+       "USC4R1605377",
+       "USWB11102868",
+       "USWB19901525"
+      ],
+      "artist-credit": [
+       {
+        "name": "R.E.M.",
+        "artist": {
+         "name": "R.E.M.",
+         "country": "US",
+         "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "disambiguation": "American rock band",
+         "sort-name": "R.E.M.",
+         "type": "Group"
+        },
+        "joinphrase": ""
+       }
+      ],
+      "video": false,
+      "length": 225786,
+      "id": "c4b618c1-9507-4238-8e13-657286547b09",
+      "first-release-date": "1991-03-08",
+      "genres": [
+       {
+        "disambiguation": "",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "count": 10,
+        "name": "alternative rock"
+       },
+       {
+        "id": "6c207307-cac0-43cf-be8f-e2dde68a92f1",
+        "disambiguation": "",
+        "count": 3,
+        "name": "jangle pop"
+       },
+       {
+        "disambiguation": "",
+        "id": "77f67575-46ed-4447-afc1-ebcd2ab36b66",
+        "count": 1,
+        "name": "paisley underground"
+       },
+       {
+        "disambiguation": "",
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "name": "rock",
+        "count": 6
+       },
+       {
+        "name": "sunshine pop",
+        "count": 1,
+        "id": "68b80b55-c919-4258-ac7a-55fb6c927ed9",
+        "disambiguation": ""
+       },
+       {
+        "name": "twee pop",
+        "count": 1,
+        "disambiguation": "",
+        "id": "35709b28-c4d0-4019-b6ca-2eca017344b5"
+       }
+      ]
+     },
+     "id": "f8f3f6f0-2172-39cc-8f70-e9b8357a8fe5",
+     "number": "6",
+     "position": 6,
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "R.E.M.",
+        "disambiguation": "American rock band",
+        "aliases": [
+         {
+          "type-id": null,
+          "end": null,
+          "name": "R E M",
+          "ended": false,
+          "sort-name": "R E M",
+          "type": null,
+          "locale": null,
+          "begin": null,
+          "primary": null
+         },
+         {
+          "primary": null,
+          "begin": null,
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "R. E. M.",
+          "name": "R. E. M.",
+          "end": null,
+          "type-id": null
+         },
+         {
+          "begin": null,
+          "primary": null,
+          "ended": false,
+          "sort-name": "R.E.M",
+          "type": null,
+          "locale": null,
+          "name": "R.E.M",
+          "type-id": null,
+          "end": null
+         },
+         {
+          "type-id": null,
+          "end": null,
+          "name": "REM",
+          "sort-name": "REM",
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "begin": null,
+          "primary": null
+         },
+         {
+          "locale": "ja",
+          "type": "Artist name",
+          "ended": false,
+          "sort-name": "アール・イー・エム",
+          "primary": true,
+          "begin": null,
+          "end": null,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "アール・イー・エム"
+         }
+        ],
+        "type": "Group",
+        "country": "US",
+        "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "name": "R.E.M."
+       },
+       "name": "R.E.M.",
+       "joinphrase": ""
+      }
+     ]
+    },
+    {
+     "position": 7,
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+        "country": "US",
+        "name": "R.E.M.",
+        "disambiguation": "American rock band",
+        "sort-name": "R.E.M.",
+        "aliases": [
+         {
+          "name": "R E M",
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "sort-name": "R E M",
+          "locale": null
+         },
+         {
+          "name": "R. E. M.",
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "primary": null,
+          "ended": false,
+          "sort-name": "R. E. M.",
+          "type": null,
+          "locale": null
+         },
+         {
+          "end": null,
+          "type-id": null,
+          "name": "R.E.M",
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "R.E.M",
+          "primary": null,
+          "begin": null
+         },
+         {
+          "end": null,
+          "type-id": null,
+          "name": "REM",
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "REM",
+          "primary": null,
+          "begin": null
+         },
+         {
+          "name": "アール・イー・エム",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "end": null,
+          "begin": null,
+          "primary": true,
+          "sort-name": "アール・イー・エム",
+          "ended": false,
+          "type": "Artist name",
+          "locale": "ja"
+         }
+        ],
+        "type": "Group"
+       },
+       "name": "R.E.M."
+      }
+     ],
+     "number": "7",
+     "recording": {
+      "first-release-date": "1991-03-08",
+      "genres": [
+       {
+        "count": 8,
+        "name": "alternative rock",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "disambiguation": ""
+       },
+       {
+        "id": "b7ef058e-6d83-4ca4-8123-9724bff4648b",
+        "disambiguation": "",
+        "name": "art rock",
+        "count": 1
+       },
+       {
+        "name": "folk rock",
+        "count": 1,
+        "id": "445dc48f-5233-4b4f-987f-867ff9ade836",
+        "disambiguation": ""
+       },
+       {
+        "count": 3,
+        "name": "jangle pop",
+        "disambiguation": "",
+        "id": "6c207307-cac0-43cf-be8f-e2dde68a92f1"
+       },
+       {
+        "disambiguation": "",
+        "id": "15570d3c-756e-429e-ad67-653cb29ae886",
+        "count": 1,
+        "name": "poetry"
+       },
+       {
+        "count": 4,
+        "name": "rock",
+        "disambiguation": "",
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+       },
+       {
+        "id": "c774791e-1b78-4794-a109-befb712ef44d",
+        "disambiguation": "",
+        "name": "spoken word",
+        "count": 1
+       }
+      ],
+      "video": false,
+      "length": 246973,
+      "id": "bc8bfa74-2e93-433d-bab8-a6f44d55d3cb",
+      "artist-credit": [
+       {
+        "name": "R.E.M.",
+        "artist": {
+         "sort-name": "R.E.M.",
+         "type": "Group",
+         "disambiguation": "American rock band",
+         "country": "US",
+         "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "name": "R.E.M."
+        },
+        "joinphrase": ""
+       }
+      ],
+      "title": "Belong",
+      "isrcs": [
+       "USC4R1605378",
+       "USWB19901526"
+      ],
+      "aliases": [],
+      "disambiguation": ""
+     },
+     "id": "fa30c867-6414-35ec-8b14-73d61e08f846",
+     "title": "Belong",
+     "length": 247040
+    },
+    {
+     "position": 8,
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "R.E.M.",
+       "artist": {
+        "aliases": [
+         {
+          "primary": null,
+          "begin": null,
+          "locale": null,
+          "type": null,
+          "ended": false,
+          "sort-name": "R E M",
+          "name": "R E M",
+          "end": null,
+          "type-id": null
+         },
+         {
+          "name": "R. E. M.",
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "R. E. M.",
+          "ended": false,
+          "type": null,
+          "locale": null
+         },
+         {
+          "begin": null,
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "R.E.M",
+          "locale": null,
+          "name": "R.E.M",
+          "type-id": null,
+          "end": null
+         },
+         {
+          "end": null,
+          "type-id": null,
+          "name": "REM",
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "REM",
+          "primary": null,
+          "begin": null
+         },
+         {
+          "end": null,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "アール・イー・エム",
+          "locale": "ja",
+          "sort-name": "アール・イー・エム",
+          "ended": false,
+          "type": "Artist name",
+          "primary": true,
+          "begin": null
+         }
+        ],
+        "disambiguation": "American rock band",
+        "type": "Group",
+        "sort-name": "R.E.M.",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+        "country": "US",
+        "name": "R.E.M."
+       }
+      }
+     ],
+     "number": "8",
+     "recording": {
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "name": "R.E.M.",
+        "artist": {
+         "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+         "country": "US",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "name": "R.E.M.",
+         "disambiguation": "American rock band",
+         "sort-name": "R.E.M.",
+         "type": "Group"
+        }
+       }
+      ],
+      "title": "Half a World Away",
+      "aliases": [],
+      "isrcs": [
+       "USC4R1605379",
+       "USWB19901527"
+      ],
+      "disambiguation": "",
+      "first-release-date": "1991-03-08",
+      "genres": [
+       {
+        "disambiguation": "",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "name": "alternative rock",
+        "count": 7
+       },
+       {
+        "name": "celtic rock",
+        "count": 1,
+        "disambiguation": "",
+        "id": "4ca72caf-956f-4b36-bab2-cf5d9a7b6549"
+       },
+       {
+        "disambiguation": "",
+        "id": "f0843e91-c025-4dd7-8aef-6fe3d35470d9",
+        "name": "chamber pop",
+        "count": 1
+       },
+       {
+        "name": "folk rock",
+        "count": 3,
+        "id": "445dc48f-5233-4b4f-987f-867ff9ade836",
+        "disambiguation": ""
+       },
+       {
+        "count": 3,
+        "name": "jangle pop",
+        "id": "6c207307-cac0-43cf-be8f-e2dde68a92f1",
+        "disambiguation": ""
+       },
+       {
+        "count": 2,
+        "name": "pop",
+        "disambiguation": "",
+        "id": "911c7bbb-172d-4df8-9478-dbff4296e791"
+       },
+       {
+        "count": 4,
+        "name": "rock",
+        "disambiguation": "",
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+       }
+      ],
+      "id": "183b0586-b8dc-4bd4-9abb-17e98fb3f29f",
+      "video": false,
+      "length": 208000
+     },
+     "id": "8e579790-f48b-351f-9a41-ce41210887ca",
+     "title": "Half a World Away",
+     "length": 208226
+    },
+    {
+     "number": "9",
+     "artist-credit": [
+      {
+       "name": "R.E.M.",
+       "artist": {
+        "name": "R.E.M.",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+        "country": "US",
+        "disambiguation": "American rock band",
+        "sort-name": "R.E.M.",
+        "type": "Group",
+        "aliases": [
+         {
+          "primary": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "R E M",
+          "ended": false,
+          "type": null,
+          "name": "R E M",
+          "end": null,
+          "type-id": null
+         },
+         {
+          "name": "R. E. M.",
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "R. E. M.",
+          "locale": null
+         },
+         {
+          "sort-name": "R.E.M",
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "begin": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "R.E.M"
+         },
+         {
+          "begin": null,
+          "primary": null,
+          "ended": false,
+          "sort-name": "REM",
+          "type": null,
+          "locale": null,
+          "name": "REM",
+          "type-id": null,
+          "end": null
+         },
+         {
+          "type": "Artist name",
+          "ended": false,
+          "sort-name": "アール・イー・エム",
+          "locale": "ja",
+          "begin": null,
+          "primary": true,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "end": null,
+          "name": "アール・イー・エム"
+         }
+        ]
+       },
+       "joinphrase": ""
+      }
+     ],
+     "position": 9,
+     "length": 220000,
+     "title": "Texarkana",
+     "id": "22426d6c-a4b5-3fb1-bacb-e0e93dcb3379",
+     "recording": {
+      "artist-credit": [
+       {
+        "artist": {
+         "name": "R.E.M.",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+         "country": "US",
+         "sort-name": "R.E.M.",
+         "disambiguation": "American rock band",
+         "type": "Group"
+        },
+        "name": "R.E.M.",
+        "joinphrase": ""
+       }
+      ],
+      "title": "Texarkana",
+      "disambiguation": "",
+      "aliases": [
+       {
+        "locale": null,
+        "ended": false,
+        "sort-name": "Texarcana",
+        "type": null,
+        "primary": null,
+        "begin": null,
+        "end": null,
+        "type-id": null,
+        "name": "Texarcana"
+       }
+      ],
+      "isrcs": [
+       "USC4R1605380",
+       "USWB19901528"
+      ],
+      "first-release-date": "1991-03-08",
+      "genres": [
+       {
+        "count": 1,
+        "name": "alternative country",
+        "id": "5f9cba3d-1a9f-46cd-8c49-7ed78d1f3354",
+        "disambiguation": ""
+       },
+       {
+        "name": "alternative rock",
+        "count": 6,
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "id": "445dc48f-5233-4b4f-987f-867ff9ade836",
+        "name": "folk rock",
+        "count": 2
+       },
+       {
+        "id": "6c207307-cac0-43cf-be8f-e2dde68a92f1",
+        "disambiguation": "",
+        "name": "jangle pop",
+        "count": 3
+       },
+       {
+        "disambiguation": "",
+        "id": "618704fc-daac-44a2-92c9-89e3b1a2fc8c",
+        "count": 1,
+        "name": "power pop"
+       },
+       {
+        "count": 5,
+        "name": "rock",
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": ""
+       }
+      ],
+      "id": "742ec33d-5320-45a7-9adf-bfbaa858d2aa",
+      "video": false,
+      "length": 220000
+     }
+    },
+    {
+     "number": "10",
+     "position": 10,
+     "artist-credit": [
+      {
+       "name": "R.E.M.",
+       "artist": {
+        "country": "US",
+        "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "name": "R.E.M.",
+        "sort-name": "R.E.M.",
+        "type": "Group",
+        "disambiguation": "American rock band",
+        "aliases": [
+         {
+          "end": null,
+          "type-id": null,
+          "name": "R E M",
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "R E M",
+          "primary": null,
+          "begin": null
+         },
+         {
+          "sort-name": "R. E. M.",
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "begin": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "R. E. M."
+         },
+         {
+          "name": "R.E.M",
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "R.E.M",
+          "ended": false,
+          "type": null,
+          "locale": null
+         },
+         {
+          "primary": null,
+          "begin": null,
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "REM",
+          "name": "REM",
+          "end": null,
+          "type-id": null
+         },
+         {
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "end": null,
+          "name": "アール・イー・エム",
+          "type": "Artist name",
+          "ended": false,
+          "sort-name": "アール・イー・エム",
+          "locale": "ja",
+          "begin": null,
+          "primary": true
+         }
+        ]
+       },
+       "joinphrase": ""
+      }
+     ],
+     "title": "Country Feedback",
+     "length": 249706,
+     "recording": {
+      "first-release-date": "1991-03-08",
+      "genres": [
+       {
+        "disambiguation": "",
+        "id": "5f9cba3d-1a9f-46cd-8c49-7ed78d1f3354",
+        "name": "alternative country",
+        "count": 1
+       },
+       {
+        "disambiguation": "",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "count": 10,
+        "name": "alternative rock"
+       },
+       {
+        "name": "folk rock",
+        "count": 3,
+        "disambiguation": "",
+        "id": "445dc48f-5233-4b4f-987f-867ff9ade836"
+       },
+       {
+        "name": "jangle pop",
+        "count": 1,
+        "id": "6c207307-cac0-43cf-be8f-e2dde68a92f1",
+        "disambiguation": ""
+       },
+       {
+        "id": "cd99451c-f6d5-47c7-8d49-6c08b51e61aa",
+        "disambiguation": "",
+        "count": 1,
+        "name": "neo-psychedelia"
+       },
+       {
+        "name": "pop",
+        "count": 1,
+        "disambiguation": "",
+        "id": "911c7bbb-172d-4df8-9478-dbff4296e791"
+       },
+       {
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": "",
+        "name": "rock",
+        "count": 5
+       }
+      ],
+      "video": false,
+      "length": 249560,
+      "id": "0c4b7e22-9b70-4a6c-bc96-60258ae3d372",
+      "artist-credit": [
+       {
+        "name": "R.E.M.",
+        "artist": {
+         "name": "R.E.M.",
+         "country": "US",
+         "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "type": "Group",
+         "disambiguation": "American rock band",
+         "sort-name": "R.E.M."
+        },
+        "joinphrase": ""
+       }
+      ],
+      "title": "Country Feedback",
+      "aliases": [
+       {
+        "end": null,
+        "type-id": null,
+        "name": "Explicit",
+        "locale": null,
+        "ended": false,
+        "sort-name": "Explicit",
+        "type": null,
+        "primary": null,
+        "begin": null
+       }
+      ],
+      "disambiguation": "",
+      "isrcs": [
+       "USC4R1605381",
+       "USWB11102867",
+       "USWB19901529"
+      ]
+     },
+     "id": "4b09c818-0c94-3075-a247-a56944f3287d"
+    },
+    {
+     "title": "Me in Honey",
+     "length": 246600,
+     "recording": {
+      "length": 246600,
+      "video": false,
+      "id": "09aa0113-99af-4f4e-aea6-8636de91bce9",
+      "genres": [
+       {
+        "disambiguation": "",
+        "id": "5f9cba3d-1a9f-46cd-8c49-7ed78d1f3354",
+        "count": 1,
+        "name": "alternative country"
+       },
+       {
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "disambiguation": "",
+        "count": 10,
+        "name": "alternative rock"
+       },
+       {
+        "id": "fb07b1e3-411d-4146-a0d6-3479c0e7557b",
+        "disambiguation": "",
+        "name": "country rock",
+        "count": 2
+       },
+       {
+        "count": 3,
+        "name": "folk rock",
+        "id": "445dc48f-5233-4b4f-987f-867ff9ade836",
+        "disambiguation": ""
+       },
+       {
+        "count": 1,
+        "name": "heartland rock",
+        "id": "52856ec0-9f9b-45f4-ab09-1bb8cc0a98e4",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "id": "6c207307-cac0-43cf-be8f-e2dde68a92f1",
+        "name": "jangle pop",
+        "count": 3
+       },
+       {
+        "id": "911c7bbb-172d-4df8-9478-dbff4296e791",
+        "disambiguation": "",
+        "name": "pop",
+        "count": 1
+       },
+       {
+        "count": 6,
+        "name": "rock",
+        "disambiguation": "",
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+       }
+      ],
+      "first-release-date": "1991-03-08",
+      "disambiguation": "",
+      "aliases": [],
+      "isrcs": [
+       "USC4R1605382",
+       "USWB19901530"
+      ],
+      "title": "Me in Honey",
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "artist": {
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "country": "US",
+         "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+         "name": "R.E.M.",
+         "sort-name": "R.E.M.",
+         "disambiguation": "American rock band",
+         "type": "Group"
+        },
+        "name": "R.E.M."
+       }
+      ]
+     },
+     "id": "2f7e59ed-0b06-3973-8c1e-aa2c3c5af544",
+     "number": "11",
+     "position": 11,
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "R.E.M.",
+       "artist": {
+        "aliases": [
+         {
+          "type-id": null,
+          "end": null,
+          "name": "R E M",
+          "sort-name": "R E M",
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "begin": null,
+          "primary": null
+         },
+         {
+          "name": "R. E. M.",
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "sort-name": "R. E. M.",
+          "locale": null
+         },
+         {
+          "name": "R.E.M",
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "begin": null,
+          "locale": null,
+          "ended": false,
+          "sort-name": "R.E.M",
+          "type": null
+         },
+         {
+          "name": "REM",
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "REM",
+          "ended": false,
+          "type": null,
+          "locale": null
+         },
+         {
+          "ended": false,
+          "sort-name": "アール・イー・エム",
+          "type": "Artist name",
+          "locale": "ja",
+          "begin": null,
+          "primary": true,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "end": null,
+          "name": "アール・イー・エム"
+         }
+        ],
+        "sort-name": "R.E.M.",
+        "type": "Group",
+        "disambiguation": "American rock band",
+        "name": "R.E.M.",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "country": "US",
+        "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+       }
+      }
+     ]
+    }
+   ],
+   "discs": [
+    {
+     "offsets": [
+      150,
+      19136,
+      39096,
+      61194,
+      75884,
+      92969,
+      109756,
+      128063,
+      143489,
+      159740,
+      178270
+     ],
+     "sectors": 196763,
+     "offset-count": 11,
+     "id": "6To4Y3hdIWXSlGuSaU21OmwQ6GA-"
+    },
+    {
+     "offsets": [
+      150,
+      19360,
+      39528,
+      61785,
+      76765,
+      94058,
+      111020,
+      129548,
+      145165,
+      161665,
+      180393
+     ],
+     "offset-count": 11,
+     "sectors": 198861,
+     "id": "T_uGY2RFukAlFxM90xy_NphPGUg-"
+    },
+    {
+     "offsets": [
+      183,
+      19368,
+      39535,
+      61790,
+      76770,
+      94065,
+      111028,
+      129553,
+      145175,
+      161673,
+      180400
+     ],
+     "id": "Tj6Ac59Yy5PM.oE6wM0bzs94Tz0-",
+     "offset-count": 11,
+     "sectors": 198915
+    },
+    {
+     "offsets": [
+      150,
+      19303,
+      39473,
+      61725,
+      76708,
+      94003,
+      110968,
+      129488,
+      145113,
+      161613,
+      180340
+     ],
+     "id": "UHkVz6wei1GffNIlc.8MUjyg8VM-",
+     "sectors": 198833,
+     "offset-count": 11
+    },
+    {
+     "offsets": [
+      150,
+      19360,
+      39528,
+      61785,
+      76765,
+      94058,
+      111020,
+      129548,
+      145165,
+      161665,
+      180393
+     ],
+     "id": "VlyGG2LmFKYxS8GqkM78LOi7EeI-",
+     "offset-count": 11,
+     "sectors": 198888
+    },
+    {
+     "offsets": [
+      150,
+      19307,
+      39480,
+      61737,
+      76710,
+      94000,
+      110970,
+      129492,
+      145115,
+      161617,
+      180345
+     ],
+     "id": "WfjXOJfpk5voqmg5XerFvgFI8jM-",
+     "offset-count": 11,
+     "sectors": 198817
+    },
+    {
+     "id": "YJkLEEqpbgbbMArXD1WckOtG9ao-",
+     "offset-count": 11,
+     "sectors": 198865,
+     "offsets": [
+      182,
+      19335,
+      39505,
+      61757,
+      76740,
+      94035,
+      111000,
+      129520,
+      145145,
+      161645,
+      180372
+     ]
+    },
+    {
+     "sectors": 198822,
+     "offset-count": 11,
+     "id": "YpTOvbdWk9wVx8WjEDmnPqfvpME-",
+     "offsets": [
+      150,
+      19317,
+      39475,
+      61737,
+      76712,
+      94005,
+      110972,
+      129495,
+      145115,
+      161615,
+      180340
+     ]
+    },
+    {
+     "offset-count": 11,
+     "sectors": 196974,
+     "id": "aWqtRzBnFKe8KwMDRwnl5tNCk2w-",
+     "offsets": [
+      150,
+      19117,
+      39101,
+      61167,
+      75964,
+      93073,
+      109852,
+      128186,
+      143625,
+      159940,
+      178481
+     ]
+    },
+    {
+     "offset-count": 11,
+     "sectors": 200408,
+     "id": "iMt7fbtk3CkTUE3AIctQn_BM41k-",
+     "offsets": [
+      150,
+      19512,
+      39832,
+      62241,
+      77373,
+      94818,
+      111932,
+      130612,
+      146381,
+      163033,
+      181913
+     ]
+    },
+    {
+     "offsets": [
+      150,
+      19302,
+      39472,
+      61725,
+      76707,
+      94002,
+      110967,
+      129487,
+      145112,
+      161612,
+      180340
+     ],
+     "offset-count": 11,
+     "sectors": 198865,
+     "id": "y_cEA6v5VudzjcGiCqBoGfjM4OI-"
+    }
+   ],
+   "track-count": 11,
+   "id": "1295f75f-35d6-3595-8329-ee5dc8718ec7",
+   "format": "CD",
+   "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+   "position": 1
+  }
+ ],
+ "title": "Out of Time",
+ "cover-art-archive": {
+  "count": 10,
+  "artwork": true,
+  "front": true,
+  "back": true,
+  "darkened": false
+ },
+ "country": "DE",
+ "label-info": [
+  {
+   "catalog-number": "7599-26496-2",
+   "label": {
+    "type": "Imprint",
+    "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across",
+    "sort-name": "Warner Bros. Records",
+    "aliases": [
+     {
+      "name": "WB Records",
+      "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+      "end": null,
+      "begin": null,
+      "primary": null,
+      "ended": false,
+      "type": "Search hint",
+      "sort-name": "WB Records",
+      "locale": null
+     },
+     {
+      "end": null,
+      "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+      "name": "Warner Bros",
+      "locale": null,
+      "ended": false,
+      "type": "Search hint",
+      "sort-name": "Warner Bros",
+      "primary": null,
+      "begin": null
+     },
+     {
+      "name": "Warner Bros Records",
+      "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+      "end": null,
+      "begin": null,
+      "primary": null,
+      "ended": false,
+      "sort-name": "Warner Bros Records",
+      "type": "Search hint",
+      "locale": null
+     },
+     {
+      "name": "Warner Bros.",
+      "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+      "end": null,
+      "begin": null,
+      "primary": null,
+      "ended": false,
+      "sort-name": "Warner Bros.",
+      "type": "Search hint",
+      "locale": null
+     },
+     {
+      "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+      "end": null,
+      "name": "Warner Brothers",
+      "ended": false,
+      "sort-name": "Warner Brothers",
+      "type": "Search hint",
+      "locale": null,
+      "begin": null,
+      "primary": null
+     },
+     {
+      "type": "Search hint",
+      "ended": false,
+      "sort-name": "Warner Brothers Records",
+      "locale": null,
+      "begin": null,
+      "primary": null,
+      "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+      "end": null,
+      "name": "Warner Brothers Records"
+     }
+    ],
+    "id": "c595c289-47ce-4fba-b999-b87503e8cb71",
+    "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+    "genres": [
+     {
+      "disambiguation": "",
+      "id": "6ed4e4d1-9a97-4e2c-b8df-083754f154f4",
+      "name": "classical",
+      "count": 1
+     },
+     {
+      "id": "89255676-1f14-4dd8-bbad-fca839d6aff4",
+      "disambiguation": "",
+      "name": "electronic",
+      "count": 1
+     },
+     {
+      "name": "funk",
+      "count": 1,
+      "id": "fe4ba6a1-9873-4fd0-a12b-a70c81818514",
+      "disambiguation": ""
+     },
+     {
+      "count": 2,
+      "name": "pop",
+      "id": "911c7bbb-172d-4df8-9478-dbff4296e791",
+      "disambiguation": ""
+     },
+     {
+      "disambiguation": "",
+      "id": "ae9b8279-3959-48d8-8a88-741a7f6d4a48",
+      "name": "progressive rock",
+      "count": 1
+     },
+     {
+      "count": 2,
+      "name": "rock",
+      "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+      "disambiguation": ""
+     }
+    ],
+    "name": "Warner Bros. Records",
+    "label-code": 392
+   }
+  }
+ ],
+ "packaging": "Jewel Case",
+ "aliases": [],
+ "disambiguation": "",
+ "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+ "artist-credit": [
+  {
+   "name": "R.E.M.",
+   "artist": {
+    "type": "Group",
+    "sort-name": "R.E.M.",
+    "aliases": [
+     {
+      "end": null,
+      "type-id": null,
+      "name": "R E M",
+      "locale": null,
+      "type": null,
+      "ended": false,
+      "sort-name": "R E M",
+      "primary": null,
+      "begin": null
+     },
+     {
+      "end": null,
+      "type-id": null,
+      "name": "R. E. M.",
+      "locale": null,
+      "type": null,
+      "ended": false,
+      "sort-name": "R. E. M.",
+      "primary": null,
+      "begin": null
+     },
+     {
+      "ended": false,
+      "type": null,
+      "sort-name": "R.E.M",
+      "locale": null,
+      "begin": null,
+      "primary": null,
+      "type-id": null,
+      "end": null,
+      "name": "R.E.M"
+     },
+     {
+      "name": "REM",
+      "end": null,
+      "type-id": null,
+      "primary": null,
+      "begin": null,
+      "locale": null,
+      "type": null,
+      "ended": false,
+      "sort-name": "REM"
+     },
+     {
+      "primary": true,
+      "begin": null,
+      "locale": "ja",
+      "ended": false,
+      "sort-name": "アール・イー・エム",
+      "type": "Artist name",
+      "name": "アール・イー・エム",
+      "end": null,
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+     }
+    ],
+    "disambiguation": "American rock band",
+    "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+    "country": "US",
+    "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+    "name": "R.E.M.",
+    "genres": [
+     {
+      "id": "00055e8b-b951-46e2-af1e-58b5624e7952",
+      "disambiguation": "",
+      "count": 1,
+      "name": "acoustic rock"
+     },
+     {
+      "count": 2,
+      "name": "alternative country",
+      "disambiguation": "",
+      "id": "5f9cba3d-1a9f-46cd-8c49-7ed78d1f3354"
+     },
+     {
+      "count": 17,
+      "name": "alternative rock",
+      "disambiguation": "",
+      "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18"
+     },
+     {
+      "name": "chamber pop",
+      "count": 2,
+      "id": "f0843e91-c025-4dd7-8aef-6fe3d35470d9",
+      "disambiguation": ""
+     },
+     {
+      "name": "electronic rock",
+      "count": 1,
+      "id": "c4a69842-f891-4569-9506-1882aa5db433",
+      "disambiguation": ""
+     },
+     {
+      "count": 4,
+      "name": "folk rock",
+      "disambiguation": "",
+      "id": "445dc48f-5233-4b4f-987f-867ff9ade836"
+     },
+     {
+      "count": 2,
+      "name": "glam rock",
+      "disambiguation": "",
+      "id": "54d89e62-5bfb-42bc-a321-9230e6fdcd75"
+     },
+     {
+      "id": "3f08faa9-6c3e-4b6d-b4b8-08eea45954e2",
+      "disambiguation": "",
+      "name": "grunge",
+      "count": 2
+     },
+     {
+      "disambiguation": "",
+      "id": "6c207307-cac0-43cf-be8f-e2dde68a92f1",
+      "count": 8,
+      "name": "jangle pop"
+     },
+     {
+      "name": "neo-psychedelia",
+      "count": 2,
+      "id": "cd99451c-f6d5-47c7-8d49-6c08b51e61aa",
+      "disambiguation": ""
+     },
+     {
+      "disambiguation": "",
+      "id": "797e2e85-5ffd-495c-a757-8b4079052f0e",
+      "count": 6,
+      "name": "pop rock"
+     },
+     {
+      "disambiguation": "",
+      "id": "618704fc-daac-44a2-92c9-89e3b1a2fc8c",
+      "count": 4,
+      "name": "power pop"
+     },
+     {
+      "disambiguation": "",
+      "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+      "name": "rock",
+      "count": 5
+     }
+    ]
+   },
+   "joinphrase": ""
+  }
+ ],
+ "barcode": "075992649629",
+ "status": "Official",
+ "genres": [
+  {
+   "disambiguation": "",
+   "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+   "count": 1,
+   "name": "alternative rock"
+  }
+ ],
+ "date": "1991-03-08"
+}

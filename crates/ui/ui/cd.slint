@@ -1,0 +1,830 @@
+// CD screen: disc, tracks, rip progress, questions, release picker,
+// summary, and albums waiting for their info.
+// All values are Theme tokens.
+
+import { CheckBox, LineEdit, ListView, ScrollView } from "std-widgets.slint";
+import { Theme } from "theme.slint";
+import { Button, FieldFrame, Heading, IconButton, Icons, KeyFocus, Label, Spinner } from "widgets.slint";
+import { Cover } from "music.slint";
+import { Card, ReleaseItem } from "dialogs.slint";
+
+export { ReleaseItem }
+
+export enum CdStageUi { no-drive, no-disc, reading, ready, measuring, ripping, asking, finishing, done }
+
+// How a track's state text is coloured.
+export enum TrackKind { plain, busy, good, bad }
+
+export struct CdTrackItem {
+    number: int,
+    title: string,
+    artist: string,
+    duration: string,
+    selected: bool,
+    // "Verified", "Ripping 40%", "Possible errors", ...
+    state: string,
+    kind: TrackKind,
+    // 0 to 1 while ripping, else -1.
+    progress: float,
+}
+
+
+export struct WaitingItem {
+    id: string,
+    // "13 tracks, ripped today"
+    title: string,
+    status: string,
+    needs-you: bool,
+}
+
+// 0: none, 1: possible errors, 2: already in the library.
+export enum QuestionKind { none, errors, exists }
+
+// One drive: what is in it and how far it is.
+export struct DriveItem {
+    name: string,
+    album: string,
+    // "Ripping 63%", "Ready to rip", "Unplugged · Finishing"
+    state: string,
+    needs-you: bool,
+    // 0 to 1 while ripping, else -1.
+    progress: float,
+    unplugged: bool,
+}
+
+// A drive in the list (or the small window's menu): its disc, how far it
+// is, and the drive's name. Marked like the sidebar's current page.
+component DriveRow inherits Rectangle {
+    in property <DriveItem> item;
+    in property <bool> selected;
+    // Off inside the drive menu, which takes the focus itself.
+    in property <bool> focusable: true;
+    callback clicked();
+    height: Theme.drive-row-height;
+    border-radius: Theme.radius-m;
+    background: root.selected || ta.has-hover ? Theme.surface-raised : transparent;
+    accessible-role: tab;
+    accessible-label: root.item.name + ": " + (root.item.album == "" ? "No CD" : root.item.album) + ", " + root.item.state;
+    accessible-item-selected: root.selected;
+    accessible-action-default => { root.clicked(); }
+    ta := TouchArea {
+        mouse-cursor: pointer;
+        clicked => { root.clicked(); }
+    }
+    KeyFocus {
+        enabled: root.focusable;
+        activated => { root.clicked(); }
+    }
+    Rectangle {
+        x: 0;
+        width: Theme.space-xs;
+        height: parent.height - 2 * Theme.space-s;
+        border-radius: Theme.radius-s;
+        background: root.selected ? Theme.accent : transparent;
+    }
+    HorizontalLayout {
+        padding-left: Theme.space-m;
+        padding-right: Theme.space-s;
+        spacing: Theme.space-m;
+        VerticalLayout {
+            alignment: center;
+            Path {
+                width: Theme.icon-size;
+                height: Theme.icon-size;
+                viewbox-width: 24;
+                viewbox-height: 24;
+                commands: Icons.disc;
+                fill: root.item.needs-you ? Theme.danger
+                    : root.item.progress >= 0 ? Theme.accent
+                    : root.item.album == "" || root.item.unplugged ? Theme.border
+                    : Theme.text-muted;
+                stroke-width: 0;
+                accessible-role: none;
+            }
+        }
+        VerticalLayout {
+            alignment: center;
+            spacing: Theme.space-xs;
+            horizontal-stretch: 1;
+            min-width: 0;
+            Text {
+                text: root.item.album == "" ? "No CD" : root.item.album;
+                color: root.item.album == "" ? Theme.text-muted : Theme.text;
+                font-weight: Theme.weight-bold;
+                overflow: elide;
+            }
+            Text {
+                text: root.item.state + " · " + root.item.name;
+                color: root.item.needs-you ? Theme.danger : Theme.text-muted;
+                font-size: Theme.font-small;
+                font-weight: root.item.needs-you ? Theme.weight-bold : Theme.weight-normal;
+                overflow: elide;
+            }
+            if root.item.progress >= 0: Rectangle {
+                height: Theme.drive-progress-height;
+                border-radius: Theme.drive-progress-height / 2;
+                background: Theme.border;
+                Rectangle {
+                    x: 0;
+                    width: parent.width * root.item.progress;
+                    border-radius: parent.border-radius;
+                    background: Theme.accent;
+                }
+            }
+        }
+    }
+}
+
+// Two or more drives: listed down the left; scrolls when there are many.
+component DriveList inherits VerticalLayout {
+    in property <[DriveItem]> drives;
+    in property <int> index;
+    callback selected(int);
+    spacing: Theme.space-s;
+    Text {
+        text: root.drives.length + " drives";
+        color: Theme.text-muted;
+        font-size: Theme.font-small;
+        font-weight: Theme.weight-bold;
+    }
+    ListView {
+        vertical-stretch: 1;
+        for d[i] in root.drives: DriveRow {
+            item: d;
+            selected: i == root.index;
+            clicked => { root.selected(i); }
+        }
+    }
+}
+
+// Small window, two or more drives: the drive shown, opening a menu of all.
+component DriveMenu inherits Rectangle {
+    in property <[DriveItem]> drives;
+    in property <int> index;
+    callback selected(int);
+    property <int> attention: 0;
+    width: Theme.drive-menu-width;
+    height: Theme.drive-row-height;
+    border-radius: Theme.radius-m;
+    border-width: Theme.border-width;
+    border-color: Theme.border;
+    background: ta.has-hover ? Theme.surface-raised : Theme.surface;
+    accessible-role: combobox;
+    accessible-label: "Drive: " + (root.index >= 0 && root.index < root.drives.length ? root.drives[root.index].name : "");
+    accessible-action-default => { popup.show(); }
+    ta := TouchArea {
+        mouse-cursor: pointer;
+        clicked => { popup.show(); }
+    }
+    KeyFocus { activated => { popup.show(); } }
+    HorizontalLayout {
+        padding-right: Theme.space-s;
+        spacing: Theme.space-s;
+        if root.index >= 0 && root.index < root.drives.length: DriveRow {
+            horizontal-stretch: 1;
+            focusable: false;
+            item: root.drives[root.index];
+            clicked => { popup.show(); }
+        }
+        VerticalLayout {
+            alignment: center;
+            Path {
+                width: Theme.icon-size;
+                height: Theme.icon-size;
+                viewbox-width: 24;
+                viewbox-height: 24;
+                commands: Icons.expand;
+                fill: Theme.text;
+                stroke-width: 0;
+                accessible-role: none;
+            }
+        }
+    }
+    popup := PopupWindow {
+        x: 0;
+        y: root.height + Theme.space-xs;
+        width: root.width;
+        height: min(root.drives.length * Theme.drive-row-height + 2 * Theme.space-s, Theme.picker-max-height);
+        // With the default (close on any click) and close-then-report in
+        // the row, picking a drive with a real mouse did nothing (Windows,
+        // 8 Dec 2026; the test backend's clicks still worked). The row
+        // reports, then closes the menu itself.
+        close-policy: close-on-click-outside;
+        Rectangle {
+            border-radius: Theme.radius-m;
+            border-width: Theme.border-width;
+            border-color: Theme.border;
+            background: Theme.bg;
+            ScrollView {
+                VerticalLayout {
+                    padding: Theme.space-s;
+                    for d[i] in root.drives: DriveRow {
+                        item: d;
+                        selected: i == root.index;
+                        // Report first: closing drops the menu's rows.
+                        clicked => { root.selected(i); popup.close(); }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Nothing to rip yet: a big disc, a line in bold, and what to do.
+component EmptyState inherits VerticalLayout {
+    in property <string> icon: Icons.disc;
+    in property <string> title;
+    in property <string> text;
+    in property <bool> busy;
+    alignment: center;
+    spacing: Theme.space-m;
+    padding-top: Theme.space-xl;
+    padding-bottom: Theme.space-xl;
+    HorizontalLayout {
+        alignment: center;
+        Path {
+            width: Theme.empty-icon-size;
+            height: Theme.empty-icon-size;
+            viewbox-width: 24;
+            viewbox-height: 24;
+            commands: root.icon;
+            fill: Theme.border;
+            stroke-width: 0;
+            accessible-role: none;
+        }
+    }
+    HorizontalLayout {
+        alignment: center;
+        spacing: Theme.space-s;
+        if root.busy: VerticalLayout { alignment: center; Spinner { } }
+        Text {
+            text: root.title;
+            color: Theme.text;
+            font-size: Theme.font-title;
+            font-weight: Theme.weight-bold;
+        }
+    }
+    HorizontalLayout {
+        alignment: center;
+        Text {
+            max-width: Theme.empty-text-width;
+            text: root.text;
+            color: Theme.text-muted;
+            horizontal-alignment: center;
+            wrap: word-wrap;
+        }
+    }
+    @children
+}
+
+
+component TrackRow inherits Rectangle {
+    in property <CdTrackItem> item;
+    in property <bool> can-select;
+    // False until some track has a rip state, so the column takes no room
+    // before ripping (one flag for all rows keeps the columns lined up).
+    in property <bool> show-state;
+    callback toggled(bool);
+    height: Theme.row-height;
+    HorizontalLayout {
+        spacing: Theme.space-s;
+        Rectangle {
+            width: Theme.cd-check-width;
+            CheckBox {
+                checked: root.item.selected;
+                enabled: root.can-select;
+                accessible-label: "Rip track " + root.item.number;
+                toggled => { root.toggled(self.checked); }
+            }
+        }
+        Text {
+            width: Theme.track-number-width;
+            text: root.item.number;
+            color: Theme.text-muted;
+            vertical-alignment: center;
+        }
+        Text {
+            horizontal-stretch: 2;
+            preferred-width: 0;
+            min-width: 0;
+            text: root.item.title;
+            color: Theme.text;
+            overflow: elide;
+            vertical-alignment: center;
+        }
+        Text {
+            horizontal-stretch: 1;
+            preferred-width: 0;
+            min-width: 0;
+            text: root.item.artist;
+            color: Theme.text-muted;
+            overflow: elide;
+            vertical-alignment: center;
+        }
+        Text {
+            width: Theme.duration-width;
+            text: root.item.duration;
+            color: Theme.text-muted;
+            vertical-alignment: center;
+        }
+        if root.show-state: Rectangle {
+            width: Theme.cd-state-width;
+            if root.item.progress >= 0: Rectangle {
+                y: parent.height - Theme.cd-progress-height - Theme.space-xs;
+                height: Theme.cd-progress-height;
+                width: parent.width;
+                border-radius: Theme.radius-s;
+                background: Theme.surface-raised;
+                Rectangle {
+                    x: 0;
+                    width: parent.width * root.item.progress;
+                    height: parent.height;
+                    border-radius: Theme.radius-s;
+                    background: Theme.accent;
+                }
+            }
+            Text {
+                text: root.item.state;
+                vertical-alignment: center;
+                color: root.item.kind == TrackKind.good ? Theme.success
+                    : root.item.kind == TrackKind.bad ? Theme.danger
+                    : root.item.kind == TrackKind.busy ? Theme.text
+                    : Theme.text-muted;
+                font-weight: root.item.kind == TrackKind.bad ? Theme.weight-bold : Theme.weight-normal;
+            }
+        }
+    }
+}
+
+// Artist and album names for a CD MusicBrainz does not know.
+component NamesForm inherits Card {
+    in property <string> intro;
+    callback names(string, string);
+    callback cancelled();
+    in property <bool> can-cancel;
+    VerticalLayout {
+        padding: Theme.space-m;
+        spacing: Theme.space-s;
+        Label { text: root.intro; }
+        HorizontalLayout {
+            spacing: Theme.space-s;
+            alignment: start;
+            FieldFrame {
+                artist := LineEdit {
+                    // Shrinks in a narrow window instead of widening the page.
+                    min-width: 0;
+                    preferred-width: Theme.names-field-width;
+                    placeholder-text: "Artist";
+                    accessible-label: "Artist";
+                }
+            }
+            FieldFrame {
+                album := LineEdit {
+                    // Shrinks in a narrow window instead of widening the page.
+                    min-width: 0;
+                    preferred-width: Theme.names-field-width;
+                    placeholder-text: "Album";
+                    accessible-label: "Album";
+                }
+            }
+        }
+        HorizontalLayout {
+            spacing: Theme.space-s;
+            alignment: start;
+            Button {
+                text: "Use these names";
+                primary: true;
+                enabled: artist.text != "" && album.text != "";
+                clicked => { root.names(artist.text, album.text); }
+            }
+            if root.can-cancel: Button {
+                text: "Back";
+                clicked => { root.cancelled(); }
+            }
+        }
+    }
+}
+
+export component CdPage inherits Rectangle {
+    in property <[DriveItem]> drives;
+    in property <int> drive-index;
+    in property <CdStageUi> stage;
+    in property <string> status;
+    in property <bool> looking-up;
+    // A drive is shown and nothing is reading from it.
+    in property <bool> can-eject;
+    // The drive shown is empty with its tray open.
+    in property <bool> tray-open;
+    in property <string> problem;
+    // The problem asks for the diagnostics: offer to copy them.
+    in property <bool> problem-diagnostics;
+    callback copy-diagnostics();
+    in property <string> summary;
+    // "Disc 1 of this album is already in your music..." ("" when not).
+    in property <string> join-text;
+    callback join();
+    callback skip-join();
+    in property <bool> has-album;
+    in property <string> album-title;
+    in property <string> album-artist;
+    in property <string> album-detail;
+    in property <image> cover;
+    in property <bool> has-cover;
+    in property <[CdTrackItem]> tracks;
+    // Whether any track has a rip state to show.
+    in property <bool> track-states;
+    in property <bool> can-rip;
+    // "Rip 12 tracks".
+    in property <string> rip-label: "Rip";
+    // The whole rip, 0 to 1 (-1: not ripping).
+    in property <float> rip-progress: -1;
+    in property <[ReleaseItem]> choices;
+    in property <string> chosen-id;
+    in property <bool> ask-names;
+    in property <QuestionKind> question;
+    in property <string> question-text;
+    in property <[WaitingItem]> waiting;
+    // A small window: smaller cover.
+    in property <bool> compact;
+
+    callback drive-selected(int);
+    callback track-toggled(int, bool);
+    callback rip();
+    callback stop();
+    callback choose(string);
+    callback own-names(string, string);
+    callback answer-keep();
+    callback answer-again();
+    callback answer-replace();
+    callback answer-skip();
+    callback dismiss();
+    callback eject();
+    callback close-tray();
+    // "Change cover": the window opens the cover picker.
+    callback covers-wanted();
+    // Covers are being looked up: a spinner over the cover.
+    in property <bool> cover-loading;
+    callback read-again();
+    callback retry-waiting();
+    callback open-waiting(string);
+
+    // "Change release" opens the picker (drawn by the window, over
+    // everything); "None of these" the names form.
+    in-out property <bool> picking: false;
+    in-out property <bool> naming: false;
+    // This album (or this CD) is already in the music folder ("" when
+    // not): pressing Rip asks first, drawn by the window.
+    in property <string> already-text;
+    // A rip that has not moved for a few minutes (a bad disc), or a drive
+    // that disconnected during a rip.
+    in property <string> warning-text;
+    // The drive shown is unplugged (disconnected during its rip).
+    in property <bool> drive-gone;
+    // The tray just closed; the drive is finding out whether a CD is in.
+    in property <bool> checking;
+    in-out property <bool> rip-warning: false;
+    property <bool> busy: root.stage == CdStageUi.ripping || root.stage == CdStageUi.measuring;
+    // The album is known and not filed yet: its cover can be changed.
+    property <bool> can-change-cover: root.has-album && root.stage != CdStageUi.finishing
+        && root.stage != CdStageUi.done && root.stage != CdStageUi.reading;
+    property <length> cover-size: root.compact ? Theme.album-cover-medium : Theme.cd-cover-size;
+    // No drive, or nothing in it yet.
+    property <bool> empty: root.stage == CdStageUi.no-drive || root.stage == CdStageUi.no-disc;
+    // A choice of drives only when there is one to make.
+    property <bool> several: root.drives.length > 1;
+
+    VerticalLayout {
+        spacing: Theme.space-m;
+
+        HorizontalLayout {
+            spacing: Theme.space-m;
+            alignment: start;
+            Heading { text: "Rip a CD"; vertical-alignment: center; }
+            // One drive: just its name.
+            if root.drives.length == 1: Label {
+                text: root.drives[0].name;
+                color: Theme.text-muted;
+                vertical-alignment: center;
+            }
+            // Small window: the drives in a menu, not a column.
+            if root.several && root.compact: DriveMenu {
+                drives: root.drives;
+                index: root.drive-index;
+                selected(i) => { root.drive-selected(i); }
+            }
+        }
+
+        HorizontalLayout {
+            vertical-stretch: 1;
+            spacing: Theme.space-l;
+
+            if root.several && !root.compact: DriveList {
+                width: Theme.drive-list-width;
+                drives: root.drives;
+                index: root.drive-index;
+                selected(i) => { root.drive-selected(i); }
+            }
+
+            // Everything beside the drives scrolls, so no card or long track
+            // list can push the window's bar out of sight.
+            ScrollView {
+                horizontal-stretch: 1;
+                VerticalLayout {
+                    alignment: start;
+                    spacing: Theme.space-m;
+                    padding-right: Theme.space-m;
+                    if root.problem != "": Card {
+                        edge: Theme.danger;
+                        accessible-role: text;
+                        accessible-label: root.problem;
+                        HorizontalLayout {
+                            padding: Theme.space-m;
+                            spacing: Theme.space-m;
+                            Label { text: root.problem; vertical-alignment: center; horizontal-stretch: 1; }
+                            Button {
+                                text: "Try again";
+                                primary: true;
+                                clicked => { root.read-again(); }
+                            }
+                            if root.problem-diagnostics: Button {
+                                text: "Copy diagnostics";
+                                clicked => { root.copy-diagnostics(); }
+                            }
+                        }
+                    }
+
+                    if root.warning-text != "": Card {
+                        edge: Theme.danger;
+                        accessible-role: text;
+                        accessible-label: root.warning-text;
+                        HorizontalLayout {
+                            padding: Theme.space-m;
+                            Label { text: root.warning-text; vertical-alignment: center; horizontal-stretch: 1; }
+                        }
+                    }
+
+                    if root.empty: EmptyState {
+                        title: root.stage == CdStageUi.no-drive ? "No CD drive found"
+                            : root.drive-gone ? "The drive disconnected"
+                            : root.looking-up ? "Reading the CD"
+                            : root.checking ? "Checking the drive"
+                            : root.tray-open ? "The tray is open" : "No CD in the drive";
+                        text: root.stage == CdStageUi.no-drive
+                            ? "Plug in a CD drive. It shows up here a moment later."
+                            : root.drive-gone ? root.status
+                            : root.looking-up ? "This takes a few seconds."
+                            : root.checking ? "Looking for a CD. This takes a few seconds."
+                            : root.tray-open ? "Put a CD in and close the tray. It shows up here a few seconds later."
+                            : root.status;
+                        icon: root.tray-open && !root.looking-up ? Icons.eject : Icons.disc;
+                        busy: root.looking-up || root.checking;
+                        if root.stage == CdStageUi.no-disc && root.can-eject && !root.looking-up && !root.drive-gone && !root.checking: HorizontalLayout {
+                            alignment: center;
+                            Button {
+                                text: root.tray-open ? "Close the tray" : "Open the tray";
+                                clicked => {
+                                    if (root.tray-open) {
+                                        root.close-tray();
+                                    } else {
+                                        root.eject();
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    // The disc.
+                    if !root.empty: HorizontalLayout {
+                        spacing: Theme.space-l;
+                        // Click the cover to pick another (as in the album view).
+                        Rectangle {
+                            width: root.cover-size;
+                            height: root.cover-size;
+                            accessible-role: button;
+                            accessible-enabled: root.can-change-cover;
+                            accessible-label: root.can-change-cover ? "Change the cover" : "Album cover";
+                            accessible-action-default => { if (root.can-change-cover) { root.covers-wanted(); } }
+                            Cover { size: root.cover-size; source: root.cover; has-cover: root.has-cover; placeholder-icon: Icons.disc; }
+                            if root.can-change-cover && cta.has-hover && !root.cover-loading: Rectangle {
+                                border-radius: Theme.radius-s;
+                                background: Theme.scrim;
+                                Text {
+                                    text: root.has-cover ? "Change cover" : "Add a cover";
+                                    color: Theme.on-scrim;
+                                    font-weight: Theme.weight-bold;
+                                }
+                            }
+                            if root.cover-loading: Rectangle {
+                                border-radius: Theme.radius-s;
+                                background: Theme.scrim;
+                                accessible-role: text;
+                                accessible-label: "Looking for covers";
+                            VerticalLayout {
+                                alignment: center;
+                                spacing: Theme.space-s;
+                                HorizontalLayout { alignment: center; Spinner { } }
+                                Text {
+                                    text: "Looking for covers...";
+                                    color: Theme.on-scrim;
+                                    font-weight: Theme.weight-bold;
+                                    horizontal-alignment: center;
+                                }
+                            }
+                            }
+                            cta := TouchArea {
+                                enabled: root.can-change-cover;
+                                mouse-cursor: root.can-change-cover ? pointer : default;
+                                clicked => { root.covers-wanted(); }
+                            }
+                            KeyFocus {
+                                enabled: root.can-change-cover;
+                                radius: Theme.radius-s;
+                                activated => { root.covers-wanted(); }
+                            }
+                        }
+                        VerticalLayout {
+                            spacing: Theme.space-s;
+                            alignment: center;
+                            if root.has-album: Text {
+                                text: root.album-title;
+                                color: Theme.text;
+                                font-size: root.compact ? Theme.font-title : Theme.font-display;
+                                font-weight: Theme.weight-bold;
+                                wrap: word-wrap;
+                            }
+                            if root.has-album && root.album-artist != "" && !root.compact: Text {
+                                text: root.album-artist;
+                                color: Theme.text;
+                                font-size: Theme.font-title;
+                                wrap: word-wrap;
+                            }
+                            if root.album-detail != "" && !root.compact: Label { text: root.album-detail; color: Theme.text-muted; }
+                            // Small window: artist and details on one line.
+                            if root.compact && (root.album-artist != "" || root.album-detail != ""): Label {
+                                text: root.album-artist != "" && root.album-detail != ""
+                                    ? root.album-artist + " · " + root.album-detail
+                                    : root.album-artist + root.album-detail;
+                                color: Theme.text-muted;
+                            }
+                            HorizontalLayout {
+                                spacing: Theme.space-s;
+                                alignment: start;
+                                if root.looking-up: VerticalLayout { alignment: center; Spinner { } }
+                                Label {
+                                    text: root.status;
+                                    color: Theme.text-muted;
+                                    accessible-role: text;
+                                    accessible-label: root.status;
+                                }
+                            }
+                            // The whole rip's progress.
+                            if root.rip-progress >= 0: Rectangle {
+                                height: Theme.cd-progress-height;
+                                max-width: Theme.content-max-width;
+                                border-radius: Theme.cd-progress-height / 2;
+                                background: Theme.surface-raised;
+                                accessible-role: progress-indicator;
+                                accessible-value: round(root.rip-progress * 100) + "%";
+                                Rectangle {
+                                    x: 0;
+                                    width: parent.width * root.rip-progress;
+                                    border-radius: parent.border-radius;
+                                    background: Theme.accent;
+                                }
+                            }
+                            HorizontalLayout {
+                                spacing: Theme.space-s;
+                                alignment: start;
+                                if !root.busy && root.stage != CdStageUi.finishing && root.stage != CdStageUi.asking && root.stage != CdStageUi.done: Button {
+                                    text: root.rip-label;
+                                    primary: true;
+                                    enabled: root.can-rip;
+                                    clicked => {
+                                        if (root.already-text != "") {
+                                            root.rip-warning = true;
+                                        } else {
+                                            root.rip();
+                                        }
+                                    }
+                                }
+                                if root.busy: Button {
+                                    text: "Stop";
+                                    clicked => { root.stop(); }
+                                }
+                                if root.can-change-cover: VerticalLayout {
+                                    alignment: center;
+                                    IconButton {
+                                        icon: Icons.disc;
+                                        label: "Change release";
+                                        clicked => { root.picking = true; }
+                                    }
+                                }
+                                if root.can-eject: VerticalLayout {
+                                    alignment: center;
+                                    IconButton {
+                                        icon: Icons.eject;
+                                        label: "Eject";
+                                        clicked => { root.eject(); }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    if root.question == QuestionKind.errors: Card {
+                        edge: Theme.danger;
+                        HorizontalLayout {
+                            padding: Theme.space-m;
+                            spacing: Theme.space-m;
+                            Label { text: root.question-text; vertical-alignment: center; horizontal-stretch: 1; }
+                            Button { text: "Rip them again"; primary: true; clicked => { root.answer-again(); } }
+                            Button { text: "Keep anyway"; clicked => { root.answer-keep(); } }
+                        }
+                    }
+                    if root.question == QuestionKind.exists: Card {
+                        HorizontalLayout {
+                            padding: Theme.space-m;
+                            spacing: Theme.space-m;
+                            Label { text: root.question-text; vertical-alignment: center; horizontal-stretch: 1; }
+                            Button { text: "Replace it"; clicked => { root.answer-replace(); } }
+                            Button { text: "Keep the old one"; primary: true; clicked => { root.answer-skip(); } }
+                        }
+                    }
+
+                    if root.join-text != "": Card {
+                        HorizontalLayout {
+                            padding: Theme.space-m;
+                            spacing: Theme.space-m;
+                            Label { text: root.join-text; vertical-alignment: center; horizontal-stretch: 1; }
+                            VerticalLayout {
+                                alignment: center;
+                                Button { text: "Move it in"; primary: true; clicked => { root.join(); } }
+                            }
+                            VerticalLayout {
+                                alignment: center;
+                                Button { text: "Not now"; clicked => { root.skip-join(); } }
+                            }
+                        }
+                    }
+
+                    if root.ask-names || root.naming: NamesForm {
+                        intro: root.naming
+                            ? "Type the artist and album name for this CD."
+                            : "This CD is not in MusicBrainz yet. Type its artist and album name; you can rip it now.";
+                        can-cancel: root.naming;
+                        names(artist, album) => {
+                            root.naming = false;
+                            root.picking = false;
+                            root.own-names(artist, album);
+                        }
+                        cancelled => { root.naming = false; root.picking = false; }
+                    }
+
+                    if root.summary != "": Card {
+                        edge: Theme.success;
+                        HorizontalLayout {
+                            padding: Theme.space-m;
+                            spacing: Theme.space-m;
+                            Label { text: root.summary; vertical-alignment: center; horizontal-stretch: 1; }
+                            Button { text: "OK"; primary: true; clicked => { root.dismiss(); } }
+                        }
+                    }
+
+                    VerticalLayout {
+                        for t in root.tracks: TrackRow {
+                            item: t;
+                            show-state: root.track-states;
+                            can-select: root.stage == CdStageUi.ready;
+                            toggled(on) => { root.track-toggled(t.number, on); }
+                        }
+                    }
+
+                    if root.waiting.length > 0: Card {
+                        VerticalLayout {
+                            padding: Theme.space-m;
+                            spacing: Theme.space-s;
+                            HorizontalLayout {
+                                spacing: Theme.space-m;
+                                Label {
+                                    text: "Waiting for their album info";
+                                    font-weight: Theme.weight-bold;
+                                    vertical-alignment: center;
+                                    horizontal-stretch: 1;
+                                }
+                                Button { text: "Try now"; clicked => { root.retry-waiting(); } }
+                            }
+                            for w in root.waiting: HorizontalLayout {
+                                spacing: Theme.space-m;
+                                Label { text: w.title + ". " + w.status; vertical-alignment: center; horizontal-stretch: 1; }
+                                if w.needs-you: Button {
+                                    text: "Open";
+                                    clicked => { root.open-waiting(w.id); }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

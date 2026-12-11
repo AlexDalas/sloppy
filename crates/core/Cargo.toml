@@ -1,0 +1,42 @@
+[package]
+name = "sloppy-core"
+description = "Job manager, app state, and orchestration of the rip pipeline and sync."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+sloppy-core-api.workspace = true
+sloppy-settings.workspace = true
+sloppy-rip.workspace = true
+sloppy-meta.workspace = true
+sloppy-net.workspace = true
+sloppy-tags.workspace = true
+sloppy-library.workspace = true
+sloppy-art.workspace = true
+sloppy-lyrics.workspace = true
+sloppy-player.workspace = true
+sloppy-sync.workspace = true
+sloppy-tools.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+directories.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+thiserror.workspace = true
+clap.workspace = true
+
+[[bin]]
+name = "sloppy-cli"
+path = "src/bin/sloppy-cli.rs"
+
+[dev-dependencies]
+tempfile.workspace = true
+tokio = { workspace = true, features = ["test-util"] }
+image.workspace = true
+
+[lints]
+workspace = true

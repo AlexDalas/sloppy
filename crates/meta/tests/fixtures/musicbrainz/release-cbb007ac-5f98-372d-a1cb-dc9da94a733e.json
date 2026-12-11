@@ -1,0 +1,2507 @@
+{
+ "label-info": [
+  {
+   "label": {
+    "id": "c595c289-47ce-4fba-b999-b87503e8cb71",
+    "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across",
+    "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+    "genres": [
+     {
+      "count": 1,
+      "id": "6ed4e4d1-9a97-4e2c-b8df-083754f154f4",
+      "disambiguation": "",
+      "name": "classical"
+     },
+     {
+      "name": "electronic",
+      "disambiguation": "",
+      "count": 1,
+      "id": "89255676-1f14-4dd8-bbad-fca839d6aff4"
+     },
+     {
+      "count": 1,
+      "id": "fe4ba6a1-9873-4fd0-a12b-a70c81818514",
+      "disambiguation": "",
+      "name": "funk"
+     },
+     {
+      "disambiguation": "",
+      "name": "pop",
+      "id": "911c7bbb-172d-4df8-9478-dbff4296e791",
+      "count": 2
+     },
+     {
+      "count": 1,
+      "id": "ae9b8279-3959-48d8-8a88-741a7f6d4a48",
+      "disambiguation": "",
+      "name": "progressive rock"
+     },
+     {
+      "disambiguation": "",
+      "name": "rock",
+      "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+      "count": 2
+     }
+    ],
+    "label-code": 392,
+    "sort-name": "Warner Bros. Records",
+    "aliases": [
+     {
+      "locale": null,
+      "end": null,
+      "ended": false,
+      "begin": null,
+      "type": "Search hint",
+      "name": "WB Records",
+      "sort-name": "WB Records",
+      "primary": null,
+      "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81"
+     },
+     {
+      "locale": null,
+      "end": null,
+      "ended": false,
+      "begin": null,
+      "type": "Search hint",
+      "name": "Warner Bros",
+      "sort-name": "Warner Bros",
+      "primary": null,
+      "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81"
+     },
+     {
+      "name": "Warner Bros Records",
+      "type": "Search hint",
+      "sort-name": "Warner Bros Records",
+      "primary": null,
+      "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+      "end": null,
+      "locale": null,
+      "ended": false,
+      "begin": null
+     },
+     {
+      "primary": null,
+      "sort-name": "Warner Bros.",
+      "type": "Search hint",
+      "name": "Warner Bros.",
+      "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+      "locale": null,
+      "end": null,
+      "begin": null,
+      "ended": false
+     },
+     {
+      "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+      "name": "Warner Brothers",
+      "type": "Search hint",
+      "sort-name": "Warner Brothers",
+      "primary": null,
+      "ended": false,
+      "begin": null,
+      "end": null,
+      "locale": null
+     },
+     {
+      "type-id": "829662f2-a781-3ec8-8b46-fbcea6196f81",
+      "type": "Search hint",
+      "name": "Warner Brothers Records",
+      "primary": null,
+      "sort-name": "Warner Brothers Records",
+      "ended": false,
+      "begin": null,
+      "end": null,
+      "locale": null
+     }
+    ],
+    "name": "Warner Bros. Records",
+    "type": "Imprint"
+   },
+   "catalog-number": "9362-49920-1"
+  }
+ ],
+ "quality": "normal",
+ "genres": [],
+ "relations": [
+  {
+   "artist": {
+    "sort-name": "DJ Killer",
+    "disambiguation": "Breakbeat DJ and producer Rafael Francisco Alcántara Vega",
+    "country": "ES",
+    "name": "DJ Killer",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "id": "c6e21f69-d6a3-4b6d-b99f-48d720ba0ada"
+   },
+   "type-id": "f3b80a09-5ebf-4ad2-9c46-3e6bce971d1b",
+   "attribute-ids": {},
+   "direction": "backward",
+   "source-credit": "",
+   "target-credit": "Rafa Alcantara",
+   "target-type": "artist",
+   "type": "art direction",
+   "begin": null,
+   "attributes": [],
+   "ended": false,
+   "end": null,
+   "attribute-values": {}
+  },
+  {
+   "attribute-values": {},
+   "end": null,
+   "ended": false,
+   "attributes": [],
+   "begin": null,
+   "target-type": "artist",
+   "type": "booking",
+   "target-credit": "",
+   "source-credit": "",
+   "direction": "backward",
+   "attribute-ids": {},
+   "type-id": "b0f98226-7121-4db5-a69c-552e6d061da2",
+   "artist": {
+    "type": "Person",
+    "name": "Ryan Harlacher",
+    "country": null,
+    "disambiguation": "",
+    "sort-name": "Harlacher, Ryan",
+    "id": "328f53be-3cbb-4910-aff0-1d37fed68ac6",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+   }
+  },
+  {
+   "begin": null,
+   "ended": false,
+   "attributes": [],
+   "attribute-values": {},
+   "end": null,
+   "type-id": "9c02ea37-7680-4fb5-8555-e330c7aa885b",
+   "artist": {
+    "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+    "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+    "type": "Group",
+    "name": "Avenged Sevenfold",
+    "disambiguation": "American metal band",
+    "country": "US",
+    "sort-name": "Avenged Sevenfold"
+   },
+   "source-credit": "",
+   "direction": "backward",
+   "attribute-ids": {},
+   "target-credit": "",
+   "type": "design",
+   "target-type": "artist"
+  },
+  {
+   "end": null,
+   "attribute-values": {},
+   "attributes": [
+    "assistant"
+   ],
+   "ended": false,
+   "begin": null,
+   "type": "engineer",
+   "target-type": "artist",
+   "target-credit": "",
+   "direction": "backward",
+   "attribute-ids": {
+    "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+   },
+   "source-credit": "",
+   "artist": {
+    "country": null,
+    "disambiguation": "",
+    "sort-name": "Allen, Clifton",
+    "type": "Person",
+    "name": "Clifton Allen",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "id": "8a5fa669-1de0-4567-ad76-269e83e27dd4"
+   },
+   "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc"
+  },
+  {
+   "attribute-values": {},
+   "end": null,
+   "ended": false,
+   "attributes": [],
+   "begin": null,
+   "target-type": "artist",
+   "type": "engineer",
+   "target-credit": "",
+   "source-credit": "",
+   "direction": "backward",
+   "attribute-ids": {},
+   "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc",
+   "artist": {
+    "id": "8642709e-b619-4ed8-a59b-c021165b204a",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "name": "Fred Archambault",
+    "type": "Person",
+    "sort-name": "Archambault, Fred",
+    "country": "US",
+    "disambiguation": ""
+   }
+  },
+  {
+   "direction": "backward",
+   "attribute-ids": {
+    "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+   },
+   "source-credit": "",
+   "artist": {
+    "id": "ccac6c50-ead7-4cd1-a025-379fbb13f0d9",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "name": "Robert DeLong",
+    "type": "Person",
+    "sort-name": "DeLong, Robert",
+    "country": "US",
+    "disambiguation": ""
+   },
+   "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc",
+   "target-type": "artist",
+   "type": "engineer",
+   "target-credit": "",
+   "attributes": [
+    "assistant"
+   ],
+   "ended": false,
+   "begin": null,
+   "end": null,
+   "attribute-values": {}
+  },
+  {
+   "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc",
+   "artist": {
+    "id": "e2ceb7e6-ed46-4ff6-9062-391f8cee1ecc",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "type": "Person",
+    "name": "David Schiffman",
+    "country": "US",
+    "disambiguation": "American producer/audio engineer",
+    "sort-name": "Schiffman, David"
+   },
+   "source-credit": "",
+   "attribute-ids": {},
+   "direction": "backward",
+   "target-credit": "",
+   "type": "engineer",
+   "target-type": "artist",
+   "begin": null,
+   "ended": false,
+   "attributes": [],
+   "attribute-values": {},
+   "end": null
+  },
+  {
+   "type": "engineer",
+   "target-type": "artist",
+   "target-credit": "",
+   "source-credit": "",
+   "direction": "backward",
+   "attribute-ids": {
+    "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+   },
+   "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc",
+   "artist": {
+    "type": "Person",
+    "name": "Mike Scielzi",
+    "disambiguation": "",
+    "country": null,
+    "sort-name": "Scielzi, Mike",
+    "id": "77f3c315-c6aa-42a8-b104-80832ca254ca",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+   },
+   "attribute-values": {},
+   "end": null,
+   "ended": false,
+   "attributes": [
+    "assistant"
+   ],
+   "begin": null
+  },
+  {
+   "target-type": "artist",
+   "type": "engineer",
+   "target-credit": "",
+   "attribute-ids": {
+    "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+   },
+   "direction": "backward",
+   "source-credit": "",
+   "artist": {
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "id": "231a1457-d21d-4dcd-a7ff-9c0af5d837fc",
+    "country": "US",
+    "disambiguation": "",
+    "sort-name": "Steffen, Chris",
+    "type": "Person",
+    "name": "Chris Steffen"
+   },
+   "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc",
+   "end": null,
+   "attribute-values": {},
+   "attributes": [
+    "assistant"
+   ],
+   "ended": false,
+   "begin": null
+  },
+  {
+   "artist": {
+    "country": null,
+    "disambiguation": "",
+    "sort-name": "Walk, Aaron",
+    "type": "Person",
+    "name": "Aaron Walk",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "id": "f2c1c3a7-cc10-488b-aab0-23f8aff44448"
+   },
+   "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc",
+   "direction": "backward",
+   "attribute-ids": {
+    "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+   },
+   "source-credit": "",
+   "target-credit": "",
+   "type": "engineer",
+   "target-type": "artist",
+   "begin": null,
+   "attributes": [
+    "assistant"
+   ],
+   "ended": false,
+   "end": null,
+   "attribute-values": {}
+  },
+  {
+   "begin": null,
+   "attributes": [
+    "assistant"
+   ],
+   "ended": false,
+   "end": null,
+   "attribute-values": {},
+   "artist": {
+    "sort-name": "Wilbur, Josh",
+    "country": "US",
+    "disambiguation": "musician, writer, engineer, mixer & producer",
+    "name": "Josh Wilbur",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "id": "1de45cab-7bee-4be9-8e42-e216a37d1929"
+   },
+   "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc",
+   "attribute-ids": {
+    "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+   },
+   "direction": "backward",
+   "source-credit": "",
+   "target-credit": "",
+   "target-type": "artist",
+   "type": "engineer"
+  },
+  {
+   "attribute-values": {},
+   "end": null,
+   "begin": null,
+   "ended": false,
+   "attributes": [],
+   "target-credit": "",
+   "target-type": "artist",
+   "type": "illustration",
+   "type-id": "a6029157-d96b-4dc3-9f73-f99f76423d11",
+   "artist": {
+    "id": "e34606b6-e152-405a-a50c-5004d36d0ca9",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "name": "Casey Howard",
+    "type": "Person",
+    "sort-name": "Howard, Casey",
+    "disambiguation": "illustrator",
+    "country": "US"
+   },
+   "source-credit": "",
+   "direction": "backward",
+   "attribute-ids": {}
+  },
+  {
+   "begin": null,
+   "ended": false,
+   "attributes": [],
+   "attribute-values": {},
+   "end": null,
+   "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+   "artist": {
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "id": "fb2e2987-c49f-49e5-bc95-78e4193f4a26",
+    "disambiguation": "mastering engineer “Big Bass Brian”",
+    "country": "US",
+    "sort-name": "Gardner, Brian",
+    "type": "Person",
+    "name": "Brian Gardner"
+   },
+   "source-credit": "",
+   "direction": "backward",
+   "attribute-ids": {},
+   "target-credit": "",
+   "type": "mastering",
+   "target-type": "artist"
+  },
+  {
+   "target-credit": "",
+   "target-type": "artist",
+   "type": "mix",
+   "artist": {
+    "name": "Andy Wallace",
+    "type": "Person",
+    "sort-name": "Wallace, Andy",
+    "country": "US",
+    "disambiguation": "engineer",
+    "id": "05f87a3d-df77-42a0-b004-f1990b609dd5",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+   },
+   "type-id": "6cc958c0-533b-4540-a281-058fbb941890",
+   "attribute-ids": {},
+   "direction": "backward",
+   "source-credit": "",
+   "end": null,
+   "attribute-values": {},
+   "begin": null,
+   "attributes": [],
+   "ended": false
+  },
+  {
+   "attribute-values": {},
+   "end": null,
+   "ended": false,
+   "attributes": [],
+   "begin": null,
+   "type": "photography",
+   "target-type": "artist",
+   "target-credit": "",
+   "source-credit": "",
+   "direction": "backward",
+   "attribute-ids": {},
+   "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+   "artist": {
+    "id": "9deff62b-c94d-4707-b654-63583b6d29ae",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "type": "Person",
+    "name": "Clay Patrick McBride",
+    "disambiguation": "",
+    "country": "US",
+    "sort-name": "McBride, Clay Patrick"
+   }
+  },
+  {
+   "target-credit": "",
+   "type": "producer",
+   "target-type": "artist",
+   "artist": {
+    "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+    "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+    "sort-name": "Avenged Sevenfold",
+    "disambiguation": "American metal band",
+    "country": "US",
+    "name": "Avenged Sevenfold",
+    "type": "Group"
+   },
+   "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f",
+   "attribute-ids": {},
+   "direction": "backward",
+   "source-credit": "",
+   "end": null,
+   "attribute-values": {},
+   "begin": null,
+   "attributes": [],
+   "ended": false
+  },
+  {
+   "attribute-ids": {},
+   "direction": "forward",
+   "target-type": "url",
+   "type": "amazon asin",
+   "ended": false,
+   "attribute-values": {},
+   "end": null,
+   "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+   "source-credit": "",
+   "target-credit": "",
+   "begin": null,
+   "attributes": [],
+   "url": {
+    "resource": "https://www.amazon.de/gp/product/B000V6BE6C",
+    "id": "85983577-c0f7-4149-9851-823662afe1db"
+   }
+  }
+ ],
+ "date": "2007-10-26",
+ "country": "DE",
+ "asin": "B000V6BE6C",
+ "id": "cbb007ac-5f98-372d-a1cb-dc9da94a733e",
+ "status": "Official",
+ "packaging": "Jewel Case",
+ "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+ "barcode": "093624992011",
+ "text-representation": {
+  "script": "Latn",
+  "language": "eng"
+ },
+ "release-events": [
+  {
+   "date": "2007-10-26",
+   "area": {
+    "disambiguation": "",
+    "sort-name": "Germany",
+    "type": null,
+    "name": "Germany",
+    "type-id": null,
+    "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+    "iso-3166-1-codes": [
+     "DE"
+    ]
+   }
+  }
+ ],
+ "aliases": [],
+ "cover-art-archive": {
+  "artwork": false,
+  "count": 0,
+  "front": false,
+  "darkened": false,
+  "back": false
+ },
+ "artist-credit": [
+  {
+   "artist": {
+    "name": "Avenged Sevenfold",
+    "type": "Group",
+    "sort-name": "Avenged Sevenfold",
+    "disambiguation": "American metal band",
+    "aliases": [
+     {
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "type": "Artist name",
+      "name": "A7X",
+      "sort-name": "A7X",
+      "primary": false,
+      "ended": false,
+      "begin": null,
+      "end": null,
+      "locale": "en"
+     },
+     {
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "type": "Search hint",
+      "name": "Avenge Sevenfold",
+      "primary": null,
+      "sort-name": "Avenge Sevenfold",
+      "ended": false,
+      "begin": null,
+      "end": null,
+      "locale": null
+     },
+     {
+      "sort-name": "Avenged Sevenfold",
+      "primary": true,
+      "name": "Avenged Sevenfold",
+      "type": "Artist name",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "locale": "en",
+      "end": null,
+      "begin": null,
+      "ended": false
+     },
+     {
+      "ended": false,
+      "begin": "2026-07-25",
+      "end": null,
+      "locale": null,
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "type": "Artist name",
+      "name": "STATICA",
+      "sort-name": "STATICA",
+      "primary": null
+     },
+     {
+      "ended": false,
+      "begin": null,
+      "locale": null,
+      "end": null,
+      "type-id": null,
+      "name": "Statica",
+      "type": null,
+      "primary": null,
+      "sort-name": "Statica"
+     }
+    ],
+    "country": "US",
+    "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+    "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+    "genres": [
+     {
+      "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79",
+      "count": 6,
+      "name": "alternative metal",
+      "disambiguation": ""
+     },
+     {
+      "count": 2,
+      "id": "77c0160b-8090-4493-b229-890addfee1df",
+      "name": "avant-garde metal",
+      "disambiguation": ""
+     },
+     {
+      "count": 7,
+      "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab",
+      "name": "hard rock",
+      "disambiguation": ""
+     },
+     {
+      "disambiguation": "",
+      "name": "heavy metal",
+      "count": 4,
+      "id": "a6719055-99c4-47eb-beaa-71081f2376f9"
+     },
+     {
+      "disambiguation": "",
+      "name": "melodic metalcore",
+      "id": "4f2cd717-7259-48df-8d0a-c17ccd9203b9",
+      "count": 4
+     },
+     {
+      "disambiguation": "",
+      "name": "metal",
+      "count": 11,
+      "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd"
+     },
+     {
+      "id": "62f88295-0605-4ce8-958b-2e0063ece47e",
+      "count": 4,
+      "name": "metalcore",
+      "disambiguation": ""
+     },
+     {
+      "name": "rock",
+      "disambiguation": "",
+      "count": 1,
+      "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+     }
+    ]
+   },
+   "name": "Avenged Sevenfold",
+   "joinphrase": ""
+  }
+ ],
+ "title": "Avenged Sevenfold",
+ "release-group": {
+  "primary-type": "Album",
+  "first-release-date": "2007-10-26",
+  "genres": [
+   {
+    "name": "alternative metal",
+    "disambiguation": "",
+    "count": 7,
+    "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79"
+   },
+   {
+    "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+    "count": 1,
+    "name": "alternative rock",
+    "disambiguation": ""
+   },
+   {
+    "count": 3,
+    "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab",
+    "name": "hard rock",
+    "disambiguation": ""
+   },
+   {
+    "name": "heavy metal",
+    "disambiguation": "",
+    "id": "a6719055-99c4-47eb-beaa-71081f2376f9",
+    "count": 6
+   },
+   {
+    "disambiguation": "",
+    "name": "symphonic metal",
+    "count": 2,
+    "id": "2a4cae89-5a5a-44b7-9cf8-bf92c38a31dc"
+   }
+  ],
+  "relations": [
+   {
+    "begin": null,
+    "attributes": [],
+    "url": {
+     "id": "3cf3707c-b514-47dd-be34-c149ff3b04b4",
+     "resource": "https://www.allmusic.com/album/mw0000496246"
+    },
+    "type-id": "a50a1d20-2b20-4d2c-9a29-eb771dd78386",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "end": null,
+    "attribute-ids": {},
+    "direction": "forward",
+    "target-type": "url",
+    "type": "allmusic"
+   },
+   {
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "type": "discogs",
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-ids": {},
+    "url": {
+     "id": "7bead015-fdc1-4aa3-bc4a-1930ff627fe1",
+     "resource": "https://www.discogs.com/master/137133"
+    },
+    "begin": null,
+    "attributes": [],
+    "target-credit": "",
+    "type-id": "99e550f3-5ab4-3110-b5b9-fe01d970b126",
+    "source-credit": ""
+   },
+   {
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "type": "other databases",
+    "target-type": "url",
+    "attribute-ids": {},
+    "direction": "forward",
+    "url": {
+     "resource": "https://rateyourmusic.com/release/album/avenged-sevenfold/avenged-sevenfold/",
+     "id": "9ae6d46a-11eb-4ac8-9e29-d8b9317b6dd2"
+    },
+    "attributes": [],
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type-id": "38320e40-9f4a-3ae7-8cb2-3f3c9c5d856d"
+   },
+   {
+    "direction": "forward",
+    "attribute-ids": {},
+    "type": "wikidata",
+    "target-type": "url",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "source-credit": "",
+    "type-id": "b988d08c-5d86-4a57-9557-c83b399e3580",
+    "target-credit": "",
+    "attributes": [],
+    "begin": null,
+    "url": {
+     "resource": "https://www.wikidata.org/wiki/Q1751359",
+     "id": "f19090da-0bb4-4843-b8ca-bc05ec873b7b"
+    }
+   }
+  ],
+  "aliases": [],
+  "id": "94672194-7f42-3965-a489-f2f3cdc1c79e",
+  "artist-credit": [
+   {
+    "artist": {
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+     "sort-name": "Avenged Sevenfold",
+     "country": "US",
+     "aliases": [
+      {
+       "primary": false,
+       "sort-name": "A7X",
+       "type": "Artist name",
+       "name": "A7X",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "locale": "en",
+       "begin": null,
+       "ended": false
+      },
+      {
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "sort-name": "Avenge Sevenfold",
+       "primary": null,
+       "name": "Avenge Sevenfold",
+       "type": "Search hint",
+       "begin": null,
+       "ended": false,
+       "locale": null,
+       "end": null
+      },
+      {
+       "ended": false,
+       "begin": null,
+       "locale": "en",
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "type": "Artist name",
+       "name": "Avenged Sevenfold",
+       "sort-name": "Avenged Sevenfold",
+       "primary": true
+      },
+      {
+       "name": "STATICA",
+       "type": "Artist name",
+       "primary": null,
+       "sort-name": "STATICA",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": null,
+       "end": null,
+       "ended": false,
+       "begin": "2026-07-25"
+      },
+      {
+       "ended": false,
+       "begin": null,
+       "locale": null,
+       "end": null,
+       "type-id": null,
+       "name": "Statica",
+       "type": null,
+       "sort-name": "Statica",
+       "primary": null
+      }
+     ],
+     "disambiguation": "American metal band",
+     "name": "Avenged Sevenfold",
+     "type": "Group"
+    },
+    "name": "Avenged Sevenfold",
+    "joinphrase": ""
+   }
+  ],
+  "secondary-types": [],
+  "title": "Avenged Sevenfold",
+  "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+  "secondary-type-ids": [],
+  "disambiguation": ""
+ },
+ "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+ "disambiguation": "",
+ "media": [
+  {
+   "tracks": [
+    {
+     "recording": {
+      "artist-credit": [
+       {
+        "artist": {
+         "name": "Avenged Sevenfold",
+         "type": "Group",
+         "sort-name": "Avenged Sevenfold",
+         "disambiguation": "American metal band",
+         "country": "US",
+         "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+        },
+        "joinphrase": "",
+        "name": "Avenged Sevenfold"
+       }
+      ],
+      "id": "d3967a16-18a5-4a91-a03b-fe3016f1ffe4",
+      "title": "Critical Acclaim",
+      "disambiguation": "",
+      "first-release-date": "2007-08-28",
+      "genres": [
+       {
+        "name": "alternative metal",
+        "disambiguation": "",
+        "count": 3,
+        "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79"
+       },
+       {
+        "disambiguation": "",
+        "name": "emo",
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "count": 1
+       },
+       {
+        "name": "hard rock",
+        "disambiguation": "",
+        "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab",
+        "count": 2
+       },
+       {
+        "id": "a6719055-99c4-47eb-beaa-71081f2376f9",
+        "count": 3,
+        "disambiguation": "",
+        "name": "heavy metal"
+       },
+       {
+        "name": "metal",
+        "disambiguation": "",
+        "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd",
+        "count": 3
+       },
+       {
+        "name": "metalcore",
+        "disambiguation": "",
+        "id": "62f88295-0605-4ce8-958b-2e0063ece47e",
+        "count": 1
+       },
+       {
+        "count": 1,
+        "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e",
+        "disambiguation": "",
+        "name": "post-hardcore"
+       },
+       {
+        "count": 3,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": "",
+        "name": "rock"
+       }
+      ],
+      "length": 314706,
+      "isrcs": [
+       "USWB10703452"
+      ],
+      "aliases": [],
+      "video": false
+     },
+     "number": "1",
+     "id": "17f4993c-3619-340b-ac51-da9aa00f7c4f",
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Avenged Sevenfold",
+        "disambiguation": "American metal band",
+        "aliases": [
+         {
+          "end": null,
+          "locale": "en",
+          "ended": false,
+          "begin": null,
+          "name": "A7X",
+          "type": "Artist name",
+          "sort-name": "A7X",
+          "primary": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+         },
+         {
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "locale": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "type": "Search hint",
+          "name": "Avenge Sevenfold",
+          "primary": null,
+          "sort-name": "Avenge Sevenfold"
+         },
+         {
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "locale": "en",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Avenged Sevenfold",
+          "type": "Artist name",
+          "primary": true,
+          "sort-name": "Avenged Sevenfold"
+         },
+         {
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "STATICA",
+          "type": "Artist name",
+          "primary": null,
+          "sort-name": "STATICA",
+          "ended": false,
+          "begin": "2026-07-25",
+          "end": null,
+          "locale": null
+         },
+         {
+          "sort-name": "Statica",
+          "primary": null,
+          "type": null,
+          "name": "Statica",
+          "type-id": null,
+          "end": null,
+          "locale": null,
+          "begin": null,
+          "ended": false
+         }
+        ],
+        "country": "US",
+        "name": "Avenged Sevenfold",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+       },
+       "joinphrase": "",
+       "name": "Avenged Sevenfold"
+      }
+     ],
+     "position": 1,
+     "title": "Critical Acclaim",
+     "length": 314706
+    },
+    {
+     "id": "95fe1086-3986-3f65-9d21-297415622b49",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Avenged Sevenfold",
+       "artist": {
+        "type": "Group",
+        "name": "Avenged Sevenfold",
+        "disambiguation": "American metal band",
+        "aliases": [
+         {
+          "begin": null,
+          "ended": false,
+          "locale": "en",
+          "end": null,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "primary": false,
+          "sort-name": "A7X",
+          "name": "A7X",
+          "type": "Artist name"
+         },
+         {
+          "begin": null,
+          "ended": false,
+          "locale": null,
+          "end": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "sort-name": "Avenge Sevenfold",
+          "primary": null,
+          "name": "Avenge Sevenfold",
+          "type": "Search hint"
+         },
+         {
+          "sort-name": "Avenged Sevenfold",
+          "primary": true,
+          "type": "Artist name",
+          "name": "Avenged Sevenfold",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "end": null,
+          "locale": "en",
+          "begin": null,
+          "ended": false
+         },
+         {
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "type": "Artist name",
+          "name": "STATICA",
+          "primary": null,
+          "sort-name": "STATICA",
+          "ended": false,
+          "begin": "2026-07-25",
+          "end": null,
+          "locale": null
+         },
+         {
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "type": null,
+          "name": "Statica",
+          "sort-name": "Statica",
+          "primary": null,
+          "type-id": null
+         }
+        ],
+        "country": "US",
+        "sort-name": "Avenged Sevenfold",
+        "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+       }
+      }
+     ],
+     "recording": {
+      "isrcs": [
+       "USWB10703783"
+      ],
+      "length": 234666,
+      "aliases": [],
+      "video": false,
+      "first-release-date": "2007-10-14",
+      "genres": [
+       {
+        "disambiguation": "",
+        "name": "alternative metal",
+        "count": 4,
+        "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79"
+       },
+       {
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "count": 1,
+        "disambiguation": "",
+        "name": "emo"
+       },
+       {
+        "disambiguation": "",
+        "name": "hard rock",
+        "count": 2,
+        "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab"
+       },
+       {
+        "id": "a6719055-99c4-47eb-beaa-71081f2376f9",
+        "count": 3,
+        "name": "heavy metal",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "name": "metal",
+        "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd",
+        "count": 3
+       },
+       {
+        "count": 2,
+        "id": "62f88295-0605-4ce8-958b-2e0063ece47e",
+        "name": "metalcore",
+        "disambiguation": ""
+       },
+       {
+        "count": 1,
+        "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e",
+        "name": "post-hardcore",
+        "disambiguation": ""
+       },
+       {
+        "count": 3,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "name": "rock",
+        "disambiguation": ""
+       }
+      ],
+      "title": "Almost Easy",
+      "disambiguation": "",
+      "id": "a35e5ec4-8c64-44a2-a89d-0b53dd0824d0",
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "name": "Avenged Sevenfold",
+        "artist": {
+         "sort-name": "Avenged Sevenfold",
+         "country": "US",
+         "disambiguation": "American metal band",
+         "name": "Avenged Sevenfold",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+        }
+       }
+      ]
+     },
+     "number": "2",
+     "title": "Almost Easy",
+     "position": 2,
+     "length": 234666
+    },
+    {
+     "length": 288240,
+     "title": "Scream",
+     "position": 3,
+     "id": "692710d2-0584-3781-a4df-bb87f1b2e6b4",
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+        "sort-name": "Avenged Sevenfold",
+        "aliases": [
+         {
+          "locale": "en",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "name": "A7X",
+          "type": "Artist name",
+          "sort-name": "A7X",
+          "primary": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+         },
+         {
+          "primary": null,
+          "sort-name": "Avenge Sevenfold",
+          "name": "Avenge Sevenfold",
+          "type": "Search hint",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "end": null,
+          "locale": null,
+          "begin": null,
+          "ended": false
+         },
+         {
+          "end": null,
+          "locale": "en",
+          "begin": null,
+          "ended": false,
+          "sort-name": "Avenged Sevenfold",
+          "primary": true,
+          "name": "Avenged Sevenfold",
+          "type": "Artist name",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+         },
+         {
+          "type": "Artist name",
+          "name": "STATICA",
+          "sort-name": "STATICA",
+          "primary": null,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "end": null,
+          "locale": null,
+          "ended": false,
+          "begin": "2026-07-25"
+         },
+         {
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type-id": null,
+          "sort-name": "Statica",
+          "primary": null,
+          "type": null,
+          "name": "Statica"
+         }
+        ],
+        "country": "US",
+        "disambiguation": "American metal band",
+        "name": "Avenged Sevenfold",
+        "type": "Group"
+       },
+       "name": "Avenged Sevenfold",
+       "joinphrase": ""
+      }
+     ],
+     "number": "3",
+     "recording": {
+      "aliases": [],
+      "video": false,
+      "isrcs": [
+       "USWB10703994"
+      ],
+      "length": 288240,
+      "genres": [
+       {
+        "count": 3,
+        "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79",
+        "disambiguation": "",
+        "name": "alternative metal"
+       },
+       {
+        "count": 1,
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "name": "emo",
+        "disambiguation": ""
+       },
+       {
+        "count": 2,
+        "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab",
+        "disambiguation": "",
+        "name": "hard rock"
+       },
+       {
+        "id": "a6719055-99c4-47eb-beaa-71081f2376f9",
+        "count": 2,
+        "disambiguation": "",
+        "name": "heavy metal"
+       },
+       {
+        "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd",
+        "count": 2,
+        "name": "metal",
+        "disambiguation": ""
+       },
+       {
+        "name": "metalcore",
+        "disambiguation": "",
+        "count": 1,
+        "id": "62f88295-0605-4ce8-958b-2e0063ece47e"
+       },
+       {
+        "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e",
+        "count": 1,
+        "name": "post-hardcore",
+        "disambiguation": ""
+       },
+       {
+        "count": 2,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": "",
+        "name": "rock"
+       }
+      ],
+      "first-release-date": "2007-10-26",
+      "disambiguation": "",
+      "title": "Scream",
+      "id": "07fce2e6-22ac-4357-9317-282b41c716e1",
+      "artist-credit": [
+       {
+        "artist": {
+         "sort-name": "Avenged Sevenfold",
+         "country": "US",
+         "disambiguation": "American metal band",
+         "name": "Avenged Sevenfold",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+        },
+        "name": "Avenged Sevenfold",
+        "joinphrase": ""
+       }
+      ]
+     }
+    },
+    {
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Group",
+        "name": "Avenged Sevenfold",
+        "country": "US",
+        "aliases": [
+         {
+          "locale": "en",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "primary": false,
+          "sort-name": "A7X",
+          "name": "A7X",
+          "type": "Artist name",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+         },
+         {
+          "sort-name": "Avenge Sevenfold",
+          "primary": null,
+          "name": "Avenge Sevenfold",
+          "type": "Search hint",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "end": null,
+          "locale": null,
+          "begin": null,
+          "ended": false
+         },
+         {
+          "end": null,
+          "locale": "en",
+          "begin": null,
+          "ended": false,
+          "sort-name": "Avenged Sevenfold",
+          "primary": true,
+          "name": "Avenged Sevenfold",
+          "type": "Artist name",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+         },
+         {
+          "begin": "2026-07-25",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "primary": null,
+          "sort-name": "STATICA",
+          "type": "Artist name",
+          "name": "STATICA"
+         },
+         {
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "type": null,
+          "name": "Statica",
+          "primary": null,
+          "sort-name": "Statica",
+          "type-id": null
+         }
+        ],
+        "disambiguation": "American metal band",
+        "sort-name": "Avenged Sevenfold",
+        "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+       },
+       "name": "Avenged Sevenfold",
+       "joinphrase": ""
+      }
+     ],
+     "id": "34eb7b39-be27-30c4-8f1c-d4a22fc156c8",
+     "recording": {
+      "first-release-date": "2007-10-26",
+      "genres": [
+       {
+        "count": 4,
+        "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79",
+        "name": "alternative metal",
+        "disambiguation": ""
+       },
+       {
+        "count": 1,
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "disambiguation": "",
+        "name": "emo"
+       },
+       {
+        "disambiguation": "",
+        "name": "hard rock",
+        "count": 1,
+        "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab"
+       },
+       {
+        "name": "heavy metal",
+        "disambiguation": "",
+        "count": 2,
+        "id": "a6719055-99c4-47eb-beaa-71081f2376f9"
+       },
+       {
+        "count": 3,
+        "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd",
+        "disambiguation": "",
+        "name": "metal"
+       },
+       {
+        "name": "metalcore",
+        "disambiguation": "",
+        "count": 2,
+        "id": "62f88295-0605-4ce8-958b-2e0063ece47e"
+       },
+       {
+        "name": "post-hardcore",
+        "disambiguation": "",
+        "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e",
+        "count": 1
+       },
+       {
+        "count": 2,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "name": "rock",
+        "disambiguation": ""
+       }
+      ],
+      "isrcs": [
+       "USWB10703995"
+      ],
+      "length": 352427,
+      "video": false,
+      "aliases": [],
+      "id": "896a513d-afdf-427c-aba4-d08b0d85118e",
+      "artist-credit": [
+       {
+        "artist": {
+         "sort-name": "Avenged Sevenfold",
+         "country": "US",
+         "disambiguation": "American metal band",
+         "name": "Avenged Sevenfold",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+        },
+        "joinphrase": "",
+        "name": "Avenged Sevenfold"
+       }
+      ],
+      "title": "Afterlife",
+      "disambiguation": ""
+     },
+     "number": "4",
+     "title": "Afterlife",
+     "position": 4,
+     "length": 353400
+    },
+    {
+     "length": 251533,
+     "artist-credit": [
+      {
+       "artist": {
+        "aliases": [
+         {
+          "end": null,
+          "locale": "en",
+          "ended": false,
+          "begin": null,
+          "type": "Artist name",
+          "name": "A7X",
+          "primary": false,
+          "sort-name": "A7X",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+         },
+         {
+          "name": "Avenge Sevenfold",
+          "type": "Search hint",
+          "sort-name": "Avenge Sevenfold",
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "end": null,
+          "locale": null,
+          "ended": false,
+          "begin": null
+         },
+         {
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Avenged Sevenfold",
+          "type": "Artist name",
+          "sort-name": "Avenged Sevenfold",
+          "primary": true,
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "locale": "en"
+         },
+         {
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "type": "Artist name",
+          "name": "STATICA",
+          "sort-name": "STATICA",
+          "primary": null,
+          "ended": false,
+          "begin": "2026-07-25",
+          "end": null,
+          "locale": null
+         },
+         {
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Statica",
+          "name": "Statica",
+          "type": null,
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "locale": null
+         }
+        ],
+        "country": "US",
+        "disambiguation": "American metal band",
+        "sort-name": "Avenged Sevenfold",
+        "type": "Group",
+        "name": "Avenged Sevenfold",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+       },
+       "joinphrase": "",
+       "name": "Avenged Sevenfold"
+      }
+     ],
+     "id": "7680a34d-e633-38b2-91bc-7241bb6e3125",
+     "recording": {
+      "title": "Gunslinger",
+      "disambiguation": "",
+      "id": "de18e479-f4d0-4e0f-86db-9b4174c5bdc9",
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "name": "Avenged Sevenfold",
+        "artist": {
+         "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "type": "Group",
+         "name": "Avenged Sevenfold",
+         "disambiguation": "American metal band",
+         "country": "US",
+         "sort-name": "Avenged Sevenfold"
+        }
+       }
+      ],
+      "length": 251533,
+      "isrcs": [
+       "USWB10703996"
+      ],
+      "aliases": [],
+      "video": false,
+      "first-release-date": "2007-10-26",
+      "genres": [
+       {
+        "disambiguation": "",
+        "name": "alternative metal",
+        "count": 2,
+        "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79"
+       },
+       {
+        "disambiguation": "",
+        "name": "alternative rock",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "count": 1
+       },
+       {
+        "name": "emo",
+        "disambiguation": "",
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "count": 1
+       },
+       {
+        "disambiguation": "",
+        "name": "hard rock",
+        "count": 2,
+        "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab"
+       },
+       {
+        "name": "heavy metal",
+        "disambiguation": "",
+        "id": "a6719055-99c4-47eb-beaa-71081f2376f9",
+        "count": 2
+       },
+       {
+        "name": "metal",
+        "disambiguation": "",
+        "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd",
+        "count": 2
+       },
+       {
+        "name": "metalcore",
+        "disambiguation": "",
+        "count": 1,
+        "id": "62f88295-0605-4ce8-958b-2e0063ece47e"
+       },
+       {
+        "count": 1,
+        "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e",
+        "name": "post-hardcore",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "name": "rock",
+        "count": 2,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+       }
+      ]
+     },
+     "number": "5",
+     "title": "Gunslinger",
+     "position": 5
+    },
+    {
+     "title": "Unbound (The Wild Ride)",
+     "position": 6,
+     "id": "1379cb6c-1ca7-34c7-810c-4e5e820b6171",
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "name": "Avenged Sevenfold",
+        "disambiguation": "American metal band",
+        "aliases": [
+         {
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "A7X",
+          "type": "Artist name",
+          "sort-name": "A7X",
+          "primary": false,
+          "ended": false,
+          "begin": null,
+          "locale": "en",
+          "end": null
+         },
+         {
+          "end": null,
+          "locale": null,
+          "ended": false,
+          "begin": null,
+          "name": "Avenge Sevenfold",
+          "type": "Search hint",
+          "primary": null,
+          "sort-name": "Avenge Sevenfold",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e"
+         },
+         {
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "primary": true,
+          "sort-name": "Avenged Sevenfold",
+          "type": "Artist name",
+          "name": "Avenged Sevenfold",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "locale": "en"
+         },
+         {
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "begin": "2026-07-25",
+          "type": "Artist name",
+          "name": "STATICA",
+          "sort-name": "STATICA",
+          "primary": null,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+         },
+         {
+          "begin": null,
+          "ended": false,
+          "locale": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Statica",
+          "primary": null,
+          "name": "Statica",
+          "type": null
+         }
+        ],
+        "country": "US",
+        "sort-name": "Avenged Sevenfold"
+       },
+       "joinphrase": "",
+       "name": "Avenged Sevenfold"
+      }
+     ],
+     "recording": {
+      "artist-credit": [
+       {
+        "name": "Avenged Sevenfold",
+        "joinphrase": "",
+        "artist": {
+         "sort-name": "Avenged Sevenfold",
+         "country": "US",
+         "disambiguation": "American metal band",
+         "name": "Avenged Sevenfold",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+        }
+       }
+      ],
+      "id": "9d6ecfc0-18f8-49f2-a117-ca688c10ecde",
+      "disambiguation": "",
+      "title": "Unbound (The Wild Ride)",
+      "genres": [
+       {
+        "name": "alternative metal",
+        "disambiguation": "",
+        "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79",
+        "count": 3
+       },
+       {
+        "name": "emo",
+        "disambiguation": "",
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "count": 1
+       },
+       {
+        "count": 2,
+        "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab",
+        "disambiguation": "",
+        "name": "hard rock"
+       },
+       {
+        "count": 2,
+        "id": "a6719055-99c4-47eb-beaa-71081f2376f9",
+        "disambiguation": "",
+        "name": "heavy metal"
+       },
+       {
+        "count": 2,
+        "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd",
+        "disambiguation": "",
+        "name": "metal"
+       },
+       {
+        "id": "62f88295-0605-4ce8-958b-2e0063ece47e",
+        "count": 1,
+        "disambiguation": "",
+        "name": "metalcore"
+       },
+       {
+        "name": "post-hardcore",
+        "disambiguation": "",
+        "count": 1,
+        "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e"
+       },
+       {
+        "name": "rock",
+        "disambiguation": "",
+        "count": 2,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+       }
+      ],
+      "first-release-date": "2007-10-26",
+      "aliases": [],
+      "video": false,
+      "length": 311866,
+      "isrcs": [
+       "USWB10703997"
+      ]
+     },
+     "number": "6",
+     "length": 311866
+    },
+    {
+     "length": 253160,
+     "title": "Brompton Cocktail",
+     "position": 7,
+     "id": "6fb81bb3-1a21-30cc-8b0f-368be5c67ee1",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Group",
+        "name": "Avenged Sevenfold",
+        "country": "US",
+        "aliases": [
+         {
+          "locale": "en",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "primary": false,
+          "sort-name": "A7X",
+          "type": "Artist name",
+          "name": "A7X",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+         },
+         {
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "primary": null,
+          "sort-name": "Avenge Sevenfold",
+          "type": "Search hint",
+          "name": "Avenge Sevenfold"
+         },
+         {
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "locale": "en",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "sort-name": "Avenged Sevenfold",
+          "primary": true,
+          "name": "Avenged Sevenfold",
+          "type": "Artist name"
+         },
+         {
+          "begin": "2026-07-25",
+          "ended": false,
+          "locale": null,
+          "end": null,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "sort-name": "STATICA",
+          "primary": null,
+          "name": "STATICA",
+          "type": "Artist name"
+         },
+         {
+          "locale": null,
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "sort-name": "Statica",
+          "primary": null,
+          "name": "Statica",
+          "type": null,
+          "type-id": null
+         }
+        ],
+        "disambiguation": "American metal band",
+        "sort-name": "Avenged Sevenfold",
+        "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+       },
+       "name": "Avenged Sevenfold",
+       "joinphrase": ""
+      }
+     ],
+     "recording": {
+      "length": 253160,
+      "isrcs": [
+       "USWB10703998"
+      ],
+      "aliases": [],
+      "video": false,
+      "first-release-date": "2007-10-26",
+      "genres": [
+       {
+        "name": "alternative metal",
+        "disambiguation": "",
+        "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79",
+        "count": 3
+       },
+       {
+        "name": "emo",
+        "disambiguation": "",
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "count": 1
+       },
+       {
+        "disambiguation": "",
+        "name": "hard rock",
+        "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab",
+        "count": 2
+       },
+       {
+        "name": "heavy metal",
+        "disambiguation": "",
+        "id": "a6719055-99c4-47eb-beaa-71081f2376f9",
+        "count": 2
+       },
+       {
+        "name": "metal",
+        "disambiguation": "",
+        "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd",
+        "count": 2
+       },
+       {
+        "id": "62f88295-0605-4ce8-958b-2e0063ece47e",
+        "count": 1,
+        "name": "metalcore",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "name": "post-hardcore",
+        "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e",
+        "count": 1
+       },
+       {
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "count": 2,
+        "disambiguation": "",
+        "name": "rock"
+       }
+      ],
+      "title": "Brompton Cocktail",
+      "disambiguation": "",
+      "artist-credit": [
+       {
+        "name": "Avenged Sevenfold",
+        "joinphrase": "",
+        "artist": {
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+         "sort-name": "Avenged Sevenfold",
+         "disambiguation": "American metal band",
+         "country": "US",
+         "name": "Avenged Sevenfold",
+         "type": "Group"
+        }
+       }
+      ],
+      "id": "5dbd058e-ad40-4013-bb61-6976bce93a9e"
+     },
+     "number": "7"
+    },
+    {
+     "title": "Lost",
+     "position": 8,
+     "id": "73963bac-6bae-393a-9e26-0f234030e955",
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+        "country": "US",
+        "aliases": [
+         {
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "locale": "en",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "A7X",
+          "type": "Artist name",
+          "primary": false,
+          "sort-name": "A7X"
+         },
+         {
+          "end": null,
+          "locale": null,
+          "ended": false,
+          "begin": null,
+          "name": "Avenge Sevenfold",
+          "type": "Search hint",
+          "sort-name": "Avenge Sevenfold",
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e"
+         },
+         {
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "sort-name": "Avenged Sevenfold",
+          "primary": true,
+          "name": "Avenged Sevenfold",
+          "type": "Artist name",
+          "begin": null,
+          "ended": false,
+          "locale": "en",
+          "end": null
+         },
+         {
+          "sort-name": "STATICA",
+          "primary": null,
+          "type": "Artist name",
+          "name": "STATICA",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "locale": null,
+          "end": null,
+          "begin": "2026-07-25",
+          "ended": false
+         },
+         {
+          "primary": null,
+          "sort-name": "Statica",
+          "name": "Statica",
+          "type": null,
+          "type-id": null,
+          "locale": null,
+          "end": null,
+          "begin": null,
+          "ended": false
+         }
+        ],
+        "disambiguation": "American metal band",
+        "sort-name": "Avenged Sevenfold",
+        "type": "Group",
+        "name": "Avenged Sevenfold"
+       },
+       "name": "Avenged Sevenfold",
+       "joinphrase": ""
+      }
+     ],
+     "number": "8",
+     "recording": {
+      "genres": [
+       {
+        "name": "alternative metal",
+        "disambiguation": "",
+        "count": 3,
+        "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79"
+       },
+       {
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "count": 1,
+        "disambiguation": "",
+        "name": "emo"
+       },
+       {
+        "name": "hard rock",
+        "disambiguation": "",
+        "count": 3,
+        "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab"
+       },
+       {
+        "id": "a6719055-99c4-47eb-beaa-71081f2376f9",
+        "count": 3,
+        "name": "heavy metal",
+        "disambiguation": ""
+       },
+       {
+        "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd",
+        "count": 3,
+        "disambiguation": "",
+        "name": "metal"
+       },
+       {
+        "name": "metalcore",
+        "disambiguation": "",
+        "id": "62f88295-0605-4ce8-958b-2e0063ece47e",
+        "count": 1
+       },
+       {
+        "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e",
+        "count": 1,
+        "name": "post-hardcore",
+        "disambiguation": ""
+       },
+       {
+        "count": 3,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": "",
+        "name": "rock"
+       }
+      ],
+      "first-release-date": "2007-10-26",
+      "video": false,
+      "aliases": [],
+      "length": 302800,
+      "isrcs": [
+       "USWB10703999"
+      ],
+      "id": "8332062b-f3a1-43d1-824a-ae4b4507691b",
+      "artist-credit": [
+       {
+        "name": "Avenged Sevenfold",
+        "joinphrase": "",
+        "artist": {
+         "name": "Avenged Sevenfold",
+         "type": "Group",
+         "sort-name": "Avenged Sevenfold",
+         "country": "US",
+         "disambiguation": "American metal band",
+         "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+        }
+       }
+      ],
+      "disambiguation": "",
+      "title": "Lost"
+     },
+     "length": 302800
+    },
+    {
+     "title": "A Little Piece of Heaven",
+     "position": 9,
+     "id": "91b19f69-ddd1-375e-a3ca-5860eaa06afa",
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "American metal band",
+        "aliases": [
+         {
+          "end": null,
+          "locale": "en",
+          "ended": false,
+          "begin": null,
+          "type": "Artist name",
+          "name": "A7X",
+          "primary": false,
+          "sort-name": "A7X",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+         },
+         {
+          "end": null,
+          "locale": null,
+          "ended": false,
+          "begin": null,
+          "type": "Search hint",
+          "name": "Avenge Sevenfold",
+          "sort-name": "Avenge Sevenfold",
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e"
+         },
+         {
+          "primary": true,
+          "sort-name": "Avenged Sevenfold",
+          "type": "Artist name",
+          "name": "Avenged Sevenfold",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "locale": "en",
+          "end": null,
+          "begin": null,
+          "ended": false
+         },
+         {
+          "begin": "2026-07-25",
+          "ended": false,
+          "locale": null,
+          "end": null,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "sort-name": "STATICA",
+          "primary": null,
+          "type": "Artist name",
+          "name": "STATICA"
+         },
+         {
+          "name": "Statica",
+          "type": null,
+          "primary": null,
+          "sort-name": "Statica",
+          "type-id": null,
+          "end": null,
+          "locale": null,
+          "ended": false,
+          "begin": null
+         }
+        ],
+        "country": "US",
+        "sort-name": "Avenged Sevenfold",
+        "type": "Group",
+        "name": "Avenged Sevenfold",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+       },
+       "name": "Avenged Sevenfold",
+       "joinphrase": ""
+      }
+     ],
+     "recording": {
+      "id": "075582f4-a279-41d0-acb8-474bc4e836bd",
+      "artist-credit": [
+       {
+        "name": "Avenged Sevenfold",
+        "joinphrase": "",
+        "artist": {
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+         "country": "US",
+         "disambiguation": "American metal band",
+         "sort-name": "Avenged Sevenfold",
+         "type": "Group",
+         "name": "Avenged Sevenfold"
+        }
+       }
+      ],
+      "disambiguation": "",
+      "title": "A Little Piece of Heaven",
+      "genres": [
+       {
+        "name": "alternative metal",
+        "disambiguation": "",
+        "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79",
+        "count": 2
+       },
+       {
+        "name": "alternative rock",
+        "disambiguation": "",
+        "count": 1,
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18"
+       },
+       {
+        "count": 1,
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "name": "emo",
+        "disambiguation": ""
+       },
+       {
+        "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab",
+        "count": 1,
+        "name": "hard rock",
+        "disambiguation": ""
+       },
+       {
+        "name": "heavy metal",
+        "disambiguation": "",
+        "count": 2,
+        "id": "a6719055-99c4-47eb-beaa-71081f2376f9"
+       },
+       {
+        "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd",
+        "count": 2,
+        "disambiguation": "",
+        "name": "metal"
+       },
+       {
+        "name": "metalcore",
+        "disambiguation": "",
+        "count": 1,
+        "id": "62f88295-0605-4ce8-958b-2e0063ece47e"
+       },
+       {
+        "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e",
+        "count": 1,
+        "disambiguation": "",
+        "name": "post-hardcore"
+       },
+       {
+        "count": 2,
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "disambiguation": "",
+        "name": "rock"
+       }
+      ],
+      "first-release-date": "2007-10-26",
+      "video": false,
+      "aliases": [],
+      "isrcs": [
+       "USWB10704000"
+      ],
+      "length": 480693
+     },
+     "number": "9",
+     "length": 480693
+    },
+    {
+     "length": 393506,
+     "id": "7ef9a2d7-421a-3552-a116-0bdec7095d42",
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Avenged Sevenfold",
+        "aliases": [
+         {
+          "name": "A7X",
+          "type": "Artist name",
+          "sort-name": "A7X",
+          "primary": false,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "end": null,
+          "locale": "en",
+          "ended": false,
+          "begin": null
+         },
+         {
+          "locale": null,
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "primary": null,
+          "sort-name": "Avenge Sevenfold",
+          "name": "Avenge Sevenfold",
+          "type": "Search hint",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e"
+         },
+         {
+          "type": "Artist name",
+          "name": "Avenged Sevenfold",
+          "primary": true,
+          "sort-name": "Avenged Sevenfold",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "end": null,
+          "locale": "en",
+          "ended": false,
+          "begin": null
+         },
+         {
+          "ended": false,
+          "begin": "2026-07-25",
+          "end": null,
+          "locale": null,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "STATICA",
+          "type": "Artist name",
+          "sort-name": "STATICA",
+          "primary": null
+         },
+         {
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Statica",
+          "name": "Statica",
+          "type": null,
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "locale": null
+         }
+        ],
+        "country": "US",
+        "disambiguation": "American metal band",
+        "name": "Avenged Sevenfold",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+       },
+       "name": "Avenged Sevenfold",
+       "joinphrase": ""
+      }
+     ],
+     "number": "10",
+     "recording": {
+      "disambiguation": "",
+      "title": "Dear God",
+      "artist-credit": [
+       {
+        "joinphrase": "",
+        "name": "Avenged Sevenfold",
+        "artist": {
+         "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "type": "Group",
+         "name": "Avenged Sevenfold",
+         "disambiguation": "American metal band",
+         "country": "US",
+         "sort-name": "Avenged Sevenfold"
+        }
+       }
+      ],
+      "id": "789ac324-fa20-4861-9e44-d386e4c01aee",
+      "video": false,
+      "aliases": [],
+      "isrcs": [
+       "USWB10704001"
+      ],
+      "length": 393506,
+      "genres": [
+       {
+        "name": "alternative metal",
+        "disambiguation": "",
+        "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79",
+        "count": 2
+       },
+       {
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+        "count": 1,
+        "disambiguation": "",
+        "name": "alternative rock"
+       },
+       {
+        "count": 1,
+        "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+        "disambiguation": "",
+        "name": "emo"
+       },
+       {
+        "disambiguation": "",
+        "name": "hard rock",
+        "count": 1,
+        "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab"
+       },
+       {
+        "name": "heavy metal",
+        "disambiguation": "",
+        "id": "a6719055-99c4-47eb-beaa-71081f2376f9",
+        "count": 1
+       },
+       {
+        "count": 1,
+        "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd",
+        "name": "metal",
+        "disambiguation": ""
+       },
+       {
+        "disambiguation": "",
+        "name": "post-hardcore",
+        "count": 1,
+        "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e"
+       },
+       {
+        "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+        "count": 2,
+        "name": "rock",
+        "disambiguation": ""
+       }
+      ],
+      "first-release-date": "2007-10-26"
+     },
+     "title": "Dear God",
+     "position": 10
+    }
+   ],
+   "discs": [
+    {
+     "id": "gyRiqG4HtbraXvstoIXuSfhXmEc-",
+     "sectors": 238993,
+     "offset-count": 10,
+     "offsets": [
+      150,
+      23753,
+      41353,
+      62971,
+      89476,
+      108341,
+      131731,
+      150718,
+      173428,
+      209480
+     ]
+    },
+    {
+     "offsets": [
+      150,
+      23755,
+      41353,
+      62992,
+      89476,
+      108341,
+      131731,
+      150718,
+      173428,
+      209480
+     ],
+     "offset-count": 10,
+     "sectors": 238993,
+     "id": "zihv80Wy0Pnh7vTJILBqJ9sm6g0-"
+    }
+   ],
+   "track-count": 10,
+   "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+   "id": "ee0285dd-2a0c-3a82-87a5-35f342b24571",
+   "format": "CD",
+   "position": 1,
+   "track-offset": 0,
+   "title": ""
+  }
+ ]
+}

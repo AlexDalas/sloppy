@@ -1,0 +1,993 @@
+// Music screens: albums grid, artists, songs, one album, now playing.
+// All values are Theme tokens.
+
+import { ListView, LineEdit, ComboBox, ScrollView } from "std-widgets.slint";
+import { Theme } from "theme.slint";
+import { Button, FieldFrame, Heading, IconButton, Icons, KeyFocus, Label, SeekBar, SmallButton, Spinner } from "widgets.slint";
+
+
+export enum MusicView { albums, artists, songs, album }
+
+export struct AlbumItem {
+    id: int,
+    title: string,
+    artist: string,
+    // "1991 · 11 songs · 44 min"
+    detail: string,
+    // "FLAC · 16-bit / 44.1 kHz · 312 MB · 1,012 kbps" (album view only)
+    quality: string,
+    cover: image,
+    has-cover: bool,
+    // For the "Edit album info" form.
+    year: string,
+    genre: string,
+}
+
+export struct SongItem {
+    id: int,
+    album-id: int,
+    number: string,
+    title: string,
+    artist: string,
+    album: string,
+    duration: string,
+    genre: string,
+    // "1,023 kbps" (album view)
+    bitrate: string,
+    // Lyrics beside the song or in it (album view: else a download button).
+    has-lyrics: bool,
+}
+
+export struct ArtistItem {
+    name: string,
+    detail: string,
+}
+
+// Everything the now-playing bar and screen show.
+export struct NowInfo {
+    has-song: bool,
+    song-id: int,
+    title: string,
+    artist: string,
+    album: string,
+    album-id: int,
+    cover: image,
+    has-cover: bool,
+    // The cover's colours, a few blocks big: stretched behind Now Playing.
+    wash: image,
+    has-wash: bool,
+    playing: bool,
+    shuffle: bool,
+    // "Repeat: off" / "Repeat: all" / "Repeat: one" (the button's label)
+    repeat-text: string,
+    repeat-on: bool,
+    repeat-one: bool,
+    // 0 to 1
+    volume: float,
+}
+
+export component Cover inherits Rectangle {
+    in property <image> source;
+    in property <bool> has-cover;
+    in property <length> size;
+    // Drawn in the middle while there is no cover (the CD screen's disc).
+    in property <string> placeholder-icon;
+    in property <length> radius: Theme.radius-s;
+    width: size;
+    height: size;
+    background: Theme.surface-raised;
+    border-radius: root.radius;
+    clip: true;
+    if !root.has-cover && root.placeholder-icon != "": Path {
+        width: root.size * Theme.cover-placeholder-ratio;
+        height: self.width;
+        viewbox-width: 24;
+        viewbox-height: 24;
+        commands: root.placeholder-icon;
+        fill: Theme.border;
+        stroke-width: 0;
+        accessible-role: none;
+    }
+    if root.has-cover: Image {
+        source: root.source;
+        width: parent.width;
+        height: parent.height;
+        image-fit: cover;
+        accessible-role: image;
+        accessible-label: "Album cover";
+    }
+}
+
+component AlbumTile inherits Rectangle {
+    in property <AlbumItem> item;
+    // Set by the grid so the tiles fill its width.
+    in property <length> tile-width: Theme.album-tile-width;
+    callback clicked();
+    width: root.tile-width;
+    accessible-role: button;
+    accessible-label: item.title + " by " + item.artist;
+    accessible-action-default => { root.clicked(); }
+    VerticalLayout {
+        spacing: Theme.space-xs;
+        Cover { source: root.item.cover; has-cover: root.item.has-cover; size: root.tile-width; }
+        Text {
+            text: root.item.title;
+            color: Theme.text;
+            font-size: Theme.font-body;
+            font-weight: Theme.weight-bold;
+            overflow: elide;
+        }
+        Text {
+            text: root.item.artist;
+            color: Theme.text-muted;
+            font-size: Theme.font-small;
+            overflow: elide;
+        }
+    }
+    TouchArea {
+        mouse-cursor: pointer;
+        clicked => { root.clicked(); }
+    }
+    KeyFocus { activated => { root.clicked(); } }
+}
+
+// Albums in rows that fill the width: as many columns as fit at the
+// smallest tile size, then the tiles grow to share what is left. Only rows
+// on screen are built, so only their covers are loaded.
+component AlbumGrid inherits Rectangle {
+    in property <[AlbumItem]> albums;
+    callback open(int);
+    // Room for the list's scroll bar on the right.
+    property <length> usable: max(Theme.album-tile-width, self.width - Theme.space-m);
+    property <int> cols: max(1, floor((self.usable + Theme.space-m) / (Theme.album-tile-width + Theme.space-m)));
+    property <length> tile: (self.usable - (self.cols - 1) * Theme.space-m) / self.cols;
+    ListView {
+        for row in ceil(root.albums.length / root.cols): HorizontalLayout {
+            spacing: Theme.space-m;
+            padding-bottom: Theme.space-m;
+            alignment: start;
+            for i in root.cols: AlbumTile {
+                tile-width: root.tile;
+                visible: row * root.cols + i < root.albums.length;
+                item: root.albums[row * root.cols + i];
+                clicked => { root.open(self.item.id); }
+            }
+        }
+    }
+}
+
+component SongRow inherits Rectangle {
+    in property <SongItem> item;
+    in property <bool> playing;
+    in property <bool> show-album: true;
+    // "Lyrics" and "Edit" on the right (album view).
+    in property <bool> show-actions: false;
+    // Its lyrics are being looked up or downloaded: a spinner instead.
+    in property <bool> loading;
+    callback clicked();
+    callback find-lyrics();
+    callback download-lyrics();
+    callback edit();
+    height: Theme.row-height;
+    background: ta.has-hover ? Theme.surface-raised : transparent;
+    border-radius: Theme.radius-s;
+    accessible-role: button;
+    accessible-label: item.title + ", " + item.artist + ", " + item.duration;
+    accessible-action-default => { root.clicked(); }
+    // Under the row's content, so the buttons on the right get their clicks.
+    ta := TouchArea {
+        mouse-cursor: pointer;
+        clicked => { root.clicked(); }
+    }
+    KeyFocus {
+        radius: Theme.radius-s;
+        activated => { root.clicked(); }
+    }
+    HorizontalLayout {
+        padding-left: Theme.space-s;
+        // Clear of the list's scroll bar.
+        padding-right: Theme.space-m;
+        spacing: Theme.space-m;
+        Text {
+            width: Theme.track-number-width;
+            text: root.item.number;
+            color: Theme.text-muted;
+            vertical-alignment: center;
+        }
+        Text {
+            horizontal-stretch: 2;
+            preferred-width: 0;
+            min-width: 0;
+            text: root.item.title;
+            color: root.playing ? Theme.accent : Theme.text;
+            font-weight: root.playing ? Theme.weight-bold : Theme.weight-normal;
+            vertical-alignment: center;
+            overflow: elide;
+        }
+        Text {
+            horizontal-stretch: 1;
+            preferred-width: 0;
+            min-width: 0;
+            text: root.item.artist;
+            color: Theme.text-muted;
+            vertical-alignment: center;
+            overflow: elide;
+        }
+        if root.show-album: Text {
+            horizontal-stretch: 1;
+            preferred-width: 0;
+            min-width: 0;
+            text: root.item.album;
+            color: Theme.text-muted;
+            vertical-alignment: center;
+            overflow: elide;
+        }
+        if root.show-actions: Text {
+            width: Theme.bitrate-width;
+            text: root.item.bitrate;
+            color: Theme.text-muted;
+            font-size: Theme.font-small;
+            horizontal-alignment: right;
+            vertical-alignment: center;
+        }
+        Text {
+            width: Theme.duration-width;
+            text: root.item.duration;
+            color: Theme.text-muted;
+            horizontal-alignment: right;
+            vertical-alignment: center;
+        }
+        // Only as wide as the two icons, so the row's text takes the rest
+        // and the icons sit at the far right.
+        if root.show-actions: HorizontalLayout {
+            horizontal-stretch: 0;
+            spacing: Theme.space-xs;
+            VerticalLayout {
+                alignment: center;
+                // Lyrics there: pick other ones. None: download the best fit.
+                if root.loading: Rectangle {
+                    width: Theme.icon-button-small;
+                    height: Theme.icon-button-small;
+                    accessible-role: text;
+                    accessible-label: "Getting lyrics for " + root.item.title;
+                    Spinner { }
+                }
+                if !root.loading && root.item.has-lyrics: IconButton {
+                    small: true;
+                    icon: Icons.lyrics;
+                    label: "Change lyrics for " + root.item.title;
+                    clicked => { root.find-lyrics(); }
+                }
+                if !root.loading && !root.item.has-lyrics: IconButton {
+                    small: true;
+                    icon: Icons.cloud-download;
+                    label: "Download lyrics for " + root.item.title;
+                    clicked => { root.download-lyrics(); }
+                }
+            }
+            VerticalLayout {
+                alignment: center;
+                IconButton {
+                    small: true;
+                    icon: Icons.edit;
+                    label: "Edit " + root.item.title;
+                    clicked => { root.edit(); }
+                }
+            }
+        }
+    }
+}
+
+component Tab inherits Rectangle {
+    in property <string> text;
+    in property <bool> selected;
+    callback clicked();
+    height: Theme.button-height;
+    min-width: Theme.button-min-width;
+    border-radius: Theme.radius-m;
+    background: selected ? Theme.surface-raised : (ta.has-hover ? Theme.surface : transparent);
+    accessible-role: tab;
+    accessible-label: text;
+    accessible-item-selected: selected;
+    accessible-action-default => { root.clicked(); }
+    Text {
+        text: root.text;
+        color: Theme.text;
+        font-weight: root.selected ? Theme.weight-bold : Theme.weight-normal;
+        horizontal-alignment: center;
+        vertical-alignment: center;
+    }
+    ta := TouchArea {
+        mouse-cursor: pointer;
+        clicked => { root.clicked(); }
+    }
+    KeyFocus { activated => { root.clicked(); } }
+}
+
+// Search box, "Sort by" and the rescan button above a list.
+component ListTools inherits HorizontalLayout {
+    in-out property <string> search-text;
+    in property <string> placeholder;
+    in property <[string]> sort-options;
+    in-out property <int> sort;
+    callback changed();
+    callback rescan();
+    spacing: Theme.space-s;
+    alignment: start;
+    FieldFrame {
+        LineEdit {
+            width: Theme.search-width;
+            placeholder-text: root.placeholder;
+            accessible-label: root.placeholder;
+            text <=> root.search-text;
+            edited => { root.changed(); }
+        }
+    }
+    Rectangle { width: Theme.space-s; }
+    Text {
+        text: "Sort by";
+        color: Theme.text-muted;
+        vertical-alignment: center;
+    }
+    ComboBox {
+        width: Theme.sort-width;
+        model: root.sort-options;
+        accessible-label: "Sort by";
+        current-index <=> root.sort;
+        selected => { root.changed(); }
+    }
+    Rectangle { width: Theme.space-s; }
+    VerticalLayout {
+        alignment: center;
+        IconButton { icon: Icons.refresh; label: "Check for new music"; clicked => { root.rescan(); } }
+    }
+}
+
+export component MusicPage inherits Rectangle {
+    in-out property <MusicView> view: MusicView.albums;
+    in property <string> status;
+    in property <int> playing-song-id: -1;
+
+    in property <[AlbumItem]> albums;
+    in-out property <int> album-sort;
+    in property <[SongItem]> songs;
+    in-out property <int> song-sort;
+    in property <[ArtistItem]> artists;
+    in-out property <int> artist-sort;
+    in property <string> artist;
+    in property <[AlbumItem]> artist-albums;
+    in property <AlbumItem> album;
+    in property <[SongItem]> album-songs;
+    in-out property <string> album-search;
+    in-out property <string> song-search;
+    in-out property <string> artist-search;
+
+    callback view-opened(MusicView);
+    // Search text or sort order of the current list changed.
+    callback list-changed();
+    callback open-album(int);
+    callback open-artist(string);
+    callback play-album(int, int, bool);
+    callback play-song(int);
+    callback rescan();
+    // Album view fixes. The forms are drawn by the window, over everything.
+    callback find-lyrics(int);
+    callback download-lyrics(int);
+    // The open album's songs without lyrics.
+    callback download-all-lyrics();
+    in property <int> album-missing-lyrics;
+    // See the window's `loading`.
+    in property <string> loading;
+    callback album-releases-wanted(int);
+    // The album's cover was clicked.
+    callback covers-wanted(int);
+    in-out property <int> editing-song: -1;
+    in-out property <bool> editing-album;
+    // A small window: smaller cover (set from the window's size; the
+    // page's own size would depend on the cover).
+    in property <bool> compact;
+    property <length> cover-size: root.compact ? Theme.album-cover-medium : Theme.album-cover-large;
+    // The list an album was opened from, for the album view's Back.
+    property <MusicView> list-view: MusicView.albums;
+    changed view => {
+        if (root.view != MusicView.album) {
+            root.list-view = root.view;
+        }
+    }
+
+    VerticalLayout {
+        spacing: Theme.space-m;
+
+        HorizontalLayout {
+            spacing: Theme.space-s;
+            alignment: start;
+            // Back to the list, only while an album is open: it slides in
+            // before "Music" and out again.
+            HorizontalLayout {
+                spacing: 0;
+                back := Rectangle {
+                    property <bool> shown: root.view == MusicView.album;
+                    width: self.shown ? Theme.icon-button-size + Theme.space-xs : 0;
+                    opacity: self.shown ? 1 : 0;
+                    animate width, opacity { duration: Theme.pop-animation; easing: ease-out; }
+                    clip: true;
+                    IconButton {
+                        x: 0;
+                        visible: back.shown;
+                        icon: Icons.back;
+                        label: "Back to " + (root.list-view == MusicView.artists ? "artists" : root.list-view == MusicView.songs ? "songs" : "albums");
+                        clicked => { root.view = root.list-view; root.view-opened(root.list-view); }
+                    }
+                }
+                Heading { text: "Music"; vertical-alignment: center; }
+            }
+            Rectangle { width: Theme.space-m; }
+            Tab {
+                text: "Albums";
+                selected: root.view == MusicView.albums;
+                clicked => { root.view = MusicView.albums; root.view-opened(MusicView.albums); }
+            }
+            Tab {
+                text: "Artists";
+                selected: root.view == MusicView.artists;
+                clicked => { root.view = MusicView.artists; root.view-opened(MusicView.artists); }
+            }
+            Tab {
+                text: "Songs";
+                selected: root.view == MusicView.songs;
+                clicked => { root.view = MusicView.songs; root.view-opened(MusicView.songs); }
+            }
+        }
+
+        if root.status != "": Label { text: root.status; color: Theme.text-muted; }
+
+        if root.view == MusicView.albums: ListTools {
+            search-text <=> root.album-search;
+            placeholder: "Search albums";
+            sort-options: ["Artist", "Title", "Newest first", "Recently added"];
+            sort <=> root.album-sort;
+            changed => { root.list-changed(); }
+            rescan => { root.rescan(); }
+        }
+        if root.view == MusicView.songs: ListTools {
+            search-text <=> root.song-search;
+            placeholder: "Search songs";
+            sort-options: ["Artist", "Title", "Album", "Length"];
+            sort <=> root.song-sort;
+            changed => { root.list-changed(); }
+            rescan => { root.rescan(); }
+        }
+        if root.view == MusicView.artists: ListTools {
+            search-text <=> root.artist-search;
+            placeholder: "Search artists";
+            sort-options: ["Name", "Most albums", "Most songs"];
+            sort <=> root.artist-sort;
+            changed => { root.list-changed(); }
+            rescan => { root.rescan(); }
+        }
+
+        if root.view == MusicView.albums: AlbumGrid {
+            vertical-stretch: 1;
+            albums: root.albums;
+            open(id) => { root.open-album(id); }
+        }
+
+        if root.view == MusicView.songs: ListView {
+            vertical-stretch: 1;
+            for song[i] in root.songs: SongRow {
+                item: song;
+                playing: song.id == root.playing-song-id;
+                clicked => { root.play-song(i); }
+            }
+        }
+
+        if root.view == MusicView.artists: HorizontalLayout {
+            vertical-stretch: 1;
+            spacing: Theme.space-l;
+            ListView {
+                width: Theme.artist-list-width;
+                for a in root.artists: Rectangle {
+                    height: Theme.row-height;
+                    border-radius: Theme.radius-s;
+                    background: a.name == root.artist ? Theme.surface-raised : (ata.has-hover ? Theme.surface : transparent);
+                    accessible-role: button;
+                    accessible-label: a.name;
+                    accessible-action-default => { root.open-artist(a.name); }
+                    HorizontalLayout {
+                        padding-left: Theme.space-s;
+                        padding-right: Theme.space-s;
+                        Text { text: a.name; color: Theme.text; vertical-alignment: center; overflow: elide; horizontal-stretch: 1; }
+                        Text { text: a.detail; color: Theme.text-muted; font-size: Theme.font-small; vertical-alignment: center; }
+                    }
+                    ata := TouchArea {
+                        mouse-cursor: pointer;
+                        clicked => { root.open-artist(a.name); }
+                    }
+                    KeyFocus {
+                        radius: Theme.radius-s;
+                        activated => { root.open-artist(a.name); }
+                    }
+                }
+            }
+            VerticalLayout {
+                spacing: Theme.space-m;
+                if root.artist != "": Heading { text: root.artist; }
+                if root.artist == "": Label { text: "Choose an artist."; color: Theme.text-muted; }
+                AlbumGrid {
+                    vertical-stretch: 1;
+                    albums: root.artist-albums;
+                    open(id) => { root.open-album(id); }
+                }
+            }
+        }
+
+        if root.view == MusicView.album: VerticalLayout {
+        vertical-stretch: 1;
+        spacing: Theme.space-m;
+        HorizontalLayout {
+            spacing: Theme.space-l;
+            // Click the cover to pick another.
+            Rectangle {
+                width: root.cover-size;
+                height: root.cover-size;
+                accessible-role: button;
+                accessible-label: "Change the cover of " + root.album.title;
+                accessible-action-default => { root.covers-wanted(root.album.id); }
+                Cover { source: root.album.cover; has-cover: root.album.has-cover; size: root.cover-size; }
+                if root.loading != "covers:" + root.album.id && (cta.has-hover || !root.album.has-cover): Rectangle {
+                    border-radius: Theme.radius-s;
+                    background: cta.has-hover ? Theme.scrim : transparent;
+                    Text {
+                        text: root.album.has-cover ? "Change cover" : "Add a cover";
+                        color: cta.has-hover ? Theme.on-scrim : Theme.text-muted;
+                        font-weight: Theme.weight-bold;
+                    }
+                }
+                if root.loading == "covers:" + root.album.id: Rectangle {
+                    border-radius: Theme.radius-s;
+                    background: Theme.scrim;
+                    accessible-role: text;
+                    accessible-label: "Looking for covers";
+                    VerticalLayout {
+                        alignment: center;
+                        spacing: Theme.space-s;
+                        HorizontalLayout { alignment: center; Spinner { } }
+                        Text {
+                            text: "Looking for covers...";
+                            color: Theme.on-scrim;
+                            font-weight: Theme.weight-bold;
+                            horizontal-alignment: center;
+                        }
+                    }
+                }
+                cta := TouchArea {
+                    mouse-cursor: pointer;
+                    clicked => { root.covers-wanted(root.album.id); }
+                }
+                KeyFocus {
+                    radius: Theme.radius-s;
+                    activated => { root.covers-wanted(root.album.id); }
+                }
+            }
+            VerticalLayout {
+                spacing: Theme.space-s;
+                alignment: end;
+                min-width: 0;
+                horizontal-stretch: 1;
+                Text { text: root.album.title; color: Theme.text; font-size: Theme.font-display; font-weight: Theme.weight-bold; wrap: word-wrap; }
+                Text {
+                    text: root.album.artist;
+                    color: Theme.accent;
+                    font-size: Theme.font-title;
+                    wrap: word-wrap;
+                    accessible-role: button;
+                    accessible-label: "Artist: " + root.album.artist;
+                    accessible-action-default => { root.view = MusicView.artists; root.view-opened(MusicView.artists); root.open-artist(root.album.artist); }
+                    // The view first: opening the tab asks again for the artist it
+                    // last showed, and the newest answer wins.
+                    TouchArea { mouse-cursor: pointer; clicked => { root.view = MusicView.artists; root.view-opened(MusicView.artists); root.open-artist(root.album.artist); } }
+                    KeyFocus {
+                        radius: Theme.radius-s;
+                        activated => { root.view = MusicView.artists; root.view-opened(MusicView.artists); root.open-artist(root.album.artist); }
+                    }
+                }
+                Label { text: root.album.detail; color: Theme.text-muted; }
+                if root.album.quality != "": Label {
+                    text: root.album.quality;
+                    color: Theme.text-muted;
+                    font-size: Theme.font-small;
+                }
+                Rectangle { height: Theme.space-s; }
+                HorizontalLayout {
+                    spacing: Theme.space-s;
+                    alignment: start;
+                    IconButton {
+                        icon: Icons.play;
+                        label: "Play " + root.album.title;
+                        primary: true;
+                        clicked => { root.play-album(root.album.id, 0, false); }
+                    }
+                    VerticalLayout {
+                        alignment: center;
+                        IconButton {
+                            icon: Icons.shuffle;
+                            label: "Shuffle " + root.album.title;
+                            clicked => { root.play-album(root.album.id, 0, true); }
+                        }
+                    }
+                    VerticalLayout {
+                        alignment: center;
+                        IconButton { icon: Icons.edit; label: "Edit album info"; clicked => { root.editing-album = true; } }
+                    }
+                    VerticalLayout {
+                        alignment: center;
+                        IconButton { icon: Icons.disc; label: "Change release"; clicked => { root.album-releases-wanted(root.album.id); } }
+                    }
+                    if root.album-missing-lyrics > 0 && root.loading != "download-all": VerticalLayout {
+                        alignment: center;
+                        IconButton {
+                            icon: Icons.cloud-download;
+                            label: root.album-missing-lyrics == 1
+                                ? "Download lyrics for the 1 song without them"
+                                : "Download lyrics for the " + root.album-missing-lyrics + " songs without them";
+                            clicked => { root.download-all-lyrics(); }
+                        }
+                    }
+                    if root.loading == "download-all": Rectangle {
+                        width: Theme.icon-button-size;
+                        accessible-role: text;
+                        accessible-label: "Downloading lyrics";
+                        Spinner { }
+                    }
+                }
+            }
+        }
+        ListView {
+                vertical-stretch: 1;
+                for song[i] in root.album-songs: SongRow {
+                    item: song;
+                    show-album: false;
+                    show-actions: true;
+                    loading: root.loading == "lyrics:" + song.id || root.loading == "download:" + song.id
+                        || (root.loading == "download-all" && !song.has-lyrics);
+                    playing: song.id == root.playing-song-id;
+                    clicked => { root.play-album(root.album.id, i, false); }
+                    find-lyrics => { root.find-lyrics(song.id); }
+                    download-lyrics => { root.download-lyrics(song.id); }
+                    edit => { root.editing-song = i; }
+                }
+            }
+        }
+    }
+}
+
+// The bar along the bottom of the window.
+export component NowPlayingBar inherits Rectangle {
+    in property <NowInfo> now;
+    in property <float> progress;
+    in property <string> position-text;
+    in property <string> duration-text;
+    // The Now Playing view fills the window (the icon at the bottom right).
+    in property <bool> full-view;
+    // Drawn over Now Playing's colour wash: let it show through.
+    in property <bool> over-wash;
+    // The song's name was clicked: in or out of Now Playing.
+    callback open-now-playing();
+    callback toggle-full-view();
+    callback toggle-pause();
+    callback next();
+    callback previous();
+    callback seek(float);
+    callback volume(float);
+    callback shuffle-clicked();
+    callback repeat-clicked();
+
+    height: Theme.now-playing-height;
+    background: root.over-wash ? Theme.now-bar-over-wash : Theme.surface;
+    border-width: Theme.border-width;
+    border-color: Theme.border;
+
+    HorizontalLayout {
+        padding-left: Theme.space-m;
+        padding-right: Theme.space-m;
+        padding-top: Theme.space-m;
+        padding-bottom: Theme.space-m;
+        spacing: Theme.space-m;
+        // The sides share what the controls leave, so the controls stay
+        // centred and long titles get the room.
+        Rectangle {
+            horizontal-stretch: 1;
+            // Both sides start from nothing and share the room equally,
+            // so a long title never pushes the controls aside.
+            preferred-width: 0;
+            accessible-role: button;
+            accessible-enabled: root.now.has-song || root.full-view;
+            accessible-label: !root.now.has-song ? "Nothing playing"
+                : root.full-view ? "Back from Now playing: " + root.now.title
+                : "Now playing: " + root.now.title + ", " + root.now.artist;
+            accessible-action-default => { if (root.now.has-song || root.full-view) { root.open-now-playing(); } }
+            min-width: Theme.bar-side-min-width;
+            HorizontalLayout {
+                spacing: Theme.space-m;
+                alignment: start;
+                VerticalLayout {
+                    alignment: center;
+                    Cover { source: root.now.cover; has-cover: root.now.has-cover; size: Theme.bar-cover-size; }
+                }
+                VerticalLayout {
+                    alignment: center;
+                    min-width: 0;
+                    horizontal-stretch: 1;
+                    Text {
+                        text: root.now.has-song ? root.now.title : "Nothing playing";
+                        color: root.now.has-song ? Theme.text : Theme.text-muted;
+                        font-weight: Theme.weight-bold;
+                        overflow: elide;
+                    }
+                    Text { text: root.now.artist; color: Theme.text-muted; font-size: Theme.font-small; overflow: elide; }
+                }
+            }
+            TouchArea {
+                mouse-cursor: root.now.has-song || root.full-view ? pointer : default;
+                enabled: root.now.has-song || root.full-view;
+                clicked => { root.open-now-playing(); }
+            }
+            KeyFocus {
+                enabled: root.now.has-song || root.full-view;
+                activated => { root.open-now-playing(); }
+            }
+        }
+        VerticalLayout {
+            width: Theme.bar-controls-width;
+            alignment: center;
+            spacing: Theme.space-xs;
+            HorizontalLayout {
+                alignment: center;
+                spacing: Theme.space-m;
+                // The small buttons sit on the big one's middle line.
+                VerticalLayout {
+                    alignment: center;
+                    IconButton {
+                        icon: Icons.shuffle;
+                        label: "Shuffle";
+                        active: root.now.shuffle;
+                        clicked => { root.shuffle-clicked(); }
+                    }
+                }
+                VerticalLayout {
+                    alignment: center;
+                    IconButton { icon: Icons.previous; label: "Previous"; enabled: root.now.has-song; clicked => { root.previous(); } }
+                }
+                IconButton {
+                    icon: root.now.playing ? Icons.pause : Icons.play;
+                    label: root.now.playing ? "Pause" : "Play";
+                    primary: true;
+                    enabled: root.now.has-song;
+                    clicked => { root.toggle-pause(); }
+                }
+                VerticalLayout {
+                    alignment: center;
+                    IconButton { icon: Icons.next; label: "Next"; enabled: root.now.has-song; clicked => { root.next(); } }
+                }
+                VerticalLayout {
+                    alignment: center;
+                    IconButton {
+                        icon: root.now.repeat-one ? Icons.repeat-one : Icons.repeat;
+                        label: root.now.repeat-text;
+                        active: root.now.repeat-on;
+                        clicked => { root.repeat-clicked(); }
+                    }
+                }
+            }
+            HorizontalLayout {
+                spacing: Theme.space-s;
+                Text { text: root.position-text; color: Theme.text-muted; font-size: Theme.font-small; vertical-alignment: center; }
+                SeekBar {
+                    horizontal-stretch: 1;
+                    label: "Position in song";
+                    value: root.progress;
+                    released(f) => { root.seek(f); }
+                }
+                Text { text: root.duration-text; color: Theme.text-muted; font-size: Theme.font-small; vertical-alignment: center; }
+            }
+        }
+        HorizontalLayout {
+            horizontal-stretch: 1;
+            preferred-width: 0;
+            min-width: Theme.bar-side-min-width;
+            spacing: Theme.space-s;
+            alignment: end;
+            VerticalLayout {
+                alignment: center;
+                Path {
+                    width: Theme.icon-size-small;
+                    height: Theme.icon-size-small;
+                    viewbox-width: 24;
+                    viewbox-height: 24;
+                    commands: root.now.volume <= 0 ? Icons.volume-off
+                        : root.now.volume < 0.5 ? Icons.volume-low : Icons.volume;
+                    fill: Theme.text-muted;
+                    stroke-width: 0;
+                    accessible-role: none;
+                }
+            }
+            VerticalLayout {
+                alignment: center;
+                SeekBar {
+                    width: Theme.bar-volume-width;
+                    label: "Volume";
+                    value: root.now.volume;
+                    dragged(f) => { root.volume(f); }
+                }
+            }
+            VerticalLayout {
+                alignment: center;
+                IconButton {
+                    icon: root.full-view ? Icons.fullscreen-exit : Icons.fullscreen;
+                    label: root.full-view ? "Back from Now playing" : "Now playing, whole window";
+                    active: false;
+                    clicked => { root.toggle-full-view(); }
+                }
+            }
+        }
+    }
+}
+
+// Large cover and the lyrics. Both follow the window's size: the cover
+// fills the left part (centred, the words under it), the lyrics grow with
+// the height. Synced lyrics light up the line being sung, fade the others
+// by their distance from it and keep it in view; clicking a synced line
+// jumps there. Long lines wrap.
+export component NowPlayingPage inherits Rectangle {
+    in property <NowInfo> now;
+    in property <[string]> lyrics;
+    in property <bool> lyrics-synced;
+    in property <int> lyric-line: -1;
+    callback lyric-clicked(int);
+    callback open-album(int);
+    callback open-artist(string);
+
+    property <length> side-width: root.width * Theme.now-side-ratio;
+    property <length> cover-size: max(Theme.now-cover-min, min(Theme.now-cover-max,
+        root.side-width - 2 * Theme.now-side-padding, root.height - Theme.now-info-room));
+    property <length> title-size: max(Theme.font-title, min(Theme.font-now-title-max,
+        root.cover-size * Theme.now-title-ratio * Theme.text-scale));
+    property <length> artist-size: max(Theme.font-body, min(Theme.font-now-artist-max,
+        root.cover-size * Theme.now-artist-ratio * Theme.text-scale));
+    property <length> lyric-size: max(Theme.font-lyric, min(Theme.font-lyric-max,
+        root.height * Theme.lyric-font-ratio * Theme.text-scale));
+    // The lyrics column sits in the middle of the room right of the cover.
+    property <length> lyric-margin: max(0px, (root.width - root.side-width - Theme.now-columns-gap
+        - root.lyric-size * Theme.lyric-width-ems) / 2);
+
+    // Placed, not laid out: the sizes above follow the page's size, so
+    // the page's size must not follow what it holds.
+    HorizontalLayout {
+        x: 0;
+        y: 0;
+        width: root.width;
+        height: root.height;
+        spacing: Theme.now-columns-gap;
+
+        // Cover, title, artist and album, centred in the left part.
+        VerticalLayout {
+            width: root.side-width;
+            alignment: center;
+            spacing: Theme.now-text-spacing;
+            HorizontalLayout {
+                alignment: center;
+                Rectangle {
+                    width: root.cover-size;
+                    height: root.cover-size;
+                    border-radius: Theme.now-cover-radius;
+                    background: Theme.surface-raised;
+                    drop-shadow-blur: Theme.now-cover-shadow-blur;
+                    drop-shadow-offset-y: Theme.now-cover-shadow-y;
+                    drop-shadow-color: Theme.now-cover-shadow;
+                    transform-scale: root.now.playing ? 1 : Theme.now-cover-paused-scale;
+                    animate transform-scale { duration: Theme.now-cover-animation; easing: ease-out-back; }
+                    Cover {
+                        source: root.now.cover;
+                        has-cover: root.now.has-cover;
+                        size: root.cover-size;
+                        radius: Theme.now-cover-radius;
+                    }
+                }
+            }
+            Rectangle { height: Theme.now-info-gap; }
+            Text {
+                text: root.now.title;
+                color: Theme.text;
+                font-size: root.title-size;
+                font-weight: Theme.weight-bold;
+                wrap: word-wrap;
+                horizontal-alignment: center;
+            }
+            Text {
+                text: root.now.artist;
+                color: artist-touch.has-hover ? Theme.accent : Theme.text;
+                font-size: root.artist-size;
+                font-weight: Theme.weight-semibold;
+                wrap: word-wrap;
+                horizontal-alignment: center;
+                accessible-role: button;
+                accessible-label: "Artist: " + root.now.artist;
+                accessible-action-default => { root.open-artist(root.now.artist); }
+                artist-touch := TouchArea { mouse-cursor: pointer; clicked => { root.open-artist(root.now.artist); } }
+                KeyFocus { radius: Theme.radius-s; activated => { root.open-artist(root.now.artist); } }
+            }
+            Text {
+                text: root.now.album;
+                color: album-touch.has-hover ? Theme.accent : Theme.text-muted;
+                wrap: word-wrap;
+                horizontal-alignment: center;
+                accessible-role: button;
+                accessible-label: "Album: " + root.now.album;
+                accessible-action-default => { root.open-album(root.now.album-id); }
+                album-touch := TouchArea { mouse-cursor: pointer; clicked => { root.open-album(root.now.album-id); } }
+                KeyFocus { radius: Theme.radius-s; activated => { root.open-album(root.now.album-id); } }
+            }
+        }
+
+        VerticalLayout {
+            horizontal-stretch: 1;
+            padding-left: root.lyric-margin;
+            padding-right: root.lyric-margin;
+            alignment: root.lyrics.length == 0 ? center : stretch;
+            if root.lyrics.length == 0: Text {
+                text: root.now.has-song ? "No lyrics for this song." : "Nothing playing.";
+                horizontal-alignment: center;
+                color: Theme.text-muted;
+                font-size: root.artist-size;
+            }
+            sv := ScrollView {
+                vertical-stretch: 1;
+                max-width: root.lyric-size * Theme.lyric-width-ems;
+                visible: root.lyrics.length > 0;
+                animate content-y { duration: Theme.lyric-scroll-animation; easing: ease-out-quart; }
+                VerticalLayout {
+                    spacing: root.lyric-size * Theme.lyric-spacing-ratio;
+                    // Synced: start a third of the way down, where the sung
+                    // line is kept, and leave room to scroll the last line up.
+                    padding-top: root.lyrics-synced ? sv.visible-height / 3 : 0;
+                    padding-bottom: sv.visible-height / 2;
+                    // Clear of the scroll bar.
+                    padding-right: Theme.space-l;
+                    for line[i] in root.lyrics: Text {
+                        property <bool> active: i == root.lyric-line;
+                        property <int> distance: abs(i - root.lyric-line);
+                        property <float> faded: !root.lyrics-synced ? 1
+                            : self.active ? 1
+                            : root.lyric-line < 0 ? Theme.lyric-near-opacity
+                            : max(Theme.lyric-far-opacity, Theme.lyric-near-opacity - Theme.lyric-opacity-step * (self.distance - 1));
+                        text: line;
+                        accessible-role: list-item;
+                        accessible-label: line;
+                        accessible-item-selectable: root.lyrics-synced;
+                        accessible-item-selected: self.active;
+                        font-size: root.lyric-size;
+                        font-weight: root.lyrics-synced ? Theme.weight-bold : Theme.weight-semibold;
+                        color: Theme.text;
+                        opacity: touch.has-hover && !self.active ? max(self.faded, Theme.lyric-hover-opacity) : self.faded;
+                        animate opacity { duration: Theme.lyric-animation; easing: ease-out; }
+                        transform-origin: { x: 0, y: self.height / 2 };
+                        transform-scale: !root.lyrics-synced || self.active ? 1 : Theme.lyric-other-scale;
+                        animate transform-scale { duration: Theme.lyric-animation; easing: ease-out-back; }
+                        wrap: word-wrap;
+                        // Keep the sung line a third of the way down.
+                        changed active => {
+                            if (self.active) {
+                                sv.content-y = min(0px, -(self.y - sv.visible-height / 3));
+                            }
+                        }
+                        touch := TouchArea {
+                            enabled: root.lyrics-synced;
+                            mouse-cursor: root.lyrics-synced ? pointer : default;
+                            clicked => { root.lyric-clicked(i); }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

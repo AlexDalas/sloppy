@@ -1,0 +1,2536 @@
+{
+ "offsets": [
+  150,
+  23753,
+  41353,
+  62971,
+  89476,
+  108341,
+  131731,
+  150718,
+  173428,
+  209480
+ ],
+ "releases": [
+  {
+   "release-group": {
+    "id": "94672194-7f42-3965-a489-f2f3cdc1c79e",
+    "secondary-types": [],
+    "primary-type": "Album",
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "title": "Avenged Sevenfold",
+    "disambiguation": "",
+    "first-release-date": "2007-10-26",
+    "artist-credit": [
+     {
+      "name": "Avenged Sevenfold",
+      "artist": {
+       "disambiguation": "American metal band",
+       "sort-name": "Avenged Sevenfold",
+       "type": "Group",
+       "country": "US",
+       "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "Avenged Sevenfold"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "secondary-type-ids": []
+   },
+   "status": "Official",
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   },
+   "date": "2007-10-30",
+   "disambiguation": "",
+   "packaging-id": null,
+   "packaging": null,
+   "artist-credit": [
+    {
+     "name": "Avenged Sevenfold",
+     "artist": {
+      "disambiguation": "American metal band",
+      "sort-name": "Avenged Sevenfold",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "country": "US",
+      "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+      "name": "Avenged Sevenfold"
+     },
+     "joinphrase": ""
+    }
+   ],
+   "quality": "normal",
+   "barcode": "093624992011",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "id": "0a1817ce-4eed-4829-bdca-6bf4de39036f",
+   "cover-art-archive": {
+    "back": true,
+    "front": true,
+    "darkened": false,
+    "artwork": true,
+    "count": 4
+   },
+   "asin": "B000V6BE6C",
+   "country": "US",
+   "label-info": [
+    {
+     "catalog-number": "303804-2",
+     "label": {
+      "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across",
+      "sort-name": "Warner Bros. Records",
+      "type": "Imprint",
+      "label-code": 392,
+      "name": "Warner Bros. Records",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "id": "c595c289-47ce-4fba-b999-b87503e8cb71"
+     }
+    }
+   ],
+   "release-events": [
+    {
+     "area": {
+      "name": "United States",
+      "type-id": null,
+      "id": "489ce91b-6658-3307-9877-795b68554c98",
+      "iso-3166-1-codes": [
+       "US"
+      ],
+      "disambiguation": "",
+      "sort-name": "United States",
+      "type": null
+     },
+     "date": "2007-10-30"
+    }
+   ],
+   "media": [
+    {
+     "title": "",
+     "track-offset": 0,
+     "tracks": [
+      {
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "name": "Avenged Sevenfold",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band"
+         },
+         "joinphrase": ""
+        }
+       ],
+       "position": 1,
+       "number": "1",
+       "id": "40102388-74a7-3ae0-94dc-fcb7639642dc",
+       "recording": {
+        "title": "Critical Acclaim",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703452"
+        ],
+        "artist-credit": [
+         {
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "name": "Avenged Sevenfold",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "Avenged Sevenfold",
+           "type": "Group",
+           "disambiguation": "American metal band"
+          },
+          "joinphrase": ""
+         }
+        ],
+        "video": false,
+        "length": 314706,
+        "id": "d3967a16-18a5-4a91-a03b-fe3016f1ffe4",
+        "first-release-date": "2007-08-28"
+       },
+       "length": 314706,
+       "title": "Critical Acclaim"
+      },
+      {
+       "id": "8fca7e2c-fc7c-3e1e-8c92-e987c6a104eb",
+       "recording": {
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "artist": {
+           "disambiguation": "American metal band",
+           "type": "Group",
+           "sort-name": "Avenged Sevenfold",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "name": "Avenged Sevenfold"
+          },
+          "name": "Avenged Sevenfold"
+         }
+        ],
+        "title": "Almost Easy",
+        "isrcs": [
+         "USWB10703783"
+        ],
+        "disambiguation": "",
+        "first-release-date": "2007-10-14",
+        "id": "a35e5ec4-8c64-44a2-a89d-0b53dd0824d0",
+        "video": false,
+        "length": 234666
+       },
+       "length": 234666,
+       "title": "Almost Easy",
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "name": "Avenged Sevenfold",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+         },
+         "joinphrase": ""
+        }
+       ],
+       "position": 2,
+       "number": "2"
+      },
+      {
+       "number": "3",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "artist": {
+          "type": "Group",
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold",
+          "name": "Avenged Sevenfold",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "name": "Avenged Sevenfold"
+        }
+       ],
+       "position": 3,
+       "length": 288240,
+       "title": "Scream",
+       "id": "cc31df16-7471-3432-a7e1-f5d226308e51",
+       "recording": {
+        "title": "Scream",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703994"
+        ],
+        "artist-credit": [
+         {
+          "artist": {
+           "sort-name": "Avenged Sevenfold",
+           "type": "Group",
+           "disambiguation": "American metal band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "name": "Avenged Sevenfold"
+          },
+          "name": "Avenged Sevenfold",
+          "joinphrase": ""
+         }
+        ],
+        "id": "07fce2e6-22ac-4357-9317-282b41c716e1",
+        "video": false,
+        "length": 288240,
+        "first-release-date": "2007-10-26"
+       }
+      },
+      {
+       "position": 4,
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "name": "Avenged Sevenfold",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "joinphrase": ""
+        }
+       ],
+       "number": "4",
+       "recording": {
+        "first-release-date": "2007-10-26",
+        "id": "896a513d-afdf-427c-aba4-d08b0d85118e",
+        "length": 352427,
+        "video": false,
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold",
+           "name": "Avenged Sevenfold",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "name": "Avenged Sevenfold",
+          "joinphrase": ""
+         }
+        ],
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703995"
+        ],
+        "title": "Afterlife"
+       },
+       "id": "fed1715b-db40-34b4-8b76-4b4c56c47e5f",
+       "title": "Afterlife",
+       "length": 353400
+      },
+      {
+       "position": 5,
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "name": "Avenged Sevenfold"
+         },
+         "name": "Avenged Sevenfold",
+         "joinphrase": ""
+        }
+       ],
+       "number": "5",
+       "recording": {
+        "first-release-date": "2007-10-26",
+        "length": 251533,
+        "video": false,
+        "id": "de18e479-f4d0-4e0f-86db-9b4174c5bdc9",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "sort-name": "Avenged Sevenfold",
+           "type": "Group",
+           "disambiguation": "American metal band",
+           "name": "Avenged Sevenfold",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703996"
+        ],
+        "title": "Gunslinger"
+       },
+       "id": "1b77ca9a-8ef6-3d5a-9092-b3cef1c430ca",
+       "title": "Gunslinger",
+       "length": 251533
+      },
+      {
+       "recording": {
+        "id": "9d6ecfc0-18f8-49f2-a117-ca688c10ecde",
+        "video": false,
+        "length": 311866,
+        "first-release-date": "2007-10-26",
+        "title": "Unbound (The Wild Ride)",
+        "isrcs": [
+         "USWB10703997"
+        ],
+        "disambiguation": "",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "name": "Avenged Sevenfold",
+           "type": "Group",
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band"
+          },
+          "name": "Avenged Sevenfold"
+         }
+        ]
+       },
+       "id": "ab107804-f5b9-38ff-8221-0470bdb8f7f1",
+       "title": "Unbound (The Wild Ride)",
+       "length": 311866,
+       "position": 6,
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold",
+          "type": "Group",
+          "name": "Avenged Sevenfold",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US"
+         },
+         "name": "Avenged Sevenfold",
+         "joinphrase": ""
+        }
+       ],
+       "number": "6"
+      },
+      {
+       "length": 253160,
+       "title": "Brompton Cocktail",
+       "id": "d6296652-656a-3814-ac43-b8642af319b9",
+       "recording": {
+        "title": "Brompton Cocktail",
+        "isrcs": [
+         "USWB10703998"
+        ],
+        "disambiguation": "",
+        "artist-credit": [
+         {
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "name": "Avenged Sevenfold"
+          },
+          "joinphrase": ""
+         }
+        ],
+        "video": false,
+        "length": 253160,
+        "id": "5dbd058e-ad40-4013-bb61-6976bce93a9e",
+        "first-release-date": "2007-10-26"
+       },
+       "number": "7",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold",
+          "type": "Group"
+         },
+         "name": "Avenged Sevenfold"
+        }
+       ],
+       "position": 7
+      },
+      {
+       "id": "99a881ad-a893-38bd-b138-68af46ed698f",
+       "recording": {
+        "title": "Lost",
+        "isrcs": [
+         "USWB10703999"
+        ],
+        "disambiguation": "",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "artist": {
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "name": "Avenged Sevenfold"
+          },
+          "name": "Avenged Sevenfold"
+         }
+        ],
+        "id": "8332062b-f3a1-43d1-824a-ae4b4507691b",
+        "video": false,
+        "length": 302800,
+        "first-release-date": "2007-10-26"
+       },
+       "length": 302800,
+       "title": "Lost",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold",
+          "type": "Group"
+         }
+        }
+       ],
+       "position": 8,
+       "number": "8"
+      },
+      {
+       "number": "9",
+       "artist-credit": [
+        {
+         "artist": {
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold"
+         },
+         "name": "Avenged Sevenfold",
+         "joinphrase": ""
+        }
+       ],
+       "position": 9,
+       "length": 480693,
+       "title": "A Little Piece of Heaven",
+       "id": "13cea0fc-3bdb-3895-a06b-4ba6d8d37c54",
+       "recording": {
+        "title": "A Little Piece of Heaven",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10704000"
+        ],
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "disambiguation": "American metal band",
+           "type": "Group",
+           "sort-name": "Avenged Sevenfold",
+           "name": "Avenged Sevenfold",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "video": false,
+        "length": 480693,
+        "id": "075582f4-a279-41d0-acb8-474bc4e836bd",
+        "first-release-date": "2007-10-26"
+       }
+      },
+      {
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "Avenged Sevenfold"
+          },
+          "name": "Avenged Sevenfold",
+          "joinphrase": ""
+         }
+        ],
+        "title": "Dear God",
+        "isrcs": [
+         "USWB10704001"
+        ],
+        "disambiguation": "",
+        "first-release-date": "2007-10-26",
+        "id": "789ac324-fa20-4861-9e44-d386e4c01aee",
+        "video": false,
+        "length": 393506
+       },
+       "id": "62083ee4-a859-3c07-ab61-5bbc16d30032",
+       "title": "Dear God",
+       "length": 393506,
+       "position": 10,
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold",
+          "type": "Group",
+          "name": "Avenged Sevenfold",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US"
+         },
+         "joinphrase": ""
+        }
+       ],
+       "number": "10"
+      }
+     ],
+     "discs": [
+      {
+       "offsets": [
+        150,
+        24164,
+        41648,
+        63290,
+        89692,
+        108563,
+        131995,
+        150970,
+        173623,
+        209790
+       ],
+       "sectors": 239378,
+       "offset-count": 10,
+       "id": "KnlJ4mkb.ZvcqDeK4EApuzKUT6k-"
+      },
+      {
+       "offsets": [
+        150,
+        23753,
+        41353,
+        62971,
+        89476,
+        108341,
+        131731,
+        150718,
+        173428,
+        209480
+       ],
+       "sectors": 238993,
+       "offset-count": 10,
+       "id": "gyRiqG4HtbraXvstoIXuSfhXmEc-"
+      },
+      {
+       "offset-count": 10,
+       "sectors": 238993,
+       "id": "zihv80Wy0Pnh7vTJILBqJ9sm6g0-",
+       "offsets": [
+        150,
+        23755,
+        41353,
+        62992,
+        89476,
+        108341,
+        131731,
+        150718,
+        173428,
+        209480
+       ]
+      }
+     ],
+     "id": "b5cfdcee-fbbc-3171-a93c-9a280990f1e6",
+     "track-count": 10,
+     "position": 1,
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "format": "CD"
+    }
+   ],
+   "title": "Avenged Sevenfold"
+  },
+  {
+   "media": [
+    {
+     "discs": [
+      {
+       "offsets": [
+        150,
+        23753,
+        41353,
+        62971,
+        89476,
+        108341,
+        131731,
+        150718,
+        173428,
+        209480
+       ],
+       "sectors": 238993,
+       "offset-count": 10,
+       "id": "gyRiqG4HtbraXvstoIXuSfhXmEc-"
+      },
+      {
+       "offsets": [
+        150,
+        23755,
+        41353,
+        62992,
+        89476,
+        108341,
+        131731,
+        150718,
+        173428,
+        209480
+       ],
+       "id": "zihv80Wy0Pnh7vTJILBqJ9sm6g0-",
+       "offset-count": 10,
+       "sectors": 238993
+      }
+     ],
+     "id": "ee0285dd-2a0c-3a82-87a5-35f342b24571",
+     "track-count": 10,
+     "format": "CD",
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "position": 1,
+     "track-offset": 0,
+     "title": "",
+     "tracks": [
+      {
+       "position": 1,
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "name": "Avenged Sevenfold",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band"
+         }
+        }
+       ],
+       "number": "1",
+       "recording": {
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "artist": {
+           "name": "Avenged Sevenfold",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "type": "Group"
+          },
+          "name": "Avenged Sevenfold"
+         }
+        ],
+        "isrcs": [
+         "USWB10703452"
+        ],
+        "disambiguation": "",
+        "title": "Critical Acclaim",
+        "first-release-date": "2007-08-28",
+        "id": "d3967a16-18a5-4a91-a03b-fe3016f1ffe4",
+        "length": 314706,
+        "video": false
+       },
+       "id": "17f4993c-3619-340b-ac51-da9aa00f7c4f",
+       "title": "Critical Acclaim",
+       "length": 314706
+      },
+      {
+       "number": "2",
+       "position": 2,
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Avenged Sevenfold",
+          "type": "Group",
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold"
+         },
+         "joinphrase": ""
+        }
+       ],
+       "title": "Almost Easy",
+       "length": 234666,
+       "recording": {
+        "first-release-date": "2007-10-14",
+        "video": false,
+        "length": 234666,
+        "id": "a35e5ec4-8c64-44a2-a89d-0b53dd0824d0",
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "name": "Avenged Sevenfold",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+          },
+          "name": "Avenged Sevenfold",
+          "joinphrase": ""
+         }
+        ],
+        "title": "Almost Easy",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703783"
+        ]
+       },
+       "id": "95fe1086-3986-3f65-9d21-297415622b49"
+      },
+      {
+       "position": 3,
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold"
+         }
+        }
+       ],
+       "number": "3",
+       "recording": {
+        "artist-credit": [
+         {
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "name": "Avenged Sevenfold",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "type": "Group",
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band"
+          },
+          "joinphrase": ""
+         }
+        ],
+        "title": "Scream",
+        "isrcs": [
+         "USWB10703994"
+        ],
+        "disambiguation": "",
+        "first-release-date": "2007-10-26",
+        "video": false,
+        "length": 288240,
+        "id": "07fce2e6-22ac-4357-9317-282b41c716e1"
+       },
+       "id": "692710d2-0584-3781-a4df-bb87f1b2e6b4",
+       "title": "Scream",
+       "length": 288240
+      },
+      {
+       "id": "34eb7b39-be27-30c4-8f1c-d4a22fc156c8",
+       "recording": {
+        "first-release-date": "2007-10-26",
+        "id": "896a513d-afdf-427c-aba4-d08b0d85118e",
+        "video": false,
+        "length": 352427,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "artist": {
+           "type": "Group",
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold",
+           "name": "Avenged Sevenfold",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+          },
+          "name": "Avenged Sevenfold"
+         }
+        ],
+        "title": "Afterlife",
+        "isrcs": [
+         "USWB10703995"
+        ],
+        "disambiguation": ""
+       },
+       "length": 353400,
+       "title": "Afterlife",
+       "artist-credit": [
+        {
+         "artist": {
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Avenged Sevenfold",
+          "type": "Group",
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold"
+         },
+         "name": "Avenged Sevenfold",
+         "joinphrase": ""
+        }
+       ],
+       "position": 4,
+       "number": "4"
+      },
+      {
+       "id": "7680a34d-e633-38b2-91bc-7241bb6e3125",
+       "recording": {
+        "title": "Gunslinger",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703996"
+        ],
+        "artist-credit": [
+         {
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "type": "Group",
+           "name": "Avenged Sevenfold",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US"
+          },
+          "joinphrase": ""
+         }
+        ],
+        "id": "de18e479-f4d0-4e0f-86db-9b4174c5bdc9",
+        "video": false,
+        "length": 251533,
+        "first-release-date": "2007-10-26"
+       },
+       "length": 251533,
+       "title": "Gunslinger",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "name": "Avenged Sevenfold",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band"
+         }
+        }
+       ],
+       "position": 5,
+       "number": "5"
+      },
+      {
+       "recording": {
+        "first-release-date": "2007-10-26",
+        "id": "9d6ecfc0-18f8-49f2-a117-ca688c10ecde",
+        "video": false,
+        "length": 311866,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "artist": {
+           "name": "Avenged Sevenfold",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "type": "Group",
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band"
+          },
+          "name": "Avenged Sevenfold"
+         }
+        ],
+        "title": "Unbound (The Wild Ride)",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703997"
+        ]
+       },
+       "id": "1379cb6c-1ca7-34c7-810c-4e5e820b6171",
+       "title": "Unbound (The Wild Ride)",
+       "length": 311866,
+       "position": 6,
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold",
+          "name": "Avenged Sevenfold",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "joinphrase": ""
+        }
+       ],
+       "number": "6"
+      },
+      {
+       "title": "Brompton Cocktail",
+       "length": 253160,
+       "recording": {
+        "length": 253160,
+        "video": false,
+        "id": "5dbd058e-ad40-4013-bb61-6976bce93a9e",
+        "first-release-date": "2007-10-26",
+        "isrcs": [
+         "USWB10703998"
+        ],
+        "disambiguation": "",
+        "title": "Brompton Cocktail",
+        "artist-credit": [
+         {
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "name": "Avenged Sevenfold",
+           "type": "Group",
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold"
+          },
+          "joinphrase": ""
+         }
+        ]
+       },
+       "id": "6fb81bb3-1a21-30cc-8b0f-368be5c67ee1",
+       "number": "7",
+       "position": 7,
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "name": "Avenged Sevenfold",
+          "type": "Group",
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold"
+         }
+        }
+       ]
+      },
+      {
+       "number": "8",
+       "position": 8,
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "name": "Avenged Sevenfold"
+         },
+         "joinphrase": ""
+        }
+       ],
+       "title": "Lost",
+       "length": 302800,
+       "recording": {
+        "id": "8332062b-f3a1-43d1-824a-ae4b4507691b",
+        "video": false,
+        "length": 302800,
+        "first-release-date": "2007-10-26",
+        "title": "Lost",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703999"
+        ],
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "artist": {
+           "type": "Group",
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "Avenged Sevenfold"
+          },
+          "name": "Avenged Sevenfold"
+         }
+        ]
+       },
+       "id": "73963bac-6bae-393a-9e26-0f234030e955"
+      },
+      {
+       "number": "9",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "artist": {
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "name": "Avenged Sevenfold",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "name": "Avenged Sevenfold"
+        }
+       ],
+       "position": 9,
+       "length": 480693,
+       "title": "A Little Piece of Heaven",
+       "id": "91b19f69-ddd1-375e-a3ca-5860eaa06afa",
+       "recording": {
+        "first-release-date": "2007-10-26",
+        "length": 480693,
+        "video": false,
+        "id": "075582f4-a279-41d0-acb8-474bc4e836bd",
+        "artist-credit": [
+         {
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "type": "Group",
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "name": "Avenged Sevenfold"
+          },
+          "joinphrase": ""
+         }
+        ],
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10704000"
+        ],
+        "title": "A Little Piece of Heaven"
+       }
+      },
+      {
+       "number": "10",
+       "artist-credit": [
+        {
+         "artist": {
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Avenged Sevenfold"
+         },
+         "name": "Avenged Sevenfold",
+         "joinphrase": ""
+        }
+       ],
+       "position": 10,
+       "length": 393506,
+       "title": "Dear God",
+       "id": "7ef9a2d7-421a-3552-a116-0bdec7095d42",
+       "recording": {
+        "title": "Dear God",
+        "isrcs": [
+         "USWB10704001"
+        ],
+        "disambiguation": "",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "artist": {
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold",
+           "type": "Group"
+          },
+          "name": "Avenged Sevenfold"
+         }
+        ],
+        "id": "789ac324-fa20-4861-9e44-d386e4c01aee",
+        "video": false,
+        "length": 393506,
+        "first-release-date": "2007-10-26"
+       }
+      }
+     ]
+    }
+   ],
+   "release-events": [
+    {
+     "area": {
+      "iso-3166-1-codes": [
+       "DE"
+      ],
+      "disambiguation": "",
+      "sort-name": "Germany",
+      "type": null,
+      "name": "Germany",
+      "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+      "type-id": null
+     },
+     "date": "2007-10-26"
+    }
+   ],
+   "title": "Avenged Sevenfold",
+   "label-info": [
+    {
+     "catalog-number": "9362-49920-1",
+     "label": {
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "id": "c595c289-47ce-4fba-b999-b87503e8cb71",
+      "label-code": 392,
+      "name": "Warner Bros. Records",
+      "sort-name": "Warner Bros. Records",
+      "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across",
+      "type": "Imprint"
+     }
+    }
+   ],
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "cover-art-archive": {
+    "artwork": false,
+    "count": 0,
+    "back": false,
+    "front": false,
+    "darkened": false
+   },
+   "id": "cbb007ac-5f98-372d-a1cb-dc9da94a733e",
+   "asin": "B000V6BE6C",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Avenged Sevenfold",
+     "artist": {
+      "disambiguation": "American metal band",
+      "sort-name": "Avenged Sevenfold",
+      "type": "Group",
+      "name": "Avenged Sevenfold",
+      "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+      "country": "US",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+     },
+     "joinphrase": ""
+    }
+   ],
+   "barcode": "093624992011",
+   "quality": "normal",
+   "disambiguation": "",
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+   "packaging": "Jewel Case",
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "date": "2007-10-26",
+   "release-group": {
+    "id": "94672194-7f42-3965-a489-f2f3cdc1c79e",
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "secondary-types": [],
+    "title": "Avenged Sevenfold",
+    "primary-type": "Album",
+    "disambiguation": "",
+    "first-release-date": "2007-10-26",
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Avenged Sevenfold",
+       "type": "Group",
+       "disambiguation": "American metal band",
+       "name": "Avenged Sevenfold",
+       "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+       "country": "US",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      },
+      "name": "Avenged Sevenfold",
+      "joinphrase": ""
+     }
+    ],
+    "secondary-type-ids": []
+   },
+   "status": "Official"
+  },
+  {
+   "label-info": [
+    {
+     "label": {
+      "disambiguation": "",
+      "type": "Original Production",
+      "sort-name": "Hopeless Records",
+      "label-code": null,
+      "name": "Hopeless Records",
+      "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+      "id": "30204406-1596-4508-81b3-2f27e41c6c14"
+     },
+     "catalog-number": "9362-49920-1"
+    },
+    {
+     "label": {
+      "label-code": 392,
+      "name": "Warner Bros. Records",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "id": "c595c289-47ce-4fba-b999-b87503e8cb71",
+      "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across",
+      "sort-name": "Warner Bros. Records",
+      "type": "Imprint"
+     },
+     "catalog-number": "9362-49920-1"
+    }
+   ],
+   "cover-art-archive": {
+    "darkened": false,
+    "back": true,
+    "front": true,
+    "count": 13,
+    "artwork": true
+   },
+   "id": "ca1a71b1-cc4f-4951-84fc-89000659ba41",
+   "asin": null,
+   "country": "GB",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "title": "Avenged Sevenfold",
+   "media": [
+    {
+     "format": "CD",
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "position": 1,
+     "discs": [
+      {
+       "id": "gyRiqG4HtbraXvstoIXuSfhXmEc-",
+       "offset-count": 10,
+       "sectors": 238993,
+       "offsets": [
+        150,
+        23753,
+        41353,
+        62971,
+        89476,
+        108341,
+        131731,
+        150718,
+        173428,
+        209480
+       ]
+      }
+     ],
+     "track-count": 10,
+     "id": "2e9b6495-689b-3430-86c7-4d29be6dbd31",
+     "track-offset": 0,
+     "title": "",
+     "tracks": [
+      {
+       "number": "1",
+       "position": 1,
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "name": "Avenged Sevenfold",
+          "sort-name": "Avenged Sevenfold",
+          "type": "Group",
+          "disambiguation": "American metal band"
+         },
+         "name": "Avenged Sevenfold"
+        }
+       ],
+       "title": "Critical Acclaim",
+       "length": 314706,
+       "recording": {
+        "id": "d3967a16-18a5-4a91-a03b-fe3016f1ffe4",
+        "length": 314706,
+        "video": false,
+        "first-release-date": "2007-08-28",
+        "isrcs": [
+         "USWB10703452"
+        ],
+        "disambiguation": "",
+        "title": "Critical Acclaim",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "artist": {
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "Avenged Sevenfold",
+           "type": "Group",
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band"
+          },
+          "name": "Avenged Sevenfold"
+         }
+        ]
+       },
+       "id": "7711088d-a8e2-4a9f-a55e-72bad7319724"
+      },
+      {
+       "id": "53ea0cdf-0009-4acd-bdbf-d9f40eb73c11",
+       "recording": {
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "name": "Avenged Sevenfold",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold"
+          }
+         }
+        ],
+        "title": "Almost Easy",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703783"
+        ],
+        "first-release-date": "2007-10-14",
+        "video": false,
+        "length": 234666,
+        "id": "a35e5ec4-8c64-44a2-a89d-0b53dd0824d0"
+       },
+       "length": 234666,
+       "title": "Almost Easy",
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "name": "Avenged Sevenfold",
+          "sort-name": "Avenged Sevenfold",
+          "type": "Group",
+          "disambiguation": "American metal band"
+         },
+         "joinphrase": ""
+        }
+       ],
+       "position": 2,
+       "number": "2"
+      },
+      {
+       "title": "Scream",
+       "length": 288240,
+       "recording": {
+        "title": "Scream",
+        "isrcs": [
+         "USWB10703994"
+        ],
+        "disambiguation": "",
+        "artist-credit": [
+         {
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "sort-name": "Avenged Sevenfold",
+           "type": "Group",
+           "disambiguation": "American metal band",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "Avenged Sevenfold"
+          },
+          "joinphrase": ""
+         }
+        ],
+        "id": "07fce2e6-22ac-4357-9317-282b41c716e1",
+        "video": false,
+        "length": 288240,
+        "first-release-date": "2007-10-26"
+       },
+       "id": "d70cdd02-1fdb-42fa-bf32-fcb613ca4126",
+       "number": "3",
+       "position": 3,
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold",
+          "name": "Avenged Sevenfold",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "joinphrase": ""
+        }
+       ]
+      },
+      {
+       "title": "Afterlife",
+       "length": 353400,
+       "recording": {
+        "id": "896a513d-afdf-427c-aba4-d08b0d85118e",
+        "video": false,
+        "length": 352427,
+        "first-release-date": "2007-10-26",
+        "title": "Afterlife",
+        "isrcs": [
+         "USWB10703995"
+        ],
+        "disambiguation": "",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "type": "Group",
+           "name": "Avenged Sevenfold",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+          }
+         }
+        ]
+       },
+       "id": "e62d8624-d6ae-4f8a-919f-c3ea005c4451",
+       "number": "4",
+       "position": 4,
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Avenged Sevenfold"
+         },
+         "joinphrase": ""
+        }
+       ]
+      },
+      {
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "name": "Avenged Sevenfold",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "type": "Group"
+         },
+         "joinphrase": ""
+        }
+       ],
+       "position": 5,
+       "number": "5",
+       "id": "105c21a6-bbde-4112-84f1-7017987a2fb3",
+       "recording": {
+        "id": "de18e479-f4d0-4e0f-86db-9b4174c5bdc9",
+        "video": false,
+        "length": 251533,
+        "first-release-date": "2007-10-26",
+        "title": "Gunslinger",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703996"
+        ],
+        "artist-credit": [
+         {
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "type": "Group",
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "name": "Avenged Sevenfold"
+          },
+          "joinphrase": ""
+         }
+        ]
+       },
+       "length": 251533,
+       "title": "Gunslinger"
+      },
+      {
+       "position": 6,
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "Avenged Sevenfold",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold"
+         },
+         "name": "Avenged Sevenfold",
+         "joinphrase": ""
+        }
+       ],
+       "number": "6",
+       "recording": {
+        "id": "9d6ecfc0-18f8-49f2-a117-ca688c10ecde",
+        "length": 311866,
+        "video": false,
+        "first-release-date": "2007-10-26",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703997"
+        ],
+        "title": "Unbound (The Wild Ride)",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "artist": {
+           "name": "Avenged Sevenfold",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "disambiguation": "American metal band",
+           "type": "Group",
+           "sort-name": "Avenged Sevenfold"
+          },
+          "name": "Avenged Sevenfold"
+         }
+        ]
+       },
+       "id": "591e4a90-4ec2-40ee-8422-a4b274b5de94",
+       "title": "Unbound (The Wild Ride)",
+       "length": 311866
+      },
+      {
+       "position": 7,
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "name": "Avenged Sevenfold"
+         },
+         "name": "Avenged Sevenfold",
+         "joinphrase": ""
+        }
+       ],
+       "number": "7",
+       "recording": {
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "name": "Avenged Sevenfold"
+          }
+         }
+        ],
+        "title": "Brompton Cocktail",
+        "isrcs": [
+         "USWB10703998"
+        ],
+        "disambiguation": "",
+        "first-release-date": "2007-10-26",
+        "video": false,
+        "length": 253160,
+        "id": "5dbd058e-ad40-4013-bb61-6976bce93a9e"
+       },
+       "id": "5d810fc9-e927-4342-9260-f86096669305",
+       "title": "Brompton Cocktail",
+       "length": 253160
+      },
+      {
+       "id": "8fec7144-2aeb-4097-ad94-f58b71ed60ec",
+       "recording": {
+        "title": "Lost",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703999"
+        ],
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "artist": {
+           "name": "Avenged Sevenfold",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "type": "Group"
+          },
+          "name": "Avenged Sevenfold"
+         }
+        ],
+        "id": "8332062b-f3a1-43d1-824a-ae4b4507691b",
+        "video": false,
+        "length": 302800,
+        "first-release-date": "2007-10-26"
+       },
+       "length": 302800,
+       "title": "Lost",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold",
+          "type": "Group",
+          "name": "Avenged Sevenfold",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US"
+         }
+        }
+       ],
+       "position": 8,
+       "number": "8"
+      },
+      {
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "name": "Avenged Sevenfold",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band"
+         }
+        }
+       ],
+       "position": 9,
+       "number": "9",
+       "id": "523cf2f9-3b6f-4f6a-8ef8-7570197009e4",
+       "recording": {
+        "video": false,
+        "length": 480693,
+        "id": "075582f4-a279-41d0-acb8-474bc4e836bd",
+        "first-release-date": "2007-10-26",
+        "title": "A Little Piece of Heaven",
+        "isrcs": [
+         "USWB10704000"
+        ],
+        "disambiguation": "",
+        "artist-credit": [
+         {
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "name": "Avenged Sevenfold"
+          },
+          "joinphrase": ""
+         }
+        ]
+       },
+       "length": 480693,
+       "title": "A Little Piece of Heaven"
+      },
+      {
+       "position": 10,
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "artist": {
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold"
+         },
+         "name": "Avenged Sevenfold"
+        }
+       ],
+       "number": "10",
+       "recording": {
+        "id": "789ac324-fa20-4861-9e44-d386e4c01aee",
+        "length": 393506,
+        "video": false,
+        "first-release-date": "2007-10-26",
+        "isrcs": [
+         "USWB10704001"
+        ],
+        "disambiguation": "",
+        "title": "Dear God",
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold",
+           "type": "Group",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "Avenged Sevenfold"
+          },
+          "name": "Avenged Sevenfold",
+          "joinphrase": ""
+         }
+        ]
+       },
+       "id": "e7948512-ed71-4106-8502-4d7181da2b22",
+       "title": "Dear God",
+       "length": 393506
+      }
+     ]
+    }
+   ],
+   "release-events": [
+    {
+     "area": {
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "type-id": null,
+      "name": "United Kingdom",
+      "sort-name": "United Kingdom",
+      "disambiguation": "",
+      "type": null,
+      "iso-3166-1-codes": [
+       "GB"
+      ]
+     },
+     "date": "2007-10-30"
+    },
+    {
+     "area": {
+      "type-id": null,
+      "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+      "name": "Germany",
+      "sort-name": "Germany",
+      "type": null,
+      "disambiguation": "",
+      "iso-3166-1-codes": [
+       "DE"
+      ]
+     },
+     "date": "2007"
+    }
+   ],
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "date": "2007-10-30",
+   "status": "Official",
+   "release-group": {
+    "id": "94672194-7f42-3965-a489-f2f3cdc1c79e",
+    "secondary-types": [],
+    "primary-type": "Album",
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "title": "Avenged Sevenfold",
+    "disambiguation": "",
+    "first-release-date": "2007-10-26",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Avenged Sevenfold",
+      "artist": {
+       "type": "Group",
+       "sort-name": "Avenged Sevenfold",
+       "disambiguation": "American metal band",
+       "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+       "country": "US",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "Avenged Sevenfold"
+      }
+     }
+    ],
+    "secondary-type-ids": []
+   },
+   "artist-credit": [
+    {
+     "name": "Avenged Sevenfold",
+     "artist": {
+      "name": "Avenged Sevenfold",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+      "country": "US",
+      "type": "Group",
+      "sort-name": "Avenged Sevenfold",
+      "disambiguation": "American metal band"
+     },
+     "joinphrase": ""
+    }
+   ],
+   "barcode": "093624992011",
+   "quality": "normal",
+   "packaging": "Jewel Case",
+   "disambiguation": "",
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a"
+  },
+  {
+   "packaging": "Jewel Case",
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+   "disambiguation": "",
+   "quality": "normal",
+   "barcode": "093624992011",
+   "artist-credit": [
+    {
+     "name": "Avenged Sevenfold",
+     "artist": {
+      "sort-name": "Avenged Sevenfold",
+      "disambiguation": "American metal band",
+      "type": "Group",
+      "country": "US",
+      "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "name": "Avenged Sevenfold"
+     },
+     "joinphrase": ""
+    }
+   ],
+   "status": "Official",
+   "release-group": {
+    "first-release-date": "2007-10-26",
+    "artist-credit": [
+     {
+      "name": "Avenged Sevenfold",
+      "artist": {
+       "type": "Group",
+       "sort-name": "Avenged Sevenfold",
+       "disambiguation": "American metal band",
+       "name": "Avenged Sevenfold",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+       "country": "US"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "secondary-type-ids": [],
+    "id": "94672194-7f42-3965-a489-f2f3cdc1c79e",
+    "secondary-types": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "title": "Avenged Sevenfold",
+    "primary-type": "Album",
+    "disambiguation": ""
+   },
+   "date": "2007",
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "media": [
+    {
+     "format": "CD",
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "position": 1,
+     "discs": [
+      {
+       "offsets": [
+        150,
+        23753,
+        41353,
+        62971,
+        89476,
+        108341,
+        131731,
+        150718,
+        173428,
+        209480
+       ],
+       "id": "gyRiqG4HtbraXvstoIXuSfhXmEc-",
+       "offset-count": 10,
+       "sectors": 238993
+      }
+     ],
+     "id": "af3d3f69-7080-3bab-bdcd-95c00e2128a1",
+     "track-count": 10,
+     "title": "",
+     "track-offset": 0,
+     "tracks": [
+      {
+       "length": 314706,
+       "title": "Critical Acclaim",
+       "id": "7b3b79ad-0239-47e7-bb2a-11764690c466",
+       "recording": {
+        "first-release-date": "2007-08-28",
+        "id": "d3967a16-18a5-4a91-a03b-fe3016f1ffe4",
+        "length": 314706,
+        "video": false,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold",
+           "type": "Group",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "Avenged Sevenfold"
+          }
+         }
+        ],
+        "isrcs": [
+         "USWB10703452"
+        ],
+        "disambiguation": "",
+        "title": "Critical Acclaim"
+       },
+       "number": "1",
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Avenged Sevenfold",
+          "type": "Group",
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold"
+         },
+         "joinphrase": ""
+        }
+       ],
+       "position": 1
+      },
+      {
+       "length": 234666,
+       "title": "Almost Easy",
+       "id": "30a04fef-4355-4719-8789-743ea585a948",
+       "recording": {
+        "first-release-date": "2007-10-14",
+        "video": false,
+        "length": 234666,
+        "id": "a35e5ec4-8c64-44a2-a89d-0b53dd0824d0",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "artist": {
+           "sort-name": "Avenged Sevenfold",
+           "type": "Group",
+           "disambiguation": "American metal band",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "Avenged Sevenfold"
+          },
+          "name": "Avenged Sevenfold"
+         }
+        ],
+        "title": "Almost Easy",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703783"
+        ]
+       },
+       "number": "2",
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "name": "Avenged Sevenfold",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "joinphrase": ""
+        }
+       ],
+       "position": 2
+      },
+      {
+       "title": "Scream",
+       "length": 288240,
+       "recording": {
+        "length": 288240,
+        "video": false,
+        "id": "07fce2e6-22ac-4357-9317-282b41c716e1",
+        "first-release-date": "2007-10-26",
+        "isrcs": [
+         "USWB10703994"
+        ],
+        "disambiguation": "",
+        "title": "Scream",
+        "artist-credit": [
+         {
+          "artist": {
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "type": "Group",
+           "name": "Avenged Sevenfold",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "name": "Avenged Sevenfold",
+          "joinphrase": ""
+         }
+        ]
+       },
+       "id": "2f3da463-ef82-495d-b9b2-cfd62ce31ee7",
+       "number": "3",
+       "position": 3,
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "artist": {
+          "sort-name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "name": "Avenged Sevenfold"
+         },
+         "name": "Avenged Sevenfold"
+        }
+       ]
+      },
+      {
+       "id": "d87be094-0079-47c0-83bb-bdff3aead20f",
+       "recording": {
+        "first-release-date": "2007-10-26",
+        "id": "896a513d-afdf-427c-aba4-d08b0d85118e",
+        "length": 352427,
+        "video": false,
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "name": "Avenged Sevenfold"
+          },
+          "name": "Avenged Sevenfold",
+          "joinphrase": ""
+         }
+        ],
+        "isrcs": [
+         "USWB10703995"
+        ],
+        "disambiguation": "",
+        "title": "Afterlife"
+       },
+       "length": 353400,
+       "title": "Afterlife",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "artist": {
+          "name": "Avenged Sevenfold",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "Avenged Sevenfold",
+          "type": "Group",
+          "disambiguation": "American metal band"
+         },
+         "name": "Avenged Sevenfold"
+        }
+       ],
+       "position": 4,
+       "number": "4"
+      },
+      {
+       "position": 5,
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "name": "Avenged Sevenfold"
+         },
+         "name": "Avenged Sevenfold",
+         "joinphrase": ""
+        }
+       ],
+       "number": "5",
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "American metal band",
+           "type": "Group",
+           "sort-name": "Avenged Sevenfold",
+           "name": "Avenged Sevenfold",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "name": "Avenged Sevenfold",
+          "joinphrase": ""
+         }
+        ],
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703996"
+        ],
+        "title": "Gunslinger",
+        "first-release-date": "2007-10-26",
+        "id": "de18e479-f4d0-4e0f-86db-9b4174c5bdc9",
+        "length": 251533,
+        "video": false
+       },
+       "id": "c1df6bba-7010-416d-96d9-483f53711665",
+       "title": "Gunslinger",
+       "length": 251533
+      },
+      {
+       "recording": {
+        "video": false,
+        "length": 311866,
+        "id": "9d6ecfc0-18f8-49f2-a117-ca688c10ecde",
+        "first-release-date": "2007-10-26",
+        "title": "Unbound (The Wild Ride)",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703997"
+        ],
+        "artist-credit": [
+         {
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "disambiguation": "American metal band",
+           "sort-name": "Avenged Sevenfold",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "name": "Avenged Sevenfold"
+          },
+          "joinphrase": ""
+         }
+        ]
+       },
+       "id": "0f2f974d-265b-4f7e-a534-816b36d7e8ce",
+       "title": "Unbound (The Wild Ride)",
+       "length": 311866,
+       "position": 6,
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American metal band",
+          "type": "Group",
+          "sort-name": "Avenged Sevenfold",
+          "name": "Avenged Sevenfold",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+         },
+         "name": "Avenged Sevenfold",
+         "joinphrase": ""
+        }
+       ],
+       "number": "6"
+      },
+      {
+       "id": "053d9822-35ec-4420-befd-5db363617402",
+       "recording": {
+        "first-release-date": "2007-10-26",
+        "id": "5dbd058e-ad40-4013-bb61-6976bce93a9e",
+        "video": false,
+        "length": 253160,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "name": "Avenged Sevenfold",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "type": "Group"
+          }
+         }
+        ],
+        "title": "Brompton Cocktail",
+        "disambiguation": "",
+        "isrcs": [
+         "USWB10703998"
+        ]
+       },
+       "length": 253160,
+       "title": "Brompton Cocktail",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "name": "Avenged Sevenfold",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "Avenged Sevenfold",
+          "type": "Group",
+          "disambiguation": "American metal band"
+         }
+        }
+       ],
+       "position": 7,
+       "number": "7"
+      },
+      {
+       "number": "8",
+       "position": 8,
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold",
+          "type": "Group",
+          "name": "Avenged Sevenfold",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c"
+         },
+         "joinphrase": ""
+        }
+       ],
+       "title": "Lost",
+       "length": 302800,
+       "recording": {
+        "first-release-date": "2007-10-26",
+        "id": "8332062b-f3a1-43d1-824a-ae4b4507691b",
+        "length": 302800,
+        "video": false,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "Avenged Sevenfold",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "name": "Avenged Sevenfold",
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "type": "Group"
+          }
+         }
+        ],
+        "isrcs": [
+         "USWB10703999"
+        ],
+        "disambiguation": "",
+        "title": "Lost"
+       },
+       "id": "d8867c13-a399-4d86-bd1e-38929772b6d6"
+      },
+      {
+       "position": 9,
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold",
+          "type": "Group",
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Avenged Sevenfold"
+         },
+         "name": "Avenged Sevenfold",
+         "joinphrase": ""
+        }
+       ],
+       "number": "9",
+       "recording": {
+        "first-release-date": "2007-10-26",
+        "id": "075582f4-a279-41d0-acb8-474bc4e836bd",
+        "video": false,
+        "length": 480693,
+        "artist-credit": [
+         {
+          "artist": {
+           "name": "Avenged Sevenfold",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "type": "Group"
+          },
+          "name": "Avenged Sevenfold",
+          "joinphrase": ""
+         }
+        ],
+        "title": "A Little Piece of Heaven",
+        "isrcs": [
+         "USWB10704000"
+        ],
+        "disambiguation": ""
+       },
+       "id": "5a39e0e9-5a2b-441e-8843-41e9247a59b9",
+       "title": "A Little Piece of Heaven",
+       "length": 480693
+      },
+      {
+       "artist-credit": [
+        {
+         "name": "Avenged Sevenfold",
+         "artist": {
+          "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "name": "Avenged Sevenfold",
+          "disambiguation": "American metal band",
+          "sort-name": "Avenged Sevenfold",
+          "type": "Group"
+         },
+         "joinphrase": ""
+        }
+       ],
+       "position": 10,
+       "number": "10",
+       "id": "b3124c2c-2096-4f00-a3eb-f71b524e2cbb",
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "sort-name": "Avenged Sevenfold",
+           "disambiguation": "American metal band",
+           "id": "24e1b53c-3085-4581-8472-0b0088d2508c",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "name": "Avenged Sevenfold"
+          },
+          "name": "Avenged Sevenfold",
+          "joinphrase": ""
+         }
+        ],
+        "isrcs": [
+         "USWB10704001"
+        ],
+        "disambiguation": "",
+        "title": "Dear God",
+        "first-release-date": "2007-10-26",
+        "id": "789ac324-fa20-4861-9e44-d386e4c01aee",
+        "length": 393506,
+        "video": false
+       },
+       "length": 393506,
+       "title": "Dear God"
+      }
+     ]
+    }
+   ],
+   "title": "Avenged Sevenfold",
+   "release-events": [
+    {
+     "area": {
+      "name": "Canada",
+      "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+      "type-id": null,
+      "iso-3166-1-codes": [
+       "CA"
+      ],
+      "disambiguation": "",
+      "sort-name": "Canada",
+      "type": null
+     },
+     "date": "2007"
+    }
+   ],
+   "country": "CA",
+   "cover-art-archive": {
+    "artwork": true,
+    "count": 1,
+    "back": false,
+    "front": true,
+    "darkened": false
+   },
+   "id": "ebabbc48-0e27-461e-bb85-9aebbc65a2e9",
+   "asin": null,
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "label-info": [
+    {
+     "catalog-number": "2 303804",
+     "label": {
+      "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across",
+      "type": "Imprint",
+      "sort-name": "Warner Bros. Records",
+      "id": "c595c289-47ce-4fba-b999-b87503e8cb71",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "name": "Warner Bros. Records",
+      "label-code": 392
+     }
+    },
+    {
+     "label": {
+      "disambiguation": "",
+      "sort-name": "Hopeless Records",
+      "type": "Original Production",
+      "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+      "id": "30204406-1596-4508-81b3-2f27e41c6c14",
+      "label-code": null,
+      "name": "Hopeless Records"
+     },
+     "catalog-number": null
+    }
+   ]
+  }
+ ],
+ "id": "gyRiqG4HtbraXvstoIXuSfhXmEc-",
+ "offset-count": 10,
+ "sectors": 238993
+}

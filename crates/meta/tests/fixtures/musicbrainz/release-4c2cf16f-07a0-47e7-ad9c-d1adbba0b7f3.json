@@ -1,0 +1,1930 @@
+{
+ "release-events": [
+  {
+   "date": "2021-01-22",
+   "area": {
+    "disambiguation": "",
+    "sort-name": "United States",
+    "id": "489ce91b-6658-3307-9877-795b68554c98",
+    "name": "United States",
+    "type-id": null,
+    "iso-3166-1-codes": [
+     "US"
+    ],
+    "type": null
+   }
+  }
+ ],
+ "text-representation": {
+  "language": "eng",
+  "script": "Latn"
+ },
+ "title": "POST HUMAN: SURVIVAL HORROR",
+ "relations": [
+  {
+   "ended": false,
+   "target-type": "url",
+   "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+   "attribute-values": {},
+   "source-credit": "",
+   "end": null,
+   "url": {
+    "resource": "https://www.discogs.com/release/17618221",
+    "id": "11a12ab5-b433-4c29-b52b-ad8b54311212"
+   },
+   "direction": "forward",
+   "attribute-ids": {},
+   "type": "discogs",
+   "target-credit": "",
+   "attributes": [],
+   "begin": null
+  }
+ ],
+ "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+ "aliases": [],
+ "quality": "normal",
+ "cover-art-archive": {
+  "darkened": false,
+  "front": false,
+  "count": 0,
+  "artwork": false,
+  "back": false
+ },
+ "date": "2021-01-22",
+ "packaging": "Cardboard/Paper Sleeve",
+ "disambiguation": "",
+ "artist-credit": [
+  {
+   "artist": {
+    "aliases": [
+     {
+      "begin": null,
+      "sort-name": "BMTH",
+      "end": null,
+      "name": "BMTH",
+      "type-id": null,
+      "primary": null,
+      "type": null,
+      "ended": false,
+      "locale": null
+     },
+     {
+      "primary": null,
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "locale": null,
+      "ended": false,
+      "type": "Search hint",
+      "begin": null,
+      "name": "BMTHOfficialVEVO",
+      "sort-name": "BMTHOfficialVEVO",
+      "end": null
+     },
+     {
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "primary": null,
+      "type": "Search hint",
+      "ended": false,
+      "locale": null,
+      "begin": null,
+      "name": "BMTHchannel",
+      "sort-name": "BMTHchannel",
+      "end": null
+     }
+    ],
+    "disambiguation": "",
+    "name": "Bring Me the Horizon",
+    "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+    "sort-name": "Bring Me the Horizon",
+    "country": "GB",
+    "genres": [
+     {
+      "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79",
+      "name": "alternative metal",
+      "count": 10,
+      "disambiguation": ""
+     },
+     {
+      "count": 13,
+      "disambiguation": "",
+      "name": "alternative rock",
+      "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18"
+     },
+     {
+      "disambiguation": "",
+      "count": 1,
+      "name": "death metal",
+      "id": "eacfa027-2fad-413f-a2f1-80fa43674f0b"
+     },
+     {
+      "disambiguation": "",
+      "count": 10,
+      "name": "deathcore",
+      "id": "d39cbc30-7dc6-4194-8f99-6d35dd602451"
+     },
+     {
+      "name": "drum and bass",
+      "id": "462f9321-6103-49c9-b6db-96219bce6f62",
+      "disambiguation": "",
+      "count": 1
+     },
+     {
+      "name": "electronic",
+      "id": "89255676-1f14-4dd8-bbad-fca839d6aff4",
+      "count": 2,
+      "disambiguation": ""
+     },
+     {
+      "name": "electronic rock",
+      "id": "c4a69842-f891-4569-9506-1882aa5db433",
+      "count": 1,
+      "disambiguation": ""
+     },
+     {
+      "id": "ef0c2769-9c8f-49fc-b66e-27b8242b004a",
+      "name": "emo",
+      "count": 4,
+      "disambiguation": ""
+     },
+     {
+      "count": 1,
+      "disambiguation": "",
+      "name": "hard rock",
+      "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab"
+     },
+     {
+      "disambiguation": "",
+      "count": 1,
+      "name": "heavy metal",
+      "id": "a6719055-99c4-47eb-beaa-71081f2376f9"
+     },
+     {
+      "disambiguation": "",
+      "count": 1,
+      "name": "house",
+      "id": "a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3"
+     },
+     {
+      "count": 4,
+      "disambiguation": "",
+      "id": "4f2cd717-7259-48df-8d0a-c17ccd9203b9",
+      "name": "melodic metalcore"
+     },
+     {
+      "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd",
+      "name": "metal",
+      "disambiguation": "",
+      "count": 1
+     },
+     {
+      "disambiguation": "",
+      "count": 19,
+      "id": "62f88295-0605-4ce8-958b-2e0063ece47e",
+      "name": "metalcore"
+     },
+     {
+      "count": 2,
+      "disambiguation": "",
+      "name": "nu metal",
+      "id": "bbad9cda-bde2-448e-821c-7ebf85a54020"
+     },
+     {
+      "disambiguation": "",
+      "count": 1,
+      "id": "911c7bbb-172d-4df8-9478-dbff4296e791",
+      "name": "pop"
+     },
+     {
+      "id": "797e2e85-5ffd-495c-a757-8b4079052f0e",
+      "name": "pop rock",
+      "count": 7,
+      "disambiguation": ""
+     },
+     {
+      "disambiguation": "",
+      "count": 7,
+      "id": "aec382b7-b635-470c-9051-2f84e0b5ea1e",
+      "name": "post-hardcore"
+     },
+     {
+      "id": "146ef761-5ad9-48b4-b0b3-483104f7da48",
+      "name": "psychedelic rock",
+      "count": 2,
+      "disambiguation": ""
+     },
+     {
+      "disambiguation": "",
+      "count": 1,
+      "name": "rock",
+      "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+     },
+     {
+      "id": "8fea0cb0-4205-49cb-95e8-bc1122857c7d",
+      "name": "screamo",
+      "disambiguation": "",
+      "count": 2
+     }
+    ],
+    "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+    "type": "Group"
+   },
+   "joinphrase": "",
+   "name": "Bring Me the Horizon"
+  }
+ ],
+ "country": "US",
+ "id": "4c2cf16f-07a0-47e7-ad9c-d1adbba0b7f3",
+ "genres": [
+  {
+   "count": 1,
+   "disambiguation": "",
+   "id": "62f88295-0605-4ce8-958b-2e0063ece47e",
+   "name": "metalcore"
+  }
+ ],
+ "release-group": {
+  "relations": [
+   {
+    "target-credit": "",
+    "type": "part of",
+    "begin": null,
+    "attributes": [
+     "number"
+    ],
+    "ordering-key": 1,
+    "type-id": "01018437-91d8-36b9-bf89-3f885d53b5bd",
+    "target-type": "series",
+    "ended": false,
+    "attribute-ids": {
+     "number": "a59c5830-5ec7-38fe-9a21-c7ea54f6650a"
+    },
+    "series": {
+     "type-id": "4c1c4949-7b6c-3a2d-9d54-a50a27e4fa77",
+     "disambiguation": "",
+     "name": "POST HUMAN",
+     "type": "Release group series",
+     "id": "a8b0029e-9fb8-47ef-89ec-b619399049d4"
+    },
+    "direction": "forward",
+    "end": null,
+    "source-credit": "",
+    "attribute-values": {
+     "number": "1"
+    }
+   },
+   {
+    "type": "part of",
+    "target-credit": "",
+    "ordering-key": 6,
+    "begin": null,
+    "attributes": [
+     "number"
+    ],
+    "ended": false,
+    "type-id": "01018437-91d8-36b9-bf89-3f885d53b5bd",
+    "target-type": "series",
+    "end": null,
+    "source-credit": "",
+    "attribute-values": {
+     "number": "6"
+    },
+    "attribute-ids": {
+     "number": "a59c5830-5ec7-38fe-9a21-c7ea54f6650a"
+    },
+    "series": {
+     "id": "19f810d6-262f-456d-8571-1ec0ded19b7f",
+     "type": "Release group award",
+     "name": "TheNeedleDrop: Top 15 EPs of 2020",
+     "disambiguation": "",
+     "type-id": "133524ac-b9e4-4c6f-becb-774ab963de2f"
+    },
+    "direction": "forward"
+   },
+   {
+    "attributes": [],
+    "begin": null,
+    "type": "allmusic",
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-values": {},
+    "end": null,
+    "url": {
+     "resource": "https://www.allmusic.com/album/mw0003439414",
+     "id": "20de4d11-773d-4c56-b82c-883722f01c93"
+    },
+    "direction": "forward",
+    "attribute-ids": {},
+    "ended": false,
+    "target-type": "url",
+    "type-id": "a50a1d20-2b20-4d2c-9a29-eb771dd78386"
+   },
+   {
+    "target-credit": "",
+    "type": "discography entry",
+    "begin": null,
+    "attributes": [],
+    "type-id": "5849de4a-78ae-4876-975d-2181107e70b7",
+    "target-type": "url",
+    "ended": false,
+    "attribute-ids": {},
+    "direction": "forward",
+    "url": {
+     "id": "4180a889-762b-4b57-a052-dd2b637cc310",
+     "resource": "https://www.last.fm/music/Bring+Me+the+Horizon/POST+HUMAN:+SURVIVAL+HORROR"
+    },
+    "end": null,
+    "source-credit": "",
+    "attribute-values": {}
+   },
+   {
+    "target-credit": "",
+    "type": "discogs",
+    "attributes": [],
+    "begin": null,
+    "type-id": "99e550f3-5ab4-3110-b5b9-fe01d970b126",
+    "target-type": "url",
+    "ended": false,
+    "attribute-ids": {},
+    "direction": "forward",
+    "url": {
+     "id": "42c540c9-cc84-4d0e-b840-b4d96cef8127",
+     "resource": "https://www.discogs.com/master/1833288"
+    },
+    "end": null,
+    "source-credit": "",
+    "attribute-values": {}
+   },
+   {
+    "source-credit": "",
+    "attribute-values": {},
+    "url": {
+     "resource": "https://genius.com/albums/Bring-me-the-horizon/Post-human-survival-horror",
+     "id": "d66eb39c-0b71-4bf5-8231-9dd6d7988522"
+    },
+    "end": null,
+    "direction": "forward",
+    "attribute-ids": {},
+    "ended": false,
+    "target-type": "url",
+    "type-id": "156344d3-da8b-40c6-8b10-7b1c22727124",
+    "attributes": [],
+    "begin": null,
+    "type": "lyrics",
+    "target-credit": ""
+   },
+   {
+    "type": "other databases",
+    "target-credit": "",
+    "begin": null,
+    "attributes": [],
+    "ended": false,
+    "type-id": "38320e40-9f4a-3ae7-8cb2-3f3c9c5d856d",
+    "target-type": "url",
+    "url": {
+     "resource": "https://rateyourmusic.com/release/ep/bring-me-the-horizon/post-human-survival-horror/",
+     "id": "63a9784c-2639-4c0b-a8af-3169e204b141"
+    },
+    "end": null,
+    "source-credit": "",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward"
+   },
+   {
+    "ended": false,
+    "type-id": "38320e40-9f4a-3ae7-8cb2-3f3c9c5d856d",
+    "target-type": "url",
+    "end": null,
+    "url": {
+     "id": "bb674fe4-9aa1-4439-aef5-4e922cc08ea0",
+     "resource": "https://www.offiziellecharts.de/charts/album-details-446939"
+    },
+    "source-credit": "",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward",
+    "type": "other databases",
+    "target-credit": "",
+    "begin": null,
+    "attributes": []
+   },
+   {
+    "attribute-ids": {},
+    "direction": "forward",
+    "url": {
+     "resource": "https://www.spirit-of-metal.com/en/album/Post_Human_Survival_Horror/395512",
+     "id": "f22dbd11-1254-42b4-bbfa-100f920b423b"
+    },
+    "end": null,
+    "source-credit": "",
+    "attribute-values": {},
+    "type-id": "38320e40-9f4a-3ae7-8cb2-3f3c9c5d856d",
+    "target-type": "url",
+    "ended": false,
+    "attributes": [],
+    "begin": null,
+    "target-credit": "",
+    "type": "other databases"
+   },
+   {
+    "end": null,
+    "url": {
+     "resource": "https://www.wikidata.org/wiki/Q100546728",
+     "id": "61c59af7-9a9e-45f9-9bfd-90e80fae9370"
+    },
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {},
+    "direction": "forward",
+    "ended": false,
+    "type-id": "b988d08c-5d86-4a57-9557-c83b399e3580",
+    "target-type": "url",
+    "attributes": [],
+    "begin": null,
+    "type": "wikidata",
+    "target-credit": ""
+   }
+  ],
+  "artist-credit": [
+   {
+    "artist": {
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+     "name": "Bring Me the Horizon",
+     "country": "GB",
+     "sort-name": "Bring Me the Horizon",
+     "aliases": [
+      {
+       "type": null,
+       "ended": false,
+       "locale": null,
+       "type-id": null,
+       "primary": null,
+       "sort-name": "BMTH",
+       "end": null,
+       "name": "BMTH",
+       "begin": null
+      },
+      {
+       "type": "Search hint",
+       "ended": false,
+       "locale": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "primary": null,
+       "name": "BMTHOfficialVEVO",
+       "end": null,
+       "sort-name": "BMTHOfficialVEVO",
+       "begin": null
+      },
+      {
+       "type": "Search hint",
+       "ended": false,
+       "locale": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "primary": null,
+       "name": "BMTHchannel",
+       "sort-name": "BMTHchannel",
+       "end": null,
+       "begin": null
+      }
+     ],
+     "disambiguation": ""
+    },
+    "name": "Bring Me the Horizon",
+    "joinphrase": ""
+   }
+  ],
+  "id": "2d1d9561-4c16-41d4-8234-dfe30c6334eb",
+  "first-release-date": "2020-10-29",
+  "genres": [
+   {
+    "count": 3,
+    "disambiguation": "",
+    "name": "alternative metal",
+    "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79"
+   },
+   {
+    "name": "heavy metal",
+    "id": "a6719055-99c4-47eb-beaa-71081f2376f9",
+    "disambiguation": "",
+    "count": 1
+   },
+   {
+    "count": 2,
+    "disambiguation": "",
+    "name": "metalcore",
+    "id": "62f88295-0605-4ce8-958b-2e0063ece47e"
+   },
+   {
+    "name": "nu metal",
+    "id": "bbad9cda-bde2-448e-821c-7ebf85a54020",
+    "count": 1,
+    "disambiguation": ""
+   },
+   {
+    "disambiguation": "",
+    "count": 1,
+    "name": "rock",
+    "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798"
+   }
+  ],
+  "title": "POST HUMAN: SURVIVAL HORROR",
+  "secondary-types": [],
+  "secondary-type-ids": [],
+  "disambiguation": "",
+  "primary-type": "Album",
+  "aliases": [
+   {
+    "locale": null,
+    "ended": false,
+    "type": null,
+    "primary": null,
+    "type-id": null,
+    "name": "Post Human: Survival Horror",
+    "sort-name": "Post Human: Survival Horror",
+    "end": null,
+    "begin": null
+   }
+  ],
+  "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+ },
+ "barcode": "194398046129",
+ "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+ "media": [
+  {
+   "track-count": 9,
+   "id": "daa1b5e7-58f4-3d7f-91e2-055a85614f29",
+   "title": "",
+   "format": "CD",
+   "tracks": [
+    {
+     "recording": {
+      "artist-credit": [
+       {
+        "name": "Bring Me the Horizon",
+        "joinphrase": "",
+        "artist": {
+         "disambiguation": "",
+         "country": "GB",
+         "sort-name": "Bring Me the Horizon",
+         "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+         "name": "Bring Me the Horizon",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "type": "Group"
+        }
+       }
+      ],
+      "first-release-date": "2020-10-30",
+      "id": "a57d030d-24a5-4ba5-a4ac-fc3e3587d4bd",
+      "title": "Dear Diary,",
+      "genres": [],
+      "isrcs": [
+       "GBARL2001274"
+      ],
+      "aliases": [],
+      "disambiguation": "explicit",
+      "video": false,
+      "length": 164786
+     },
+     "length": 164786,
+     "position": 1,
+     "number": "1",
+     "title": "Dear Diary,",
+     "id": "355984e9-0d1b-4329-8ee2-fe16ff7b6ff1",
+     "artist-credit": [
+      {
+       "name": "Bring Me the Horizon",
+       "joinphrase": "",
+       "artist": {
+        "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+        "name": "Bring Me the Horizon",
+        "sort-name": "Bring Me the Horizon",
+        "country": "GB",
+        "disambiguation": "",
+        "aliases": [
+         {
+          "type": null,
+          "ended": false,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "name": "BMTH",
+          "sort-name": "BMTH",
+          "end": null,
+          "begin": null
+         },
+         {
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "primary": null,
+          "ended": false,
+          "type": "Search hint",
+          "locale": null,
+          "begin": null,
+          "name": "BMTHOfficialVEVO",
+          "sort-name": "BMTHOfficialVEVO",
+          "end": null
+         },
+         {
+          "locale": null,
+          "ended": false,
+          "type": "Search hint",
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "BMTHchannel",
+          "sort-name": "BMTHchannel",
+          "end": null,
+          "begin": null
+         }
+        ],
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+       }
+      }
+     ]
+    },
+    {
+     "number": "2",
+     "title": "Parasite Eve",
+     "id": "157bdddd-e3b3-4b2a-8657-0e5a196d05a5",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Bring Me the Horizon",
+       "artist": {
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "country": "GB",
+        "sort-name": "Bring Me the Horizon",
+        "name": "Bring Me the Horizon",
+        "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+        "disambiguation": "",
+        "aliases": [
+         {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "locale": null,
+          "begin": null,
+          "name": "BMTH",
+          "end": null,
+          "sort-name": "BMTH"
+         },
+         {
+          "begin": null,
+          "end": null,
+          "sort-name": "BMTHOfficialVEVO",
+          "name": "BMTHOfficialVEVO",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "primary": null,
+          "type": "Search hint",
+          "ended": false,
+          "locale": null
+         },
+         {
+          "locale": null,
+          "type": "Search hint",
+          "ended": false,
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "BMTHchannel",
+          "sort-name": "BMTHchannel",
+          "end": null,
+          "begin": null
+         }
+        ]
+       }
+      }
+     ],
+     "recording": {
+      "video": false,
+      "length": 292053,
+      "disambiguation": "explicit",
+      "aliases": [],
+      "isrcs": [
+       "GBARL2000489",
+       "GBARL2001475"
+      ],
+      "genres": [
+       {
+        "disambiguation": "",
+        "count": 1,
+        "name": "alternative rock",
+        "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18"
+       },
+       {
+        "disambiguation": "",
+        "count": 1,
+        "name": "electronic",
+        "id": "89255676-1f14-4dd8-bbad-fca839d6aff4"
+       },
+       {
+        "name": "hard rock",
+        "id": "51cb9f91-e6a2-41bf-891f-e78e3f1e52ab",
+        "count": 1,
+        "disambiguation": ""
+       },
+       {
+        "id": "52faa157-6bad-4d86-a0ab-d4dec7d2513c",
+        "name": "hip hop",
+        "disambiguation": "",
+        "count": 1
+       },
+       {
+        "count": 1,
+        "disambiguation": "",
+        "name": "indie pop",
+        "id": "f390be72-360b-41bb-a310-6a2e638779d2"
+       }
+      ],
+      "title": "Parasite Eve",
+      "id": "69af97b4-3e71-43d6-9993-2c5a93092731",
+      "first-release-date": "2020-06-25",
+      "artist-credit": [
+       {
+        "artist": {
+         "sort-name": "Bring Me the Horizon",
+         "country": "GB",
+         "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+         "name": "Bring Me the Horizon",
+         "disambiguation": "",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+        },
+        "name": "Bring Me the Horizon",
+        "joinphrase": ""
+       }
+      ]
+     },
+     "length": 292173,
+     "position": 2
+    },
+    {
+     "recording": {
+      "video": false,
+      "length": 215000,
+      "aliases": [],
+      "disambiguation": "explicit",
+      "artist-credit": [
+       {
+        "artist": {
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "type": "Group",
+         "disambiguation": "",
+         "name": "Bring Me the Horizon",
+         "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+         "country": "GB",
+         "sort-name": "Bring Me the Horizon"
+        },
+        "joinphrase": "",
+        "name": "Bring Me the Horizon"
+       }
+      ],
+      "id": "127842b6-6a9e-44ad-9ec0-27b451df7362",
+      "first-release-date": "2020-10-22",
+      "title": "Teardrops",
+      "genres": [],
+      "isrcs": [
+       "GBARL2001273"
+      ]
+     },
+     "length": 215000,
+     "position": 3,
+     "title": "Teardrops",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "sort-name": "Bring Me the Horizon",
+        "country": "GB",
+        "name": "Bring Me the Horizon",
+        "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+        "aliases": [
+         {
+          "begin": null,
+          "name": "BMTH",
+          "end": null,
+          "sort-name": "BMTH",
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "locale": null
+         },
+         {
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "locale": null,
+          "ended": false,
+          "type": "Search hint",
+          "begin": null,
+          "end": null,
+          "sort-name": "BMTHOfficialVEVO",
+          "name": "BMTHOfficialVEVO"
+         },
+         {
+          "type": "Search hint",
+          "ended": false,
+          "locale": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "primary": null,
+          "name": "BMTHchannel",
+          "sort-name": "BMTHchannel",
+          "end": null,
+          "begin": null
+         }
+        ],
+        "disambiguation": ""
+       },
+       "name": "Bring Me the Horizon",
+       "joinphrase": ""
+      }
+     ],
+     "id": "7287b80a-955e-48e6-ab07-c77ae79533ef",
+     "number": "3"
+    },
+    {
+     "length": 220533,
+     "recording": {
+      "video": false,
+      "length": 220533,
+      "genres": [],
+      "title": "Obey",
+      "isrcs": [
+       "GBARL2000962"
+      ],
+      "artist-credit": [
+       {
+        "name": "Bring Me the Horizon",
+        "joinphrase": " with ",
+        "artist": {
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "type": "Group",
+         "disambiguation": "",
+         "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+         "name": "Bring Me the Horizon",
+         "sort-name": "Bring Me the Horizon",
+         "country": "GB"
+        }
+       },
+       {
+        "artist": {
+         "disambiguation": "English musician Dominic Richard Harrison",
+         "country": "GB",
+         "sort-name": "YUNGBLUD",
+         "name": "YUNGBLUD",
+         "id": "97529a9e-4b5a-4a9c-9c08-c42401d1c268",
+         "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+         "type": "Person"
+        },
+        "joinphrase": "",
+        "name": "YUNGBLUD"
+       }
+      ],
+      "first-release-date": "2020-09-02",
+      "id": "b1704dab-d714-4da9-a7cd-0a9021f9458f",
+      "disambiguation": "explicit",
+      "aliases": []
+     },
+     "position": 4,
+     "number": "4",
+     "title": "Obey",
+     "artist-credit": [
+      {
+       "name": "Bring Me the Horizon",
+       "joinphrase": " with ",
+       "artist": {
+        "aliases": [
+         {
+          "locale": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "type-id": null,
+          "sort-name": "BMTH",
+          "end": null,
+          "name": "BMTH",
+          "begin": null
+         },
+         {
+          "begin": null,
+          "end": null,
+          "sort-name": "BMTHOfficialVEVO",
+          "name": "BMTHOfficialVEVO",
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "locale": null,
+          "ended": false,
+          "type": "Search hint"
+         },
+         {
+          "type": "Search hint",
+          "ended": false,
+          "locale": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "primary": null,
+          "name": "BMTHchannel",
+          "end": null,
+          "sort-name": "BMTHchannel",
+          "begin": null
+         }
+        ],
+        "disambiguation": "",
+        "sort-name": "Bring Me the Horizon",
+        "country": "GB",
+        "name": "Bring Me the Horizon",
+        "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group"
+       }
+      },
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "aliases": [
+         {
+          "locale": null,
+          "ended": false,
+          "type": "Legal name",
+          "primary": null,
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Dominic Harrison",
+          "sort-name": "Harrison, Dominic",
+          "end": null,
+          "begin": null
+         }
+        ],
+        "disambiguation": "English musician Dominic Richard Harrison",
+        "name": "YUNGBLUD",
+        "id": "97529a9e-4b5a-4a9c-9c08-c42401d1c268",
+        "country": "GB",
+        "sort-name": "YUNGBLUD",
+        "genres": [
+         {
+          "count": 2,
+          "disambiguation": "",
+          "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+          "name": "alternative rock"
+         },
+         {
+          "disambiguation": "",
+          "count": 1,
+          "id": "ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7",
+          "name": "indie rock"
+         },
+         {
+          "disambiguation": "",
+          "count": 1,
+          "name": "pop rock",
+          "id": "797e2e85-5ffd-495c-a757-8b4079052f0e"
+         },
+         {
+          "name": "rap rock",
+          "id": "b4b184b7-6224-478e-a273-f9da9ee30136",
+          "count": 2,
+          "disambiguation": ""
+         },
+         {
+          "name": "rock",
+          "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+          "count": 1,
+          "disambiguation": ""
+         }
+        ]
+       },
+       "joinphrase": "",
+       "name": "YUNGBLUD"
+      }
+     ],
+     "id": "4fd9f250-3738-4303-9885-2ef48946118d"
+    },
+    {
+     "number": "5",
+     "title": "Itch for the Cure (When Will We Be Free?)",
+     "artist-credit": [
+      {
+       "name": "Bring Me the Horizon",
+       "joinphrase": "",
+       "artist": {
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "name": "Bring Me the Horizon",
+        "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+        "country": "GB",
+        "sort-name": "Bring Me the Horizon",
+        "disambiguation": "",
+        "aliases": [
+         {
+          "begin": null,
+          "name": "BMTH",
+          "end": null,
+          "sort-name": "BMTH",
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "ended": false,
+          "type": null
+         },
+         {
+          "name": "BMTHOfficialVEVO",
+          "sort-name": "BMTHOfficialVEVO",
+          "end": null,
+          "begin": null,
+          "locale": null,
+          "ended": false,
+          "type": "Search hint",
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e"
+         },
+         {
+          "name": "BMTHchannel",
+          "end": null,
+          "sort-name": "BMTHchannel",
+          "begin": null,
+          "locale": null,
+          "type": "Search hint",
+          "ended": false,
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e"
+         }
+        ]
+       }
+      }
+     ],
+     "id": "b5788049-8a72-4bfc-bb3c-3f76bb625ba8",
+     "recording": {
+      "first-release-date": "2020-10-29",
+      "id": "9efb98cb-f456-498e-a6e2-90fac0bc2246",
+      "artist-credit": [
+       {
+        "artist": {
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "sort-name": "Bring Me the Horizon",
+         "country": "GB",
+         "name": "Bring Me the Horizon",
+         "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+         "disambiguation": ""
+        },
+        "name": "Bring Me the Horizon",
+        "joinphrase": ""
+       }
+      ],
+      "isrcs": [
+       "GBARL2001275"
+      ],
+      "genres": [],
+      "title": "Itch for the Cure (When Will We Be Free?)",
+      "aliases": [
+       {
+        "begin": null,
+        "sort-name": "Itch For The Cure (When Will We Be Free?)",
+        "end": null,
+        "name": "Itch For The Cure (When Will We Be Free?)",
+        "type-id": null,
+        "primary": null,
+        "ended": false,
+        "type": null,
+        "locale": null
+       }
+      ],
+      "disambiguation": "",
+      "video": false,
+      "length": 86093
+     },
+     "length": 86253,
+     "position": 5
+    },
+    {
+     "position": 6,
+     "recording": {
+      "video": false,
+      "length": 220000,
+      "isrcs": [
+       "GBARL2001276"
+      ],
+      "title": "Kingslayer",
+      "genres": [],
+      "id": "35253585-d752-4cd6-884c-2ee1e5a5d495",
+      "first-release-date": "2020-10-30",
+      "artist-credit": [
+       {
+        "joinphrase": " feat. ",
+        "name": "Bring Me the Horizon",
+        "artist": {
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "type": "Group",
+         "disambiguation": "",
+         "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+         "name": "Bring Me the Horizon",
+         "sort-name": "Bring Me the Horizon",
+         "country": "GB"
+        }
+       },
+       {
+        "joinphrase": "",
+        "name": "BABYMETAL",
+        "artist": {
+         "id": "27e2997f-f7a1-4353-bcc4-57b9274fa9a4",
+         "name": "BABYMETAL",
+         "sort-name": "BABYMETAL",
+         "country": "JP",
+         "disambiguation": "",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+        }
+       }
+      ],
+      "disambiguation": "explicit",
+      "aliases": []
+     },
+     "length": 220040,
+     "artist-credit": [
+      {
+       "joinphrase": " feat. ",
+       "name": "Bring Me the Horizon",
+       "artist": {
+        "sort-name": "Bring Me the Horizon",
+        "country": "GB",
+        "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+        "name": "Bring Me the Horizon",
+        "aliases": [
+         {
+          "begin": null,
+          "sort-name": "BMTH",
+          "end": null,
+          "name": "BMTH",
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "ended": false,
+          "type": null
+         },
+         {
+          "ended": false,
+          "type": "Search hint",
+          "locale": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "primary": null,
+          "sort-name": "BMTHOfficialVEVO",
+          "end": null,
+          "name": "BMTHOfficialVEVO",
+          "begin": null
+         },
+         {
+          "locale": null,
+          "ended": false,
+          "type": "Search hint",
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "sort-name": "BMTHchannel",
+          "end": null,
+          "name": "BMTHchannel",
+          "begin": null
+         }
+        ],
+        "disambiguation": "",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+       }
+      },
+      {
+       "joinphrase": "",
+       "name": "BABYMETAL",
+       "artist": {
+        "genres": [
+         {
+          "disambiguation": "",
+          "count": 8,
+          "name": "alternative metal",
+          "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79"
+         },
+         {
+          "count": 1,
+          "disambiguation": "",
+          "name": "heavy metal",
+          "id": "a6719055-99c4-47eb-beaa-71081f2376f9"
+         },
+         {
+          "id": "eba7715e-ee26-4989-8d49-9db382955419",
+          "name": "j-pop",
+          "count": 7,
+          "disambiguation": ""
+         },
+         {
+          "disambiguation": "",
+          "count": 6,
+          "id": "d181e978-c908-4f33-b2a2-f7454d0cb2c1",
+          "name": "j-rock"
+         },
+         {
+          "id": "5319fada-431d-4b16-ac6f-37e24b2201b5",
+          "name": "kawaii metal",
+          "disambiguation": "",
+          "count": 15
+         },
+         {
+          "disambiguation": "",
+          "count": 10,
+          "name": "metal",
+          "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd"
+         },
+         {
+          "disambiguation": "",
+          "count": 1,
+          "id": "62f88295-0605-4ce8-958b-2e0063ece47e",
+          "name": "metalcore"
+         },
+         {
+          "name": "pop",
+          "id": "911c7bbb-172d-4df8-9478-dbff4296e791",
+          "disambiguation": "",
+          "count": 1
+         },
+         {
+          "name": "pop metal",
+          "id": "77365c92-f25b-4ed3-8d02-03aae8b6df0e",
+          "count": 1,
+          "disambiguation": ""
+         },
+         {
+          "disambiguation": "",
+          "count": 1,
+          "id": "2a4cae89-5a5a-44b7-9cf8-bf92c38a31dc",
+          "name": "symphonic metal"
+         },
+         {
+          "count": 1,
+          "disambiguation": "",
+          "name": "trance metal",
+          "id": "a12fb710-1420-4e81-a24b-d82c7210c00f"
+         }
+        ],
+        "name": "BABYMETAL",
+        "id": "27e2997f-f7a1-4353-bcc4-57b9274fa9a4",
+        "sort-name": "BABYMETAL",
+        "country": "JP",
+        "disambiguation": "",
+        "aliases": [
+         {
+          "name": "BABYMETAL",
+          "end": null,
+          "sort-name": "BABYMETAL",
+          "begin": null,
+          "locale": "en",
+          "ended": false,
+          "type": "Artist name",
+          "primary": true,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+         },
+         {
+          "name": "BM",
+          "sort-name": "BM",
+          "end": null,
+          "begin": null,
+          "locale": null,
+          "ended": false,
+          "type": "Artist name",
+          "primary": null,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+         },
+         {
+          "sort-name": "Baby Metal",
+          "end": null,
+          "name": "Baby Metal",
+          "begin": null,
+          "locale": null,
+          "ended": false,
+          "type": "Search hint",
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e"
+         },
+         {
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "primary": false,
+          "ended": false,
+          "type": "Artist name",
+          "locale": "ja",
+          "begin": null,
+          "sort-name": "Bebīmetaru",
+          "end": null,
+          "name": "Bebīmetaru"
+         },
+         {
+          "locale": "ja",
+          "type": "Artist name",
+          "ended": false,
+          "primary": true,
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "sort-name": "ベビーメタル",
+          "end": null,
+          "name": "ベビーメタル",
+          "begin": null
+         }
+        ],
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+       }
+      }
+     ],
+     "id": "cdee61d8-3843-411e-9605-506fb6084c7b",
+     "title": "Kingslayer",
+     "number": "6"
+    },
+    {
+     "number": "7",
+     "artist-credit": [
+      {
+       "joinphrase": " feat. ",
+       "name": "Bring Me the Horizon",
+       "artist": {
+        "disambiguation": "",
+        "aliases": [
+         {
+          "type-id": null,
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "begin": null,
+          "sort-name": "BMTH",
+          "end": null,
+          "name": "BMTH"
+         },
+         {
+          "sort-name": "BMTHOfficialVEVO",
+          "end": null,
+          "name": "BMTHOfficialVEVO",
+          "begin": null,
+          "locale": null,
+          "type": "Search hint",
+          "ended": false,
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e"
+         },
+         {
+          "name": "BMTHchannel",
+          "end": null,
+          "sort-name": "BMTHchannel",
+          "begin": null,
+          "ended": false,
+          "type": "Search hint",
+          "locale": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "primary": null
+         }
+        ],
+        "country": "GB",
+        "sort-name": "Bring Me the Horizon",
+        "name": "Bring Me the Horizon",
+        "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group"
+       }
+      },
+      {
+       "joinphrase": "",
+       "name": "Nova Twins",
+       "artist": {
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "genres": [
+         {
+          "disambiguation": "",
+          "count": 2,
+          "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+          "name": "alternative rock"
+         },
+         {
+          "disambiguation": "",
+          "count": 1,
+          "name": "hip hop",
+          "id": "52faa157-6bad-4d86-a0ab-d4dec7d2513c"
+         },
+         {
+          "count": 1,
+          "disambiguation": "",
+          "id": "cc28f5aa-5e19-487c-88e1-e56b022f1fdd",
+          "name": "metal"
+         },
+         {
+          "name": "nu metal",
+          "id": "bbad9cda-bde2-448e-821c-7ebf85a54020",
+          "disambiguation": "",
+          "count": 1
+         },
+         {
+          "id": "797e2e85-5ffd-495c-a757-8b4079052f0e",
+          "name": "pop rock",
+          "count": 1,
+          "disambiguation": ""
+         },
+         {
+          "name": "punk",
+          "id": "8cc9b280-230b-4a3a-b1e2-8acab0744dd3",
+          "count": 1,
+          "disambiguation": ""
+         },
+         {
+          "count": 1,
+          "disambiguation": "",
+          "id": "bd7e1d40-43b1-4ba5-97b3-05b891466962",
+          "name": "punk rock"
+         },
+         {
+          "count": 1,
+          "disambiguation": "",
+          "name": "rapcore",
+          "id": "2cd7891d-c012-45f1-b1a1-86e34793f7fa"
+         },
+         {
+          "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+          "name": "rock",
+          "count": 3,
+          "disambiguation": ""
+         }
+        ],
+        "sort-name": "Nova Twins",
+        "country": "GB",
+        "name": "Nova Twins",
+        "id": "6a81fbbc-acea-4221-9199-957842125078",
+        "disambiguation": "",
+        "aliases": []
+       }
+      }
+     ],
+     "id": "3d8022b9-ad73-4383-a98e-c9c5e2081583",
+     "title": "1x1",
+     "position": 7,
+     "length": 209520,
+     "recording": {
+      "video": false,
+      "length": 209520,
+      "disambiguation": "explicit",
+      "aliases": [],
+      "isrcs": [
+       "GBARL2001277"
+      ],
+      "title": "1x1",
+      "genres": [],
+      "first-release-date": "2020-10-30",
+      "id": "ac750bcc-5fb5-4d56-97fc-573a8f3c0267",
+      "artist-credit": [
+       {
+        "joinphrase": " feat. ",
+        "name": "Bring Me the Horizon",
+        "artist": {
+         "disambiguation": "",
+         "name": "Bring Me the Horizon",
+         "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+         "sort-name": "Bring Me the Horizon",
+         "country": "GB",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "type": "Group"
+        }
+       },
+       {
+        "name": "Nova Twins",
+        "joinphrase": "",
+        "artist": {
+         "country": "GB",
+         "sort-name": "Nova Twins",
+         "id": "6a81fbbc-acea-4221-9199-957842125078",
+         "name": "Nova Twins",
+         "disambiguation": "",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "number": "8",
+     "artist-credit": [
+      {
+       "name": "Bring Me the Horizon",
+       "joinphrase": "",
+       "artist": {
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "country": "GB",
+        "sort-name": "Bring Me the Horizon",
+        "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+        "name": "Bring Me the Horizon",
+        "disambiguation": "",
+        "aliases": [
+         {
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "BMTH",
+          "end": null,
+          "name": "BMTH",
+          "begin": null
+         },
+         {
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "locale": null,
+          "ended": false,
+          "type": "Search hint",
+          "begin": null,
+          "end": null,
+          "sort-name": "BMTHOfficialVEVO",
+          "name": "BMTHOfficialVEVO"
+         },
+         {
+          "type": "Search hint",
+          "ended": false,
+          "locale": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "primary": null,
+          "sort-name": "BMTHchannel",
+          "end": null,
+          "name": "BMTHchannel",
+          "begin": null
+         }
+        ]
+       }
+      }
+     ],
+     "id": "f9ee583f-83ea-4895-bca3-f6ce1c505d3e",
+     "title": "Ludens",
+     "position": 8,
+     "length": 278506,
+     "recording": {
+      "video": false,
+      "length": 278426,
+      "artist-credit": [
+       {
+        "artist": {
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+         "sort-name": "Bring Me the Horizon",
+         "country": "GB",
+         "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+         "name": "Bring Me the Horizon",
+         "disambiguation": ""
+        },
+        "joinphrase": "",
+        "name": "Bring Me the Horizon"
+       }
+      ],
+      "id": "44db6871-6e7b-4ae6-905d-754d89f59bd3",
+      "first-release-date": "2019-11-07",
+      "title": "Ludens",
+      "genres": [
+       {
+        "disambiguation": "",
+        "count": 1,
+        "name": "alternative metal",
+        "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79"
+       },
+       {
+        "disambiguation": "",
+        "count": 1,
+        "name": "electro-industrial",
+        "id": "6e2e809f-8c54-4e0f-aca0-0642771ab3cf"
+       }
+      ],
+      "isrcs": [
+       "GBARL1900912"
+      ],
+      "aliases": [],
+      "disambiguation": "uncensored"
+     }
+    },
+    {
+     "recording": {
+      "title": "One Day the Only Butterflies Left Will Be in Your Chest as You March Towards Your Death",
+      "genres": [],
+      "isrcs": [
+       "GBARL2001278"
+      ],
+      "artist-credit": [
+       {
+        "name": "Bring Me the Horizon",
+        "joinphrase": " feat. ",
+        "artist": {
+         "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e",
+         "name": "Bring Me the Horizon",
+         "sort-name": "Bring Me the Horizon",
+         "country": "GB",
+         "disambiguation": "",
+         "type": "Group",
+         "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+        }
+       },
+       {
+        "joinphrase": "",
+        "name": "Amy Lee",
+        "artist": {
+         "id": "7ee89158-3446-4044-bb88-0dcc4d4cd6c0",
+         "name": "Amy Lee",
+         "sort-name": "Lee, Amy",
+         "country": "US",
+         "disambiguation": "singer and keyboardist of Evanescence",
+         "type": "Person",
+         "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+        }
+       }
+      ],
+      "id": "1bdb9084-a6c6-456d-9202-f4debbe7e43f",
+      "first-release-date": "2020-10-30",
+      "disambiguation": "explicit",
+      "aliases": [
+       {
+        "name": "One Day The Only Butterflies Left Will Be In Your Chest As You March Towards Your Death",
+        "sort-name": "One Day The Only Butterflies Left Will Be In Your Chest As You March Towards Your Death",
+        "end": null,
+        "begin": null,
+        "type": null,
+        "ended": false,
+        "locale": null,
+        "type-id": null,
+        "primary": null
+       }
+      ],
+      "video": false,
+      "length": 243173
+     },
+     "length": 243186,
+     "position": 9,
+     "number": "9",
+     "title": "One Day the Only Butterflies Left Will Be in Your Chest as You March Towards Your Death",
+     "id": "4785e2d2-c617-458b-b64d-9f52faa3a503",
+     "artist-credit": [
+      {
+       "name": "Bring Me the Horizon",
+       "joinphrase": " feat. ",
+       "artist": {
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "disambiguation": "",
+        "aliases": [
+         {
+          "begin": null,
+          "end": null,
+          "sort-name": "BMTH",
+          "name": "BMTH",
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "ended": false,
+          "type": null
+         },
+         {
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "primary": null,
+          "type": "Search hint",
+          "ended": false,
+          "locale": null,
+          "begin": null,
+          "name": "BMTHOfficialVEVO",
+          "sort-name": "BMTHOfficialVEVO",
+          "end": null
+         },
+         {
+          "locale": null,
+          "type": "Search hint",
+          "ended": false,
+          "primary": null,
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "BMTHchannel",
+          "end": null,
+          "sort-name": "BMTHchannel",
+          "begin": null
+         }
+        ],
+        "sort-name": "Bring Me the Horizon",
+        "country": "GB",
+        "name": "Bring Me the Horizon",
+        "id": "074e3847-f67f-49f9-81f1-8c8cea147e8e"
+       }
+      },
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "disambiguation": "singer and keyboardist of Evanescence",
+        "aliases": [
+         {
+          "begin": "2007-05-06",
+          "end": null,
+          "sort-name": "Hartzler, Amy Lynn",
+          "name": "Amy Lynn Hartzler",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "primary": null,
+          "type": "Legal name",
+          "ended": false,
+          "locale": null
+         },
+         {
+          "sort-name": "Lee, Amy Lynn",
+          "end": "2007-05-06",
+          "name": "Amy Lynn Lee",
+          "begin": "1981-12-13",
+          "ended": true,
+          "type": "Legal name",
+          "locale": null,
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "primary": null
+         }
+        ],
+        "genres": [
+         {
+          "count": 2,
+          "disambiguation": "",
+          "name": "alternative metal",
+          "id": "7983ff25-ddf9-411e-a7f9-6cca238bff79"
+         },
+         {
+          "name": "alternative rock",
+          "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+          "count": 1,
+          "disambiguation": ""
+         },
+         {
+          "count": 1,
+          "disambiguation": "",
+          "id": "5e6d5394-6508-4ce2-87ee-90388b1a6b9c",
+          "name": "classical crossover"
+         },
+         {
+          "disambiguation": "",
+          "count": 1,
+          "id": "53a3cea3-17af-4421-a07a-5824b540aeb5",
+          "name": "electronica"
+         },
+         {
+          "disambiguation": "",
+          "count": 2,
+          "id": "c73392a9-adaf-4ee4-b911-97a5892ac917",
+          "name": "gothic metal"
+         },
+         {
+          "id": "d9858aef-25bf-478b-b135-b900aa1f0fd1",
+          "name": "gothic rock",
+          "disambiguation": "",
+          "count": 2
+         },
+         {
+          "disambiguation": "",
+          "count": 1,
+          "id": "ffbc9907-c9be-4ace-876b-b7fd5b9d51f9",
+          "name": "industrial rock"
+         },
+         {
+          "id": "bbad9cda-bde2-448e-821c-7ebf85a54020",
+          "name": "nu metal",
+          "count": 1,
+          "disambiguation": ""
+         },
+         {
+          "name": "rock",
+          "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+          "disambiguation": "",
+          "count": 1
+         },
+         {
+          "name": "symphonic metal",
+          "id": "2a4cae89-5a5a-44b7-9cf8-bf92c38a31dc",
+          "count": 2,
+          "disambiguation": ""
+         }
+        ],
+        "country": "US",
+        "sort-name": "Lee, Amy",
+        "id": "7ee89158-3446-4044-bb88-0dcc4d4cd6c0",
+        "name": "Amy Lee"
+       },
+       "joinphrase": "",
+       "name": "Amy Lee"
+      }
+     ]
+    }
+   ],
+   "position": 1,
+   "track-offset": 0,
+   "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+   "discs": [
+    {
+     "offset-count": 9,
+     "sectors": 144900,
+     "id": "CQ8wb1Bkqn3aHjOJwVAGqqCBTiA-",
+     "offsets": [
+      150,
+      12509,
+      34422,
+      50547,
+      67087,
+      73556,
+      90059,
+      105773,
+      126661
+     ]
+    }
+   ]
+  }
+ ],
+ "status": "Official",
+ "asin": null,
+ "label-info": [
+  {
+   "label": {
+    "genres": [
+     {
+      "name": "alternative rock",
+      "id": "ceeaa283-5d7b-4202-8d1d-e25d116b2a18",
+      "disambiguation": "",
+      "count": 2
+     },
+     {
+      "id": "445dc48f-5233-4b4f-987f-867ff9ade836",
+      "name": "folk rock",
+      "disambiguation": "",
+      "count": 1
+     },
+     {
+      "count": 1,
+      "disambiguation": "",
+      "name": "heartland rock",
+      "id": "52856ec0-9f9b-45f4-ab09-1bb8cc0a98e4"
+     },
+     {
+      "id": "52faa157-6bad-4d86-a0ab-d4dec7d2513c",
+      "name": "hip hop",
+      "count": 1,
+      "disambiguation": ""
+     },
+     {
+      "count": 2,
+      "disambiguation": "",
+      "id": "ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7",
+      "name": "indie rock"
+     },
+     {
+      "count": 2,
+      "disambiguation": "",
+      "name": "psychedelic rock",
+      "id": "146ef761-5ad9-48b4-b0b3-483104f7da48"
+     },
+     {
+      "name": "rock",
+      "id": "0e3fc579-2d24-4f20-9dae-736e1ec78798",
+      "count": 2,
+      "disambiguation": ""
+     }
+    ],
+    "sort-name": "Columbia",
+    "name": "Columbia",
+    "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+    "label-code": 162,
+    "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+    "aliases": [
+     {
+      "name": "Columbia Records",
+      "end": null,
+      "sort-name": "Columbia Records",
+      "begin": null,
+      "locale": "en",
+      "ended": false,
+      "type": "Label name",
+      "primary": false,
+      "type-id": "3a1a0c48-d885-3b89-87b2-9e8a483c5675"
+     },
+     {
+      "begin": null,
+      "name": "Columbia US",
+      "sort-name": "Columbia US",
+      "end": null,
+      "primary": null,
+      "type-id": null,
+      "locale": null,
+      "type": null,
+      "ended": false
+     },
+     {
+      "locale": null,
+      "type": null,
+      "ended": false,
+      "primary": null,
+      "type-id": null,
+      "end": null,
+      "sort-name": "Columbia/Sony Music Entertainment (Germany) GmbH & Co. KG",
+      "name": "Columbia/Sony Music Entertainment (Germany) GmbH & Co. KG",
+      "begin": null
+     }
+    ],
+    "type": "Imprint",
+    "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+   },
+   "catalog-number": "19439804612"
+  }
+ ]
+}

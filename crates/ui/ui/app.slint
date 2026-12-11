@@ -1,0 +1,1642 @@
+// Main window: sidebar, main view, now-playing bar.
+
+import { AboutSlint, CheckBox, ComboBox, LineEdit, Palette, ScrollView } from "std-widgets.slint";
+import { Theme, ThemeMode } from "theme.slint";
+import { Button, ChoiceButton, FieldFrame, Heading, Icons, KeyFocus, Label, NavItem, SmallButton, Spinner } from "widgets.slint";
+import { AlbumItem, ArtistItem, MusicPage, MusicView, NowInfo, NowPlayingBar, NowPlayingPage, SongItem } from "music.slint";
+import { CoverItem, CoverPicker, Dialog, EditDialog, LyricsItem, LyricsPicker, ReleasePicker } from "dialogs.slint";
+import { SendAlbumItem, SendPage, SendRowKind, SendStageUi, ServerFormData } from "send.slint";
+import { CdPage, CdStageUi, CdTrackItem, DriveItem, QuestionKind, ReleaseItem, TrackKind, WaitingItem } from "cd.slint";
+
+export { Theme, ThemeMode, AlbumItem, ArtistItem, MusicView, NowInfo, SongItem }
+export { CdStageUi, CdTrackItem, DriveItem, LyricsItem, QuestionKind, ReleaseItem, TrackKind, WaitingItem }
+export { SendAlbumItem, SendRowKind }
+
+export enum Page { library, now-playing, cd, send, settings }
+
+// What the settings screen shows (filled from the core's SettingsView).
+export struct SettingsData {
+    music-folder: string,
+    check-for-updates: bool,
+    eject-when-done: bool,
+    rip-on-insert: bool,
+    fast-first: bool,
+    // 0 = paranoia 3 (most careful) ... 3 = paranoia 0.
+    paranoia-index: int,
+    gnudb-contact: string,
+    country: string,
+    // "AU": used when no country is typed.
+    computer-country: string,
+    // Preset labels, plus "Custom" when the pattern is none of them.
+    naming-labels: [string],
+    naming-index: int,
+    disc-folders: bool,
+    windows-safe-names: bool,
+    // Running on Windows: names are always Windows-safe, so no choice.
+    windows-safe-fixed: bool,
+    write-genres: bool,
+    original-year: bool,
+    // 0 Apple first, 1 Cover Art Archive first, 2 Cover Art Archive only.
+    cover-source: int,
+    cover-size-labels: [string],
+    cover-size-index: int,
+    cover-file: bool,
+    cover-embed: bool,
+    lyrics-when-ripping: bool,
+    lyrics-file: bool,
+    lyrics-embed: bool,
+    prefer-synced: bool,
+    // "3 times" ...; the index of the one in use.
+    retry-labels: [string],
+    retry-index: int,
+    // "No limit", "1 MB/s" ..., "Custom" (last).
+    speed-labels: [string],
+    speed-index: int,
+    // A speed of one's own, in MB/s ("3.5"); empty when a listed one is used.
+    speed-custom: string,
+    // Chosen programs; empty: the included one.
+    cyanrip-path: string,
+    rclone-path: string,
+    detailed-log: bool,
+    // "Normal", "Large" ...; the one in use.
+    text-size-labels: [string],
+    text-size-index: int,
+}
+
+component Hint inherits Text {
+    color: Theme.text-muted;
+    font-size: Theme.font-small;
+    wrap: word-wrap;
+}
+
+// A check box on its own line (the std one would stretch the row).
+component Check inherits HorizontalLayout {
+    in property <string> text;
+    in property <bool> checked;
+    callback toggled(bool);
+    alignment: start;
+    CheckBox {
+        text: root.text;
+        checked: root.checked;
+        toggled => { root.toggled(self.checked); }
+    }
+}
+
+// A control with its explanation under it.
+component Setting inherits VerticalLayout {
+    in property <string> hint;
+    spacing: Theme.space-xs;
+    @children
+    if root.hint != "": Hint { text: root.hint; }
+}
+
+// One part of the settings: a card whose title opens and closes it. Closed,
+// it shows a one-line summary of what is set.
+component SettingsGroup inherits Rectangle {
+    in property <string> title;
+    in property <string> summary;
+    in-out property <bool> open;
+    background: Theme.surface;
+    border-radius: Theme.radius-m;
+    border-width: Theme.border-width;
+    border-color: Theme.border;
+    clip: true;
+    VerticalLayout {
+        Rectangle {
+            height: Theme.settings-header-height;
+            accessible-role: button;
+            accessible-label: root.title;
+            accessible-expandable: true;
+            accessible-expanded: root.open;
+            accessible-action-default => { root.open = !root.open; }
+            accessible-action-expand => { root.open = !root.open; }
+            background: hta.has-hover ? Theme.surface-raised : transparent;
+            hta := TouchArea {
+                mouse-cursor: pointer;
+                clicked => { root.open = !root.open; }
+            }
+            KeyFocus { activated => { root.open = !root.open; } }
+            HorizontalLayout {
+                padding-left: Theme.space-m;
+                padding-right: Theme.space-m;
+                spacing: Theme.space-m;
+                VerticalLayout {
+                    alignment: center;
+                    spacing: Theme.space-xs;
+                    horizontal-stretch: 1;
+                    min-width: 0;
+                    Text {
+                        text: root.title;
+                        color: Theme.text;
+                        font-weight: Theme.weight-bold;
+                        accessible-role: none;
+                    }
+                    if root.summary != "": Text {
+                        text: root.summary;
+                        color: Theme.text-muted;
+                        font-size: Theme.font-small;
+                        overflow: elide;
+                        accessible-role: none;
+                    }
+                }
+                VerticalLayout {
+                    alignment: center;
+                    Path {
+                        width: Theme.icon-size;
+                        height: Theme.icon-size;
+                        viewbox-width: 24;
+                        viewbox-height: 24;
+                        commands: root.open ? Icons.collapse : Icons.expand;
+                        fill: Theme.text-muted;
+                        stroke-width: 0;
+                        accessible-role: none;
+                    }
+                }
+            }
+        }
+        body := Rectangle {
+            height: root.open ? inner.preferred-height : 0;
+            animate height { duration: Theme.pop-animation; easing: ease-out; }
+            clip: true;
+            inner := VerticalLayout {
+                y: 0;
+                height: self.preferred-height;
+                visible: root.open || body.height > 0;
+                padding-left: Theme.space-m;
+                padding-right: Theme.space-m;
+                padding-top: Theme.space-s;
+                padding-bottom: Theme.space-m;
+                spacing: Theme.space-m;
+                @children
+            }
+        }
+    }
+}
+
+// One of the included programs: what is used, Choose..., and back to the
+// included copy.
+component ToolRow inherits HorizontalLayout {
+    in property <string> name;
+    in property <string> path;
+    callback choose();
+    callback reset();
+    alignment: start;
+    spacing: Theme.space-m;
+    Label {
+        text: root.name;
+        width: Theme.settings-label-width;
+        vertical-alignment: center;
+    }
+    Label {
+        text: root.path != "" ? root.path : "The included copy";
+        width: Theme.settings-field-width;
+        vertical-alignment: center;
+        overflow: elide;
+    }
+    HorizontalLayout {
+        spacing: Theme.space-s;
+        Button {
+            text: "Choose...";
+            accessible-label: "Choose your own " + root.name;
+            clicked => { root.choose(); }
+        }
+        if root.path != "": Button {
+            text: "Use the included one";
+            accessible-label: "Use the included " + root.name;
+            clicked => { root.reset(); }
+        }
+    }
+}
+
+// A label and its control on one line.
+component LabelledRow inherits HorizontalLayout {
+    in property <string> label;
+    alignment: start;
+    spacing: Theme.space-m;
+    Label {
+        text: root.label;
+        width: Theme.settings-label-width;
+        vertical-alignment: center;
+    }
+    @children
+}
+
+component SettingsPage inherits ScrollView {
+    in property <string> app-name;
+    in property <string> app-version;
+    in property <SettingsData> data;
+    callback theme-selected(ThemeMode);
+    // Keys: see `setting_bool`, `setting_text`, `setting_index` in lib.rs.
+    callback setting-bool(string, bool);
+    callback setting-text(string, string);
+    callback setting-index(string, int);
+    callback choose-music-folder();
+    // Advanced: a program in place of an included one (setting key).
+    callback choose-tool(string);
+    callback open-log-folder();
+    callback rebuild-library();
+    // "Custom" picked for the speed limit, before a number is typed.
+    property <bool> speed-other;
+    // "Send to server": where music goes ("" when not set up).
+    in property <string> server-text;
+    callback change-server();
+    callback forget-server();
+    // Where to report problems, and copying what helps with a report.
+    in property <string> issues-url;
+    callback copy-diagnostics();
+    property <[string]> paranoia: ["Paranoia 3: most careful (slowest)", "Paranoia 2", "Paranoia 1", "Paranoia 0: no re-reads (fastest)"];
+    property <[string]> cover-sources: ["Apple Music first", "Cover Art Archive first", "Cover Art Archive only"];
+    VerticalLayout {
+        alignment: start;
+        spacing: Theme.space-m;
+        padding-right: Theme.space-m;
+        padding-bottom: Theme.space-l;
+        Heading { text: "Settings"; }
+
+        SettingsGroup {
+            title: "Music folder";
+            summary: root.data.music-folder;
+            Setting {
+                hint: "Ripped albums go here, and this is the music the app shows.";
+                HorizontalLayout {
+                    spacing: Theme.space-s;
+                    Label {
+                        text: root.data.music-folder;
+                        vertical-alignment: center;
+                        overflow: elide;
+                        horizontal-stretch: 1;
+                        min-width: 0;
+                    }
+                    Button { text: "Choose..."; clicked => { root.choose-music-folder(); } }
+                }
+            }
+        }
+
+        SettingsGroup {
+            title: "Appearance";
+            summary: (Theme.mode == ThemeMode.system ? "Same as computer" : Theme.mode == ThemeMode.light ? "Light" : "Dark")
+                + " · " + root.data.text-size-labels[root.data.text-size-index] + " text";
+            HorizontalLayout {
+                alignment: start;
+                spacing: Theme.space-s;
+                ChoiceButton {
+                    text: "Same as computer";
+                    chosen: Theme.mode == ThemeMode.system;
+                    clicked => { root.theme-selected(ThemeMode.system); }
+                }
+                ChoiceButton {
+                    text: "Light";
+                    chosen: Theme.mode == ThemeMode.light;
+                    clicked => { root.theme-selected(ThemeMode.light); }
+                }
+                ChoiceButton {
+                    text: "Dark";
+                    chosen: Theme.mode == ThemeMode.dark;
+                    clicked => { root.theme-selected(ThemeMode.dark); }
+                }
+            }
+            LabelledRow {
+                label: "Text size";
+                ComboBox {
+                    width: Theme.settings-field-width;
+                    model: root.data.text-size-labels;
+                    current-index: root.data.text-size-index;
+                    accessible-label: "Text size";
+                    selected => { root.setting-index("text-size", self.current-index); }
+                }
+            }
+        }
+
+        SettingsGroup {
+            title: "Ripping";
+            summary: root.paranoia[root.data.paranoia-index] + (root.data.eject-when-done ? " · eject when done" : "");
+            Check {
+                text: "Eject the CD when the rip is done";
+                checked: root.data.eject-when-done;
+                toggled(on) => { root.setting-bool("eject", on); }
+            }
+            Check {
+                text: "Start ripping as soon as a CD is put in";
+                checked: root.data.rip-on-insert;
+                toggled(on) => { root.setting-bool("rip-on-insert", on); }
+            }
+            Setting {
+                hint: "CDs AccurateRip doesn't know are always read carefully, since nothing can confirm a fast read.";
+                Check {
+                    text: "Rip fast, then re-read carefully only what AccurateRip can't confirm";
+                    checked: root.data.fast-first;
+                    toggled(on) => { root.setting-bool("fast-first", on); }
+                }
+            }
+            LabelledRow {
+                label: "Careful reading";
+                ComboBox {
+                    width: Theme.settings-field-width;
+                    model: root.paranoia;
+                    current-index: root.data.paranoia-index;
+                    accessible-label: "Careful reading (paranoia)";
+                    selected => { root.setting-index("paranoia", self.current-index); }
+                }
+            }
+            Setting {
+                hint: "How often a spot the drive can't read is read again before the app gives up on it. More tries take longer on a scratched CD.";
+                LabelledRow {
+                    label: "Try again";
+                    ComboBox {
+                        width: Theme.settings-field-width;
+                        model: root.data.retry-labels;
+                        current-index: root.data.retry-index;
+                        accessible-label: "How often to try again";
+                        selected => { root.setting-index("retries", self.current-index); }
+                    }
+                }
+            }
+        }
+
+        SettingsGroup {
+            title: "File names";
+            summary: root.data.naming-labels[root.data.naming-index];
+            LabelledRow {
+                label: "Name files";
+                ComboBox {
+                    width: Theme.settings-field-width;
+                    model: root.data.naming-labels;
+                    current-index: root.data.naming-index;
+                    accessible-label: "File names";
+                    selected => { root.setting-index("naming", self.current-index); }
+                }
+            }
+            Check {
+                text: "Albums with several CDs get a folder per CD (Disc 2/01 - Title)";
+                checked: root.data.disc-folders;
+                toggled(on) => { root.setting-bool("disc-folders", on); }
+            }
+            if !root.data.windows-safe-fixed: Check {
+                text: "Names that work on Windows and network shares";
+                checked: root.data.windows-safe-names;
+                toggled(on) => { root.setting-bool("windows-safe", on); }
+            }
+        }
+
+        SettingsGroup {
+            title: "Album info";
+            summary: "MusicBrainz" + (root.data.gnudb-contact != "" ? ", then GnuDB" : "")
+                + (root.data.write-genres ? " · genres" : "");
+            Setting {
+                hint: "CDs are looked up on MusicBrainz first (what Picard uses). CDs it does not know are looked up in GnuDB, the database K3b uses, which needs your email with every lookup. Leave it empty to not use GnuDB.";
+                LabelledRow {
+                    label: "Email for GnuDB";
+                    FieldFrame {
+                        LineEdit {
+                            width: Theme.settings-field-width;
+                            placeholder-text: "you@example.com";
+                            accessible-label: "Email for GnuDB";
+                            text: root.data.gnudb-contact;
+                            accepted(t) => { root.setting-text("gnudb", t); }
+                            edited(t) => { if (t == "") { root.setting-text("gnudb", t); } }
+                        }
+                    }
+                }
+            }
+            Setting {
+                hint: "When a CD came out in several countries, prefer this one (two letters, like AU or GR). Empty: "
+                    + (root.data.computer-country == "" ? "none" : "this computer's, " + root.data.computer-country) + ".";
+                LabelledRow {
+                    label: "Country";
+                    FieldFrame {
+                        LineEdit {
+                            width: Theme.settings-short-field-width;
+                            placeholder-text: root.data.computer-country;
+                            accessible-label: "Preferred country";
+                            text: root.data.country;
+                            accepted(t) => { root.setting-text("country", t); }
+                            edited(t) => { if (t == "") { root.setting-text("country", t); } }
+                        }
+                    }
+                }
+            }
+            Check {
+                text: "Write genres";
+                checked: root.data.write-genres;
+                toggled(on) => { root.setting-bool("genres", on); }
+            }
+            Check {
+                text: "Use the year the album first came out in folder names";
+                checked: root.data.original-year;
+                toggled(on) => { root.setting-bool("original-year", on); }
+            }
+        }
+
+        SettingsGroup {
+            title: "Covers";
+            summary: root.cover-sources[root.data.cover-source] + " · " + root.data.cover-size-labels[root.data.cover-size-index];
+            LabelledRow {
+                label: "Get covers from";
+                ComboBox {
+                    width: Theme.settings-field-width;
+                    model: root.cover-sources;
+                    current-index: root.data.cover-source;
+                    accessible-label: "Where covers come from";
+                    selected => { root.setting-index("cover-source", self.current-index); }
+                }
+            }
+            LabelledRow {
+                label: "Size";
+                ComboBox {
+                    width: Theme.settings-short-field-width;
+                    model: root.data.cover-size-labels;
+                    current-index: root.data.cover-size-index;
+                    accessible-label: "Cover size";
+                    selected => { root.setting-index("cover-size", self.current-index); }
+                }
+            }
+            Check {
+                text: "Save cover.jpg in the album folder";
+                checked: root.data.cover-file;
+                toggled(on) => { root.setting-bool("cover-file", on); }
+            }
+            Check {
+                text: "Put the cover inside every song file";
+                checked: root.data.cover-embed;
+                toggled(on) => { root.setting-bool("cover-embed", on); }
+            }
+        }
+
+        SettingsGroup {
+            title: "Lyrics";
+            summary: !root.data.lyrics-when-ripping ? "Not added when ripping"
+                : root.data.lyrics-file && root.data.lyrics-embed ? "Beside and inside the songs"
+                : root.data.lyrics-file ? "Saved beside the songs"
+                : root.data.lyrics-embed ? "Inside the song files" : "Not saved";
+            Check {
+                text: "Add lyrics when ripping";
+                checked: root.data.lyrics-when-ripping;
+                toggled(on) => { root.setting-bool("lyrics-ripping", on); }
+            }
+            Check {
+                text: "Save lyrics as files next to the songs (.lrc, or .txt when not synced)";
+                checked: root.data.lyrics-file;
+                toggled(on) => { root.setting-bool("lyrics-file", on); }
+            }
+            Check {
+                text: "Put the lyrics inside the song files";
+                checked: root.data.lyrics-embed;
+                toggled(on) => { root.setting-bool("lyrics-embed", on); }
+            }
+            Check {
+                text: "Prefer lyrics that follow along with the song (synced)";
+                checked: root.data.prefer-synced;
+                toggled(on) => { root.setting-bool("prefer-synced", on); }
+            }
+        }
+
+        SettingsGroup {
+            title: "Server";
+            summary: root.server-text != "" ? root.server-text : "Not set up";
+            Setting {
+                hint: "Where \"Send to server\" copies your music. Nothing on the server is ever deleted.";
+                HorizontalLayout {
+                    spacing: Theme.space-s;
+                    alignment: start;
+                    Button {
+                        text: root.server-text != "" ? "Change server" : "Set up server";
+                        clicked => { root.change-server(); }
+                    }
+                    if root.server-text != "": Button {
+                        text: "Forget server";
+                        clicked => { root.forget-server(); }
+                    }
+                }
+            }
+            Setting {
+                hint: "Limit the speed so sending doesn't slow down the rest of your network.";
+                LabelledRow {
+                    label: "Speed limit";
+                    speed-box := ComboBox {
+                        width: Theme.settings-field-width;
+                        model: root.data.speed-labels;
+                        current-index: root.data.speed-index;
+                        accessible-label: "Speed limit for sending";
+                        selected => {
+                            // "Custom": the box for a number shows; nothing
+                            // changes until one is typed.
+                            root.speed-other = self.current-index == root.data.speed-labels.length - 1;
+                            if (!root.speed-other) {
+                                root.setting-index("speed", self.current-index);
+                            }
+                        }
+                    }
+                }
+                if root.speed-other || root.data.speed-index == root.data.speed-labels.length - 1: LabelledRow {
+                    label: "";
+                    FieldFrame {
+                        LineEdit {
+                            width: Theme.settings-short-field-width;
+                            placeholder-text: "3.5";
+                            accessible-label: "Speed limit in megabytes per second";
+                            text: root.data.speed-custom;
+                            // Used as soon as it is a number; Enter also
+                            // says what is wrong with anything else.
+                            edited(t) => { root.setting-text("speed-typing", t); }
+                            accepted(t) => { root.setting-text("speed", t); }
+                        }
+                    }
+                    Label { text: "MB/s"; vertical-alignment: center; }
+                }
+            }
+        }
+
+        SettingsGroup {
+            title: "Advanced";
+            summary: root.data.cyanrip-path == "" && root.data.rclone-path == "" ? "Included programs" : "Own programs chosen";
+            Setting {
+                hint: "The app uses the copies of cyanrip (CD reading) and rclone (sending) that come with it. You can choose your own instead; it's used from the next start.";
+                ToolRow {
+                    name: "cyanrip";
+                    path: root.data.cyanrip-path;
+                    choose => { root.choose-tool("cyanrip-path"); }
+                    reset => { root.setting-text("cyanrip-path", ""); }
+                }
+                ToolRow {
+                    name: "rclone";
+                    path: root.data.rclone-path;
+                    choose => { root.choose-tool("rclone-path"); }
+                    reset => { root.setting-text("rclone-path", ""); }
+                }
+            }
+            Setting {
+                hint: "Writes more detail to the log, for tracking down a problem. Used from the next start.";
+                Check {
+                    text: "Detailed log";
+                    checked: root.data.detailed-log;
+                    toggled(on) => { root.setting-bool("detailed-log", on); }
+                }
+            }
+            HorizontalLayout {
+                alignment: start;
+                spacing: Theme.space-s;
+                Button { text: "Open log folder"; clicked => { root.open-log-folder(); } }
+                Button { text: "Rebuild library"; clicked => { root.rebuild-library(); } }
+            }
+            Hint { text: "Rebuild library: if albums are missing or shown wrongly, the app reads your music folder again from scratch. Your music files are not changed."; }
+        }
+
+        SettingsGroup {
+            title: "About";
+            summary: root.app-name + ", version " + root.app-version;
+            Hint {
+                text: root.app-name + " is free software: you can share and change it under the GNU General Public License, version 3 or later. It comes with no warranty.";
+            }
+            Hint {
+                text: "CD reading uses cyanrip (LGPL-2.1) and copying to your server uses rclone (MIT). Both are included as separate programs; their licences and source links are in the licences folder.";
+            }
+            Check {
+                text: "Check for a new version when the app starts";
+                checked: root.data.check-for-updates;
+                toggled(on) => { root.setting-bool("updates", on); }
+            }
+            Setting {
+                hint: "Something not working? Copy the diagnostics and paste them into a report at " + root.issues-url + ".";
+                HorizontalLayout {
+                    alignment: start;
+                    Button { text: "Copy diagnostics"; clicked => { root.copy-diagnostics(); } }
+                }
+            }
+            HorizontalLayout {
+                alignment: start;
+                AboutSlint { }
+            }
+        }
+    }
+}
+
+// The first start: three short questions (music folder, look, server).
+// Everything here can be changed later in Settings.
+component Welcome inherits Dialog {
+    in property <string> app-name;
+    in property <string> music-folder;
+    in property <[string]> text-size-labels;
+    in property <int> text-size-index;
+    callback text-size-selected(int);
+    in-out property <int> step;
+    callback choose-music-folder();
+    callback theme-selected(ThemeMode);
+    // true: open the server set-up next.
+    callback finished(bool);
+    VerticalLayout {
+        padding: Theme.space-l;
+        spacing: Theme.space-m;
+        Hint { text: "Step " + (root.step + 1) + " of 3"; }
+        if root.step == 0: VerticalLayout {
+            spacing: Theme.space-m;
+            Heading { text: "Welcome to " + root.app-name; }
+            Label {
+                text: "It copies your CDs to your computer with the album details, covers and lyrics, plays them, and can send them to your music server.";
+                wrap: word-wrap;
+            }
+            Label { text: "Where should your music go?"; font-weight: Theme.weight-bold; }
+            HorizontalLayout {
+                spacing: Theme.space-s;
+                Label {
+                    text: root.music-folder;
+                    vertical-alignment: center;
+                    overflow: elide;
+                    horizontal-stretch: 1;
+                    min-width: 0;
+                }
+                Button { text: "Choose..."; clicked => { root.choose-music-folder(); } }
+            }
+            Hint { text: "Ripped albums go here, and the app shows the music already in this folder."; }
+        }
+        if root.step == 1: VerticalLayout {
+            spacing: Theme.space-m;
+            Heading { text: "How should it look?"; }
+            HorizontalLayout {
+                alignment: start;
+                spacing: Theme.space-s;
+                ChoiceButton {
+                    text: "Same as computer";
+                    chosen: Theme.mode == ThemeMode.system;
+                    clicked => { root.theme-selected(ThemeMode.system); }
+                }
+                ChoiceButton {
+                    text: "Light";
+                    chosen: Theme.mode == ThemeMode.light;
+                    clicked => { root.theme-selected(ThemeMode.light); }
+                }
+                ChoiceButton {
+                    text: "Dark";
+                    chosen: Theme.mode == ThemeMode.dark;
+                    clicked => { root.theme-selected(ThemeMode.dark); }
+                }
+            }
+            HorizontalLayout {
+                alignment: start;
+                spacing: Theme.space-m;
+                Label { text: "Text size"; vertical-alignment: center; }
+                ComboBox {
+                    width: Theme.settings-short-field-width * 1.5;
+                    model: root.text-size-labels;
+                    current-index: root.text-size-index;
+                    accessible-label: "Text size";
+                    selected => { root.text-size-selected(self.current-index); }
+                }
+            }
+        }
+        if root.step == 2: VerticalLayout {
+            spacing: Theme.space-m;
+            Heading { text: "Do you have a music server?"; }
+            Label {
+                text: "If you have a music server such as Navidrome, the app can copy your music to it. You can also set this up later in Settings.";
+                wrap: word-wrap;
+            }
+        }
+        HorizontalLayout {
+            spacing: Theme.space-s;
+            if root.step > 0: Button {
+                text: "Back";
+                accessible-label: "Previous step";
+                clicked => { root.step -= 1; }
+            }
+            Rectangle { horizontal-stretch: 1; }
+            if root.step < 2: Button {
+                text: "Next";
+                accessible-label: "Next step";
+                primary: true;
+                clicked => { root.step += 1; }
+            }
+            if root.step == 2: Button {
+                text: "Not now";
+                clicked => { root.finished(false); }
+            }
+            if root.step == 2: Button {
+                text: "Set up server";
+                primary: true;
+                clicked => { root.finished(true); }
+            }
+        }
+    }
+}
+
+export component AppWindow inherits Window {
+    in property <string> app-name;
+    in property <string> app-version;
+    in-out property <Page> page: Page.library;
+
+    // The app's theme, and the same scheme for the built-in text boxes and
+    // drop-downs, which follow Slint's Palette rather than Theme (without
+    // this a Dark pick on a light Windows showed light-grey boxes).
+    // `unknown` hands the palette back to the OS for "System".
+    public function set-theme(mode: ThemeMode) {
+        Theme.mode = mode;
+        Palette.color-scheme = mode == ThemeMode.dark ? ColorScheme.dark
+            : mode == ThemeMode.light ? ColorScheme.light : ColorScheme.unknown;
+    }
+    // For tests: whether the built-in widgets are in their dark scheme.
+    out property <bool> palette-dark: Palette.color-scheme == ColorScheme.dark;
+
+    // Plain-words problem banner; empty text hides it.
+    in property <string> problem-text;
+    in property <string> problem-action-text;
+
+    callback theme-selected(ThemeMode);
+    in property <SettingsData> settings;
+    callback setting-bool(string, bool);
+    callback setting-text(string, string);
+    callback setting-index(string, int);
+    callback choose-music-folder();
+    // The folder picker's answer (from its thread).
+    callback music-folder-picked(string);
+    callback choose-tool(string);
+    // (setting key, path)
+    callback tool-picked(string, string);
+    callback open-log-folder();
+    callback rebuild-library();
+    // The first-run welcome.
+    in-out property <bool> welcome-open;
+    in-out property <int> welcome-step;
+    callback welcome-done();
+    // Plain-words notice ("Lyrics added to Helena"); empty hides it.
+    in-out property <string> notice-text;
+    // A newer version on GitHub ("0.2.0"); empty hides its banner.
+    in-out property <string> update-version;
+    callback open-download-page();
+    // Where to report problems.
+    in property <string> issues-url;
+    // Copy a report for the issues page (the app gathers it).
+    callback copy-diagnostics();
+    // Puts text on the clipboard. Slint offers this only through a text
+    // field, so a hidden one holds the text while it is copied.
+    function open-server-setup() {
+        root.send-editing = true;
+        root.page = Page.send;
+        root.send-opened();
+    }
+    public function copy-text(text: string) {
+        clipboard.text = text;
+        clipboard.select-all();
+        clipboard.copy();
+        clipboard.text = "";
+    }
+    // What is being looked up or saved now ("Looking up releases..."),
+    // shown with a spinner; empty: nothing.
+    in property <string> working-text;
+    // The lookup a click started and its answer is awaited ("lyrics:5",
+    // "covers:3", "cd-covers", "search"...): more clicks are ignored, and
+    // a spinner shows where it was clicked. Set and cleared by the bridge.
+    in-out property <string> loading;
+    // The words of the picker's own search (empty: the usual list).
+    in-out property <string> searched;
+    callback search-lyrics(int, string);
+    callback search-covers(int, string);
+    // Album view fixes (the forms are drawn over the whole window)
+    in property <[ReleaseItem]> album-releases;
+    in property <string> album-release-chosen;
+    in-out property <bool> album-releases-open;
+    in-out property <int> editing-song: -1;
+    in-out property <bool> editing-album;
+    callback find-lyrics(int);
+    callback download-lyrics(int);
+    callback download-all-lyrics();
+    in property <int> album-missing-lyrics;
+    callback edit-song(int, string, string, string);
+    callback edit-album(int, string, string, string, string);
+    callback album-releases-wanted(int);
+    callback use-album-release(int, string);
+    // Lyrics picker
+    in-out property <bool> lyrics-open;
+    in property <int> lyrics-song-id;
+    in property <string> lyrics-song-title;
+    in property <[LyricsItem]> lyrics-choices;
+    callback use-lyrics(int, int);
+    // Cover picker (click the album's cover)
+    in-out property <bool> covers-open;
+    in property <int> covers-album-id;
+    in property <string> covers-album-title;
+    in property <[CoverItem]> cover-choices;
+    callback covers-wanted(int);
+    callback use-cover(int, int);
+    // Opens the system's file picker; the answer comes through `cover-file-picked`.
+    callback choose-cover-file(int);
+    callback cover-file-picked(int, string);
+    callback problem-action-clicked();
+    callback problem-dismissed();
+
+    // Music
+    in-out property <MusicView> music-view: MusicView.albums;
+    in property <string> library-status;
+    in property <[AlbumItem]> albums;
+    in-out property <int> album-sort;
+    in property <[SongItem]> songs;
+    in-out property <int> song-sort;
+    in property <[ArtistItem]> artists;
+    in-out property <int> artist-sort;
+    in property <string> artist;
+    in property <[AlbumItem]> artist-albums;
+    in property <AlbumItem> album;
+    in property <[SongItem]> album-songs;
+    in-out property <string> album-search;
+    in-out property <string> song-search;
+    in-out property <string> artist-search;
+    callback music-view-opened(MusicView);
+    callback list-changed();
+    callback open-album(int);
+    callback open-artist(string);
+    callback play-album(int, int, bool);
+    callback play-song(int);
+    callback rescan();
+
+    // CD screen
+    in property <[DriveItem]> cd-drives;
+    in property <int> cd-drive-index;
+    in-out property <bool> cd-picking;
+    in-out property <bool> cd-naming;
+    in property <CdStageUi> cd-stage;
+    in property <string> cd-status;
+    in property <bool> cd-looking-up;
+    in property <bool> cd-can-eject;
+    callback cd-eject();
+    // The drive shown is empty with its tray open: "Close the tray".
+    in property <bool> cd-tray-open;
+    callback cd-close-tray();
+    // "Change cover" on the CD screen (answer: the cover picker opens).
+    callback cd-covers-wanted();
+    in property <string> cd-problem;
+    in property <bool> cd-problem-diagnostics;
+    in property <string> cd-summary;
+    in property <bool> cd-has-album;
+    in property <string> cd-album-title;
+    in property <string> cd-album-artist;
+    in property <string> cd-album-detail;
+    in property <image> cd-cover;
+    in property <bool> cd-has-cover;
+    in property <[CdTrackItem]> cd-tracks;
+    // Another disc of the set is in the music folder ("" when not).
+    in property <string> cd-join-text;
+    // The album or this CD is already in the music folder ("" when not),
+    // and the album to open (-1: none). Rip asks first.
+    in property <string> cd-already-text;
+    in property <string> cd-warning-text;
+    in property <bool> cd-drive-gone;
+    in property <bool> cd-checking;
+    in property <int> cd-already-album: -1;
+    in-out property <bool> cd-rip-warning;
+    in property <bool> cd-track-states;
+    in property <bool> cd-can-rip;
+    in property <string> cd-rip-label: "Rip";
+    in property <float> cd-rip-progress: -1;
+    in property <[ReleaseItem]> cd-choices;
+    in property <string> cd-chosen-id;
+    in property <bool> cd-ask-names;
+    in property <QuestionKind> cd-question;
+    in property <string> cd-question-text;
+    in property <[WaitingItem]> cd-waiting;
+    callback cd-drive-selected(int);
+    callback cd-track-toggled(int, bool);
+    callback cd-rip();
+    callback cd-stop();
+    callback cd-choose(string);
+    callback cd-own-names(string, string);
+    callback cd-answer-keep();
+    callback cd-answer-again();
+    callback cd-answer-replace();
+    callback cd-answer-skip();
+    callback cd-dismiss();
+    callback cd-read-again();
+    callback cd-retry-waiting();
+    callback cd-open-waiting(string);
+    callback cd-join();
+    callback cd-skip-join();
+
+    // Playback
+    in property <NowInfo> now;
+    in property <float> progress;
+    in property <string> position-text;
+    in property <string> duration-text;
+    in property <[string]> lyrics;
+    in property <bool> lyrics-synced;
+    in property <int> lyric-line: -1;
+    // The line the Now Playing page shows as sung. It follows `lyric-line`
+    // a moment after each change, and is re-sent when the page opens, so
+    // the page scrolls to it once its lines are laid out.
+    property <int> shown-lyric-line: -1;
+    lyric-follow := Timer {
+        interval: Theme.lyric-follow-delay;
+        running: false;
+        triggered => {
+            self.running = false;
+            root.shown-lyric-line = root.lyric-line;
+        }
+    }
+    changed lyric-line => { lyric-follow.running = true; }
+    changed page => {
+        if (root.page == Page.now-playing) {
+            root.shown-lyric-line = -1;
+            lyric-follow.running = true;
+        }
+    }
+    callback toggle-pause();
+    callback next();
+    callback previous();
+    callback seek(float);
+    callback volume(float);
+    callback shuffle-clicked();
+    callback repeat-clicked();
+    callback lyric-clicked(int);
+
+    // The sidebar shows only its icons.
+    in-out property <bool> sidebar-collapsed: false;
+    // A folded sidebar's name for the icon under the pointer, shown to its
+    // right at once (no tooltip delay), and where.
+    property <string> nav-tip;
+    property <length> nav-tip-y;
+    function nav-hover(on: bool, name: string, y: length) {
+        if (on && root.sidebar-collapsed) {
+            root.nav-tip = name;
+            root.nav-tip-y = y;
+        } else if (!on && root.nav-tip == name) {
+            root.nav-tip = "";
+        }
+    }
+    // "Send to server".
+    in property <SendStageUi> send-stage;
+    in property <string> send-server-text;
+    in property <ServerFormData> send-server;
+    in property <bool> send-has-server;
+    in property <bool> send-has-password;
+    in property <string> send-default-key-file;
+    in property <string> send-status;
+    in property <string> send-detail;
+    in property <string> send-notice;
+    in property <bool> send-bringing;
+    in property <string> send-setup-problem;
+    in property <bool> send-setup-diagnostics;
+    in property <bool> send-detail-diagnostics;
+    in property <string> send-warning;
+    in property <string> send-copy-label;
+    in property <float> send-progress: -1;
+    in property <string> send-progress-text;
+    in property <string> send-last-sent;
+    in property <[string]> send-problems;
+    in property <[SendAlbumItem]> send-albums;
+    in property <string> send-list-title;
+    in property <bool> send-stopped;
+    in-out property <bool> send-editing;
+    callback send-opened();
+    // "Quit anyway?" when the window is closed during a rip or a send.
+    in-out property <bool> quit-asking;
+    in property <string> quit-text;
+    callback quit-anyway();
+    callback send-save-server(ServerFormData, string);
+    callback send-forget-server();
+    callback send-check-again();
+    callback send-start();
+    callback send-stop();
+    // "Bring music from the server?": what would be copied ("" when
+    // nothing was found to copy). Asked when its copy button is pressed.
+    in property <string> send-fetch-text;
+    in property <string> send-newer;
+    in property <string> send-removing;
+    in property <string> send-trash-text;
+    in property <string> send-trash-confirm;
+    in-out property <bool> send-trash-asking;
+    callback send-anyway();
+    callback send-empty-trash();
+    in-out property <bool> send-fetch-asking;
+    callback send-fetch();
+    callback send-fetch-yes();
+    callback send-fetch-no();
+
+    // Now Playing fills the window (no sidebar); leaving it goes back to this page.
+    property <Page> page-before-full: Page.library;
+    property <bool> full-view: root.page == Page.now-playing;
+    // A small window (covers shrink).
+    property <bool> compact: root.width < Theme.compact-width || root.height < Theme.compact-height;
+
+    title: app-name;
+    preferred-width: Theme.window-width;
+    preferred-height: Theme.window-height;
+    min-width: Theme.window-min-width;
+    min-height: Theme.window-min-height;
+    background: Theme.bg;
+    default-font-size: Theme.font-body;
+
+    // Now Playing: the cover's colours stretched behind everything, under
+    // a veil so the words stay readable.
+    if root.full-view && root.now.has-wash: Rectangle {
+        x: 0;
+        y: 0;
+        width: root.width;
+        height: root.height;
+        Image {
+            width: parent.width;
+            height: parent.height;
+            source: root.now.wash;
+            image-fit: fill;
+            image-rendering: smooth;
+            accessible-role: none;
+        }
+        Rectangle { background: Theme.now-wash-veil; }
+    }
+
+    // Placed, not laid out: the window's size comes from its min/preferred
+    // sizes above, so `compact` can follow the window without a loop.
+    VerticalLayout {
+        x: 0;
+        y: 0;
+        width: root.width;
+        height: root.height;
+        HorizontalLayout {
+            vertical-stretch: 1;
+            // Sidebar (hidden while Now Playing fills the screen). Places
+            // at the top, the rest at the bottom; it folds to its icons.
+            if !root.full-view: Rectangle {
+                width: root.sidebar-collapsed ? Theme.sidebar-collapsed-width : Theme.sidebar-width;
+                animate width { duration: Theme.sidebar-animation; easing: ease-in-out; }
+                background: Theme.surface;
+                clip: true;
+                VerticalLayout {
+                    padding: Theme.space-s;
+                    spacing: Theme.space-xs;
+                    // The app's name, centred; folded, a small "CD" badge.
+                    // The name keeps the open sidebar's width, so it never
+                    // re-wraps while the sidebar slides: it is hidden at
+                    // once when folding and fades in once open again.
+                    Rectangle {
+                        height: Theme.sidebar-header-height;
+                        Text {
+                            x: Theme.space-xs;
+                            width: Theme.sidebar-width - 2 * Theme.space-s - 2 * Theme.space-xs;
+                            text: root.app-name;
+                            color: Theme.text;
+                            font-size: Theme.font-app-name;
+                            font-weight: Theme.weight-bold;
+                            horizontal-alignment: center;
+                            vertical-alignment: center;
+                            wrap: word-wrap;
+                            opacity: root.sidebar-collapsed ? 0 : 1;
+                            animate opacity {
+                                duration: root.sidebar-collapsed ? 0ms : Theme.sidebar-animation;
+                                delay: root.sidebar-collapsed ? 0ms : Theme.sidebar-animation;
+                            }
+                        }
+                        Rectangle {
+                            x: (Theme.sidebar-collapsed-width - 2 * Theme.space-s - self.width) / 2;
+                            width: Theme.sidebar-badge-size;
+                            height: Theme.sidebar-badge-size;
+                            border-radius: Theme.radius-m;
+                            background: Theme.accent;
+                            opacity: root.sidebar-collapsed ? 1 : 0;
+                            animate opacity {
+                                duration: root.sidebar-collapsed ? Theme.sidebar-animation : 0ms;
+                            }
+                            accessible-role: none;
+                            Text {
+                                text: "CD";
+                                color: Theme.on-accent;
+                                font-size: Theme.font-body;
+                                font-weight: Theme.weight-bold;
+                                accessible-role: none;
+                            }
+                        }
+                    }
+                    NavItem {
+                        text: "Music";
+                        icon: Icons.music;
+                        collapsed: root.sidebar-collapsed;
+                        selected: root.page == Page.library;
+                        clicked => { root.page = Page.library; }
+                        hovered(on, y) => { root.nav-hover(on, self.text, y); }
+                    }
+                    NavItem {
+                        text: "Rip a CD";
+                        icon: Icons.disc;
+                        collapsed: root.sidebar-collapsed;
+                        selected: root.page == Page.cd;
+                        clicked => { root.page = Page.cd; }
+                        hovered(on, y) => { root.nav-hover(on, self.text, y); }
+                    }
+                    Rectangle { vertical-stretch: 1; }
+                    NavItem {
+                        text: root.sidebar-collapsed ? "Show names" : "Hide names";
+                        icon: root.sidebar-collapsed ? Icons.sidebar-open : Icons.sidebar-close;
+                        collapsed: root.sidebar-collapsed;
+                        muted: true;
+                        clicked => {
+                            root.sidebar-collapsed = !root.sidebar-collapsed;
+                            root.nav-tip = "";
+                            // Remembered in the settings file.
+                            root.setting-bool("sidebar-folded", root.sidebar-collapsed);
+                        }
+                        hovered(on, y) => { root.nav-hover(on, self.text, y); }
+                    }
+                    NavItem {
+                        text: "Send to server";
+                        icon: Icons.upload;
+                        collapsed: root.sidebar-collapsed;
+                        selected: root.page == Page.send;
+                        clicked => {
+                            root.page = Page.send;
+                            root.send-opened();
+                        }
+                        hovered(on, y) => { root.nav-hover(on, self.text, y); }
+                    }
+                    NavItem {
+                        text: "Settings";
+                        icon: Icons.settings;
+                        collapsed: root.sidebar-collapsed;
+                        selected: root.page == Page.settings;
+                        clicked => { root.page = Page.settings; }
+                        hovered(on, y) => { root.nav-hover(on, self.text, y); }
+                    }
+                }
+            }
+            // Main view
+            VerticalLayout {
+                padding: Theme.space-l;
+                spacing: Theme.space-m;
+                if root.problem-text != "": Rectangle {
+                    background: Theme.surface;
+                    border-radius: Theme.radius-m;
+                    border-width: Theme.border-width;
+                    border-color: Theme.danger;
+                    accessible-role: text;
+                    accessible-label: root.problem-text;
+                    HorizontalLayout {
+                        padding: Theme.space-m;
+                        spacing: Theme.space-m;
+                        Label { text: root.problem-text; vertical-alignment: center; }
+                        Button { text: root.problem-action-text; primary: true; clicked => { root.problem-action-clicked(); } }
+                        Button { text: "Close"; clicked => { root.problem-dismissed(); } }
+                    }
+                }
+                if root.working-text != "": Rectangle {
+                    background: Theme.surface;
+                    border-radius: Theme.radius-m;
+                    border-width: Theme.border-width;
+                    border-color: Theme.border;
+                    accessible-role: text;
+                    accessible-label: root.working-text;
+                    HorizontalLayout {
+                        padding: Theme.space-m;
+                        spacing: Theme.space-m;
+                        VerticalLayout { alignment: center; Spinner { } }
+                        Label { text: root.working-text; vertical-alignment: center; horizontal-stretch: 1; }
+                    }
+                }
+                if root.notice-text != "": Rectangle {
+                    background: Theme.surface;
+                    border-radius: Theme.radius-m;
+                    border-width: Theme.border-width;
+                    border-color: Theme.border;
+                    accessible-role: text;
+                    accessible-label: root.notice-text;
+                    HorizontalLayout {
+                        padding: Theme.space-m;
+                        spacing: Theme.space-m;
+                        Label { text: root.notice-text; vertical-alignment: center; horizontal-stretch: 1; }
+                        Button { text: "OK"; clicked => { root.notice-text = ""; } }
+                    }
+                }
+                if root.update-version != "": Rectangle {
+                    background: Theme.surface;
+                    border-radius: Theme.radius-m;
+                    border-width: Theme.border-width;
+                    border-color: Theme.accent;
+                    accessible-role: text;
+                    accessible-label: "Version " + root.update-version + " is available.";
+                    HorizontalLayout {
+                        padding: Theme.space-m;
+                        spacing: Theme.space-m;
+                        Label {
+                            text: "Version " + root.update-version + " is available. Download it from the project page and install it over this one; your music and settings stay.";
+                            vertical-alignment: center;
+                            horizontal-stretch: 1;
+                            wrap: word-wrap;
+                        }
+                        Button { text: "Download"; primary: true; clicked => { root.open-download-page(); } }
+                        Button { text: "Not now"; clicked => { root.update-version = ""; } }
+                    }
+                }
+                if root.page == Page.library: MusicPage {
+                    compact: root.compact;
+                    editing-song <=> root.editing-song;
+                    editing-album <=> root.editing-album;
+                    loading: root.loading;
+                    find-lyrics(id) => { root.find-lyrics(id); }
+                    download-lyrics(id) => { root.download-lyrics(id); }
+                    download-all-lyrics => { root.download-all-lyrics(); }
+                    album-missing-lyrics: root.album-missing-lyrics;
+                    album-releases-wanted(id) => { root.album-releases-wanted(id); }
+                    covers-wanted(id) => { root.covers-wanted(id); }
+                    vertical-stretch: 1;
+                    view <=> root.music-view;
+                    status: root.library-status;
+                    playing-song-id: root.now.has-song ? root.now.song-id : -1;
+                    albums: root.albums;
+                    album-sort <=> root.album-sort;
+                    songs: root.songs;
+                    song-sort <=> root.song-sort;
+                    artists: root.artists;
+                    artist-sort <=> root.artist-sort;
+                    artist: root.artist;
+                    artist-albums: root.artist-albums;
+                    album: root.album;
+                    album-songs: root.album-songs;
+                    album-search <=> root.album-search;
+                    song-search <=> root.song-search;
+                    artist-search <=> root.artist-search;
+                    view-opened(v) => { root.music-view-opened(v); }
+                    list-changed => { root.list-changed(); }
+                    open-album(id) => { root.open-album(id); }
+                    open-artist(name) => { root.open-artist(name); }
+                    play-album(id, start, shuffle) => { root.play-album(id, start, shuffle); }
+                    play-song(i) => { root.play-song(i); }
+                    rescan => { root.rescan(); }
+                }
+                if root.page == Page.now-playing: NowPlayingPage {
+                    vertical-stretch: 1;
+                    now: root.now;
+                    lyrics: root.lyrics;
+                    lyrics-synced: root.lyrics-synced;
+                    lyric-line: root.shown-lyric-line;
+                    lyric-clicked(i) => { root.lyric-clicked(i); }
+                    open-album(id) => { root.page = Page.library; root.open-album(id); }
+                    open-artist(name) => {
+                        root.page = Page.library;
+                        root.music-view = MusicView.artists;
+                        root.music-view-opened(MusicView.artists);
+                        root.open-artist(name);
+                    }
+                }
+                if root.page == Page.cd: CdPage {
+                    compact: root.compact;
+                    vertical-stretch: 1;
+                    drives: root.cd-drives;
+                    drive-index: root.cd-drive-index;
+                    picking <=> root.cd-picking;
+                    naming <=> root.cd-naming;
+                    already-text: root.cd-already-text;
+                    warning-text: root.cd-warning-text;
+                    drive-gone: root.cd-drive-gone;
+                    checking: root.cd-checking;
+                    rip-warning <=> root.cd-rip-warning;
+                    stage: root.cd-stage;
+                    status: root.cd-status;
+                    looking-up: root.cd-looking-up;
+                    can-eject: root.cd-can-eject;
+                    eject => { root.cd-eject(); }
+                    tray-open: root.cd-tray-open;
+                    close-tray => { root.cd-close-tray(); }
+                    covers-wanted => { root.cd-covers-wanted(); }
+                    cover-loading: root.loading == "cd-covers";
+                    problem: root.cd-problem;
+                    problem-diagnostics: root.cd-problem-diagnostics;
+                    copy-diagnostics => { root.copy-diagnostics(); }
+                    summary: root.cd-summary;
+                    has-album: root.cd-has-album;
+                    album-title: root.cd-album-title;
+                    album-artist: root.cd-album-artist;
+                    album-detail: root.cd-album-detail;
+                    cover: root.cd-cover;
+                    has-cover: root.cd-has-cover;
+                    tracks: root.cd-tracks;
+                    track-states: root.cd-track-states;
+                    can-rip: root.cd-can-rip;
+                    rip-label: root.cd-rip-label;
+                    rip-progress: root.cd-rip-progress;
+                    choices: root.cd-choices;
+                    chosen-id: root.cd-chosen-id;
+                    ask-names: root.cd-ask-names;
+                    question: root.cd-question;
+                    question-text: root.cd-question-text;
+                    waiting: root.cd-waiting;
+                    drive-selected(i) => { root.cd-drive-selected(i); }
+                    track-toggled(n, on) => { root.cd-track-toggled(n, on); }
+                    rip => { root.cd-rip(); }
+                    stop => { root.cd-stop(); }
+                    choose(id) => { root.cd-choose(id); }
+                    own-names(a, b) => { root.cd-own-names(a, b); }
+                    answer-keep => { root.cd-answer-keep(); }
+                    answer-again => { root.cd-answer-again(); }
+                    answer-replace => { root.cd-answer-replace(); }
+                    answer-skip => { root.cd-answer-skip(); }
+                    dismiss => { root.cd-dismiss(); }
+                    read-again => { root.cd-read-again(); }
+                    retry-waiting => { root.cd-retry-waiting(); }
+                    open-waiting(id) => { root.cd-open-waiting(id); }
+                    join-text: root.cd-join-text;
+                    join => { root.cd-join(); }
+                    skip-join => { root.cd-skip-join(); }
+                }
+                if root.page == Page.send: SendPage {
+                    vertical-stretch: 1;
+                    stage: root.send-stage;
+                    bringing: root.send-bringing;
+                    newer: root.send-newer;
+                    removing: root.send-removing;
+                    trash-text: root.send-trash-text;
+                    send-anyway => { root.send-anyway(); }
+                    empty-trash => { root.send-trash-asking = true; }
+                    server-text: root.send-server-text;
+                    server: root.send-server;
+                    has-server: root.send-has-server;
+                    has-password: root.send-has-password;
+                    default-key-file: root.send-default-key-file;
+                    status: root.send-status;
+                    detail: root.send-detail;
+                    notice: root.send-notice;
+                    setup-problem: root.send-setup-problem;
+                    setup-diagnostics: root.send-setup-diagnostics;
+                    detail-diagnostics: root.send-detail-diagnostics;
+                    copy-diagnostics => { root.copy-diagnostics(); }
+                    warning: root.send-warning;
+                    copy-label: root.send-copy-label;
+                    progress: root.send-progress;
+                    progress-text: root.send-progress-text;
+                    last-sent: root.send-last-sent;
+                    problems: root.send-problems;
+                    albums: root.send-albums;
+                    list-title: root.send-list-title;
+                    compact: root.compact;
+                    stopped: root.send-stopped;
+                    fetch => { root.send-fetch(); }
+                    fetch-wanted => { root.send-fetch-asking = true; }
+                    back => { root.send-fetch-no(); }
+                    editing <=> root.send-editing;
+                    save-server(form, password) => { root.send-save-server(form, password); }
+                    check-again => { root.send-check-again(); }
+                    form-closed => { root.send-opened(); }
+                    send => { root.send-start(); }
+                    stop => { root.send-stop(); }
+                }
+                if root.page == Page.settings: SettingsPage {
+                    vertical-stretch: 1;
+                    app-name: root.app-name;
+                    app-version: root.app-version;
+                    data: root.settings;
+                    theme-selected(mode) => { root.theme-selected(mode); }
+                    setting-bool(k, v) => { root.setting-bool(k, v); }
+                    setting-text(k, v) => { root.setting-text(k, v); }
+                    setting-index(k, v) => { root.setting-index(k, v); }
+                    choose-music-folder => { root.choose-music-folder(); }
+                    choose-tool(key) => { root.choose-tool(key); }
+                    open-log-folder => { root.open-log-folder(); }
+                    rebuild-library => { root.rebuild-library(); }
+                    server-text: root.send-server-text;
+                    change-server => { root.open-server-setup(); }
+                    forget-server => { root.send-forget-server(); }
+                    issues-url: root.issues-url;
+                    copy-diagnostics => { root.copy-diagnostics(); }
+                }
+            }
+        }
+        NowPlayingBar {
+            now: root.now;
+            progress: root.progress;
+            position-text: root.position-text;
+            duration-text: root.duration-text;
+            full-view: root.full-view;
+            over-wash: root.full-view && root.now.has-wash;
+            // The song's name works like the button at the bottom right:
+            // in and out of Now Playing.
+            open-now-playing => {
+                if (root.full-view) {
+                    root.page = root.page-before-full;
+                } else {
+                    root.page-before-full = root.page;
+                    root.page = Page.now-playing;
+                }
+            }
+            toggle-full-view => {
+                if (root.full-view) {
+                    root.page = root.page-before-full;
+                } else {
+                    root.page-before-full = root.page;
+                    root.page = Page.now-playing;
+                }
+            }
+            toggle-pause => { root.toggle-pause(); }
+            next => { root.next(); }
+            previous => { root.previous(); }
+            seek(f) => { root.seek(f); }
+            volume(f) => { root.volume(f); }
+            shuffle-clicked => { root.shuffle-clicked(); }
+            repeat-clicked => { root.repeat-clicked(); }
+        }
+    }
+
+    // The folded sidebar's name tag, beside the icon under the pointer.
+    if root.nav-tip != "" && root.sidebar-collapsed && !root.full-view: Rectangle {
+        x: Theme.sidebar-collapsed-width + Theme.space-xs;
+        y: root.nav-tip-y - self.height / 2;
+        width: tip.preferred-width + 2 * Theme.space-s;
+        height: tip.preferred-height + 2 * Theme.space-xs;
+        background: Theme.surface-raised;
+        border-radius: Theme.radius-s;
+        border-width: Theme.border-width;
+        border-color: Theme.border;
+        accessible-role: none;
+        tip := Text {
+            text: root.nav-tip;
+            color: Theme.text;
+            font-size: Theme.font-small;
+            accessible-role: none;
+        }
+    }
+
+    // Dialogs: over the whole window, dimming everything behind them.
+    if root.send-fetch-asking && root.send-fetch-text != "" && root.page == Page.send: Dialog {
+        escape => { root.send-fetch-asking = false; }
+        VerticalLayout {
+            padding: Theme.space-l;
+            spacing: Theme.space-m;
+            Heading { text: "Make this computer match the server?"; }
+            Label { text: root.send-fetch-text; }
+            HorizontalLayout {
+                alignment: end;
+                spacing: Theme.space-s;
+                Button {
+                    text: "Cancel";
+                    clicked => { root.send-fetch-asking = false; }
+                }
+                Button {
+                    text: "Download";
+                    primary: true;
+                    clicked => {
+                        root.send-fetch-asking = false;
+                        root.send-fetch-yes();
+                    }
+                }
+            }
+        }
+    }
+    if root.send-trash-asking && root.send-trash-confirm != "" && root.page == Page.send: Dialog {
+        escape => { root.send-trash-asking = false; }
+        VerticalLayout {
+            padding: Theme.space-l;
+            spacing: Theme.space-m;
+            Heading { text: "Empty the trash?"; }
+            Label { text: root.send-trash-confirm; }
+            HorizontalLayout {
+                alignment: end;
+                spacing: Theme.space-s;
+                Button {
+                    text: "Empty trash";
+                    clicked => {
+                        root.send-trash-asking = false;
+                        root.send-empty-trash();
+                    }
+                }
+                Button {
+                    text: "Keep it";
+                    primary: true;
+                    clicked => { root.send-trash-asking = false; }
+                }
+            }
+        }
+    }
+    if root.quit-asking: Dialog {
+        escape => { root.quit-asking = false; }
+        VerticalLayout {
+            padding: Theme.space-l;
+            spacing: Theme.space-m;
+            Heading { text: "Quit anyway?"; }
+            Label { text: root.quit-text; }
+            HorizontalLayout {
+                alignment: end;
+                spacing: Theme.space-s;
+                Button {
+                    text: "Quit anyway";
+                    clicked => {
+                        root.quit-asking = false;
+                        root.quit-anyway();
+                    }
+                }
+                Button {
+                    text: "Keep working";
+                    primary: true;
+                    clicked => { root.quit-asking = false; }
+                }
+            }
+        }
+    }
+    if root.cd-rip-warning && root.cd-already-text != "" && root.page == Page.cd: Dialog {
+        escape => { root.cd-rip-warning = false; }
+        VerticalLayout {
+            padding: Theme.space-l;
+            spacing: Theme.space-m;
+            Heading { text: "Already in your music"; }
+            Label { text: root.cd-already-text; }
+            HorizontalLayout {
+                alignment: end;
+                spacing: Theme.space-s;
+                if root.cd-already-album >= 0: Button {
+                    text: "Open it";
+                    clicked => {
+                        root.cd-rip-warning = false;
+                        root.page = Page.library;
+                        root.open-album(root.cd-already-album);
+                    }
+                }
+                Button {
+                    text: "Rip anyway";
+                    clicked => {
+                        root.cd-rip-warning = false;
+                        root.cd-rip();
+                    }
+                }
+                Button {
+                    text: "Don't rip";
+                    primary: true;
+                    clicked => { root.cd-rip-warning = false; }
+                }
+            }
+        }
+    }
+    if root.cd-picking && !root.cd-naming && root.page == Page.cd: ReleasePicker {
+        choices: root.cd-choices;
+        chosen-id: root.cd-chosen-id;
+        intro: root.cd-choices.length > 0
+            ? "These releases match this CD; the best fit was chosen. Pick the one on your case."
+            : "Only one release matches this CD. If it is wrong, type the names yourself.";
+        allow-none: true;
+        choose(id) => { root.cd-picking = false; root.cd-choose(id); }
+        none => { root.cd-naming = true; }
+        cancel => { root.cd-picking = false; }
+    }
+    if root.editing-song >= 0 && root.editing-song < root.album-songs.length: EditDialog {
+        title: "Edit song";
+        labels: ["Title", "Artist", "Genre"];
+        values: [
+            root.album-songs[root.editing-song].title,
+            root.album-songs[root.editing-song].artist,
+            root.album-songs[root.editing-song].genre,
+        ];
+        save(v) => {
+            root.edit-song(root.album-songs[root.editing-song].id, v[0], v[1], v[2]);
+            root.editing-song = -1;
+        }
+        cancel => { root.editing-song = -1; }
+    }
+    if root.editing-album: EditDialog {
+        title: "Edit album info";
+        labels: ["Album", "Album artist", "Year", "Genre"];
+        values: [root.album.title, root.album.artist, root.album.year, root.album.genre];
+        save(v) => {
+            root.edit-album(root.album.id, v[0], v[1], v[2], v[3]);
+            root.editing-album = false;
+        }
+        cancel => { root.editing-album = false; }
+    }
+    if root.album-releases-open: ReleasePicker {
+        choices: root.album-releases;
+        chosen-id: root.album-release-chosen;
+        intro: "These MusicBrainz releases may be this album. Its tags will be rewritten from the one you pick (lyrics, cover and file names stay).";
+        allow-none: false;
+        choose(id) => { root.album-releases-open = false; root.use-album-release(root.album.id, id); }
+        cancel => { root.album-releases-open = false; }
+    }
+    if root.lyrics-open: LyricsPicker {
+        song-title: root.lyrics-song-title;
+        choices: root.lyrics-choices;
+        searching: root.loading == "search";
+        searched: root.searched;
+        search(text) => { root.search-lyrics(root.lyrics-song-id, text); }
+        choose(id) => { root.lyrics-open = false; root.use-lyrics(root.lyrics-song-id, id); }
+        cancel => { root.lyrics-open = false; }
+    }
+    if root.covers-open: CoverPicker {
+        album-title: root.covers-album-title;
+        choices: root.cover-choices;
+        searching: root.loading == "search";
+        searched: root.searched;
+        search(text) => { root.search-covers(root.covers-album-id, text); }
+        choose(id) => { root.covers-open = false; root.use-cover(root.covers-album-id, id); }
+        own-picture => { root.covers-open = false; root.choose-cover-file(root.covers-album-id); }
+        cancel => { root.covers-open = false; }
+    }
+    if root.welcome-open: Welcome {
+        step <=> root.welcome-step;
+        app-name: root.app-name;
+        music-folder: root.settings.music-folder;
+        text-size-labels: root.settings.text-size-labels;
+        text-size-index: root.settings.text-size-index;
+        text-size-selected(i) => { root.setting-index("text-size", i); }
+        choose-music-folder => { root.choose-music-folder(); }
+        theme-selected(mode) => { root.theme-selected(mode); }
+        finished(server) => {
+            root.welcome-open = false;
+            root.welcome-done();
+            if (server) {
+                root.open-server-setup();
+            }
+        }
+    }
+    clipboard := TextInput {
+        visible: false;
+        single-line: false;
+        read-only: true;
+        accessible-role: none;
+    }
+}

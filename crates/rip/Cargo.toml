@@ -1,0 +1,38 @@
+[package]
+name = "sloppy-rip"
+description = "Ripper trait and the cyanrip runner: info mode, rip mode, log and progress parsing, drives, eject, staging."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+# Developer CLI for the M1 ripping spike.
+name = "sloppy-rip"
+path = "src/bin/sloppy-rip.rs"
+
+[[bin]]
+# Test double that replays recorded cyanrip output. Never shipped.
+name = "fake-cyanrip"
+path = "src/bin/fake-cyanrip.rs"
+
+[dependencies]
+sloppy-tools.workspace = true
+tokio.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+clap.workspace = true
+tracing-subscriber.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

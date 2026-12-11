@@ -1,0 +1,94 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+# GPL-3.0-or-later (decided 9 Dec 2026; full text in LICENSE). The crates
+# are not published to crates.io: they only make up the app.
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AlexDalas/sloppy"
+publish = false
+
+# Every crate from the PLAN.md stack table, pinned at project start (6 Dec 2026).
+# Crates not used yet are pinned here so later milestones pick up these versions.
+[workspace.dependencies]
+# Internal crates
+sloppy-app = { path = "crates/app" }
+sloppy-ui = { path = "crates/ui" }
+sloppy-core-api = { path = "crates/core-api" }
+sloppy-core = { path = "crates/core" }
+sloppy-tools = { path = "crates/tools" }
+sloppy-rip = { path = "crates/rip" }
+sloppy-meta = { path = "crates/meta" }
+sloppy-art = { path = "crates/art" }
+sloppy-lyrics = { path = "crates/lyrics" }
+sloppy-tags = { path = "crates/tags" }
+sloppy-library = { path = "crates/library" }
+sloppy-player = { path = "crates/player" }
+sloppy-sync = { path = "crates/sync" }
+sloppy-settings = { path = "crates/settings" }
+sloppy-net = { path = "crates/net" }
+
+# UI
+slint = "=1.19.1"
+slint-build = "=1.19.1"
+i-slint-backend-testing = "=1.19.1"
+# Runtime and plumbing
+tokio = { version = "=1.54.1", features = ["rt-multi-thread", "macros", "sync", "process", "io-util", "time", "fs", "signal"] }
+thiserror = "=2.0.21"
+anyhow = "=1.0.105"
+serde = { version = "=1.0.229", features = ["derive"] }
+serde_json = "=1.0.154"
+toml = "=1.2.3"
+directories = "=6.0.0"
+# Opens the release page (already used by Slint's winit backend).
+webbrowser = "=1.2.8"
+tracing = "=0.1.44"
+tracing-subscriber = { version = "=0.3.23", features = ["env-filter"] }
+tracing-appender = "=0.2.5"
+# Later milestones (pinned, not yet used)
+reqwest = { version = "=0.13.5", default-features = false, features = ["rustls", "json"] }
+httpdate = "=1.0.3"
+rodio = "=0.23.0"
+rubato = "=5.1.0"
+lofty = "=0.26.0"
+# ReplayGain re-measure after re-ripping some tracks (album gain and range).
+ebur128 = "=0.1.11"
+symphonia = { version = "=0.5.5", default-features = false, features = ["flac"] }
+rusqlite = { version = "=0.43.0", features = ["bundled"] }
+notify = "=9.0.0"
+keyring = "=4.2.0"
+image = { version = "=0.25.10", default-features = false, features = ["jpeg", "png", "webp"] }
+souvlaki = { version = "=0.9.3", default-features = false, features = ["use_zbus"] }
+raw-window-handle = "=0.6.2"
+# Native folder picker (Settings → Music folder). xdg-portal on Linux, so no GTK.
+rfd = "=0.18.0"
+wiremock = "=0.6.5"
+tempfile = "3"
+tokio-util = "=0.7.20"
+clap = { version = "=4.6.10", features = ["derive"] }
+libc = "0.2"
+windows-sys = { version = "=0.101.0", features = ["Win32_Storage_FileSystem", "Win32_Foundation", "Win32_System_Diagnostics_Debug", "Win32_System_IO", "Win32_System_Ioctl", "Win32_Storage_IscsiDisc", "Win32_Security", "Win32_Graphics_Gdi", "Win32_UI_Shell", "Win32_UI_HiDpi", "Win32_UI_WindowsAndMessaging"] }
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+
+[profile.release]
+lto = true
+codegen-units = 1
+
+# For development: `cargo fast` (alias in .cargo/config.toml). Much quicker
+# rebuilds than `--release` (no LTO, incremental, parallel codegen), still
+# fast enough to play and rip normally. Dependencies are fully optimised
+# and only built once.
+[profile.fast-dev]
+inherits = "release"
+lto = false
+codegen-units = 256
+incremental = true
+opt-level = 1
+
+[profile.fast-dev.package."*"]
+opt-level = 3

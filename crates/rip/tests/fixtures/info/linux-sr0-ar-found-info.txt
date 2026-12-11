@@ -1,0 +1,389 @@
+Checking /dev/sr0 for cdrom...
+		CDROM sensed: HL-DT-ST BD-RE BP60NB10   1.00 SCSI CD-ROM
+
+
+Opening drive...
+MusicBrainz URL:
+https://musicbrainz.org/cdtoc/attach?toc=1+13+178845+150+15362+25775+39352+52382+66520+81777+98107+102395+118977+131542+147357+161462&tracks=13&id=CcIn7Q4pv122cwPiqQxlcmga9.s-
+Release ID unavailable, cannot search Cover Art DB!
+Log(s) will be written to:
+    Unknown disc (0093) [FLAC]/Unknown disc (0093).log
+CUE files will be written to:
+    Unknown disc (0093) [FLAC]/Unknown disc (0093).cue
+cyanrip 0.9.3 (523e132)
+System device:  /dev/sr0
+Device model:   HL-DT-ST BD-RE BP60NB10   1.00 SCSI CD-ROM
+Offset:         +0 samples
+Overread:       +0 frames
+Overread mode:  fill with silence in lead-in/lead-out
+Speed:          default (unchangeable)
+C2 errors:      supported by drive
+Paranoia level: max
+Frame retries:  10
+HDCD decoding:  disabled
+Album Art:      none
+Outputs:        flac
+Disc tracks:    13
+Tracks to rip:  all
+DiscID:         CcIn7Q4pv122cwPiqQxlcmga9.s-
+CDDB ID:        B1094E0D
+Disc MCN:       0093624861522
+Album:          Unknown disc (0093)
+AccurateRip:    found
+Total time:     00:39:42.234
+
+Gaps:
+    None signalled
+
+Tracks:
+Track 1 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:22.180
+    Samples:     8944656
+    Frames:      15212
+    Pregap LSN:  none
+    Start LSN:   0
+    End LSN:     15211
+  Accurip:       disc found in database (max confidence: 200)
+
+  Metadata:
+    track:      1
+    tracktotal: 13
+    disc_mcn:   0093624861522
+    discid:     CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:       B1094E0D
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (0093)
+    title:      Unknown track
+    isrc:       USRE10400656
+
+  File(s):
+    Unknown disc (0093) [FLAC]/01 - Unknown track.flac
+
+Track 2 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:02:18.120
+    Samples:     6122844
+    Frames:      10413
+    Pregap LSN:  none
+    Start LSN:   15212
+    End LSN:     25624
+  Accurip:       disc found in database (max confidence: 200)
+
+  Metadata:
+    track:      2
+    tracktotal: 13
+    disc_mcn:   0093624861522
+    discid:     CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:       B1094E0D
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (0093)
+    title:      Unknown track
+    isrc:       USRE10400657
+
+  File(s):
+    Unknown disc (0093) [FLAC]/02 - Unknown track.flac
+
+Track 3 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:01.180
+    Samples:     7983276
+    Frames:      13577
+    Pregap LSN:  none
+    Start LSN:   25625
+    End LSN:     39201
+  Accurip:       disc found in database (max confidence: 200)
+
+  Metadata:
+    track:      3
+    tracktotal: 13
+    disc_mcn:   0093624861522
+    discid:     CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:       B1094E0D
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (0093)
+    title:      Unknown track
+    isrc:       USRE10400658
+
+  File(s):
+    Unknown disc (0093) [FLAC]/03 - Unknown track.flac
+
+Track 4 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:02:53.120
+    Samples:     7661640
+    Frames:      13030
+    Pregap LSN:  none
+    Start LSN:   39202
+    End LSN:     52231
+  Accurip:       disc found in database (max confidence: 200)
+
+  Metadata:
+    track:      4
+    tracktotal: 13
+    disc_mcn:   0093624861522
+    discid:     CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:       B1094E0D
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (0093)
+    title:      Unknown track
+    isrc:       USRE10400659
+
+  File(s):
+    Unknown disc (0093) [FLAC]/04 - Unknown track.flac
+
+Track 5 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:08.180
+    Samples:     8313144
+    Frames:      14138
+    Pregap LSN:  none
+    Start LSN:   52232
+    End LSN:     66369
+  Accurip:       disc found in database (max confidence: 200)
+
+  Metadata:
+    track:      5
+    tracktotal: 13
+    disc_mcn:   0093624861522
+    discid:     CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:       B1094E0D
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (0093)
+    title:      Unknown track
+    isrc:       USRE10400660
+
+  File(s):
+    Unknown disc (0093) [FLAC]/05 - Unknown track.flac
+
+Track 6 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:23.180
+    Samples:     8971116
+    Frames:      15257
+    Pregap LSN:  none
+    Start LSN:   66370
+    End LSN:     81626
+  Accurip:       disc found in database (max confidence: 200)
+
+  Metadata:
+    track:      6
+    tracktotal: 13
+    disc_mcn:   0093624861522
+    discid:     CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:       B1094E0D
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (0093)
+    title:      Unknown track
+    isrc:       USRE10400661
+
+  File(s):
+    Unknown disc (0093) [FLAC]/06 - Unknown track.flac
+
+Track 7 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:37.180
+    Samples:     9602040
+    Frames:      16330
+    Pregap LSN:  none
+    Start LSN:   81627
+    End LSN:     97956
+  Accurip:       disc found in database (max confidence: 200)
+
+  Metadata:
+    track:      7
+    tracktotal: 13
+    disc_mcn:   0093624861522
+    discid:     CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:       B1094E0D
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (0093)
+    title:      Unknown track
+    isrc:       USRE10400662
+
+  File(s):
+    Unknown disc (0093) [FLAC]/07 - Unknown track.flac
+
+Track 8 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:00:57.000
+    Samples:     2521344
+    Frames:      4288
+    Pregap LSN:  none
+    Start LSN:   97957
+    End LSN:     102244
+  Accurip:       disc found in database (max confidence: 200)
+
+  Metadata:
+    track:      8
+    tracktotal: 13
+    disc_mcn:   0093624861522
+    discid:     CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:       B1094E0D
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (0093)
+    title:      Unknown track
+    isrc:       USRE10400663
+
+  File(s):
+    Unknown disc (0093) [FLAC]/08 - Unknown track.flac
+
+Track 9 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:41.180
+    Samples:     9750216
+    Frames:      16582
+    Pregap LSN:  none
+    Start LSN:   102245
+    End LSN:     118826
+  Accurip:       disc found in database (max confidence: 200)
+
+  Metadata:
+    track:      9
+    tracktotal: 13
+    disc_mcn:   0093624861522
+    discid:     CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:       B1094E0D
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (0093)
+    title:      Unknown track
+    isrc:       USRE10400664
+
+  File(s):
+    Unknown disc (0093) [FLAC]/09 - Unknown track.flac
+
+Track 10 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:02:47.120
+    Samples:     7388220
+    Frames:      12565
+    Pregap LSN:  none
+    Start LSN:   118827
+    End LSN:     131391
+  Accurip:       disc found in database (max confidence: 200)
+
+  Metadata:
+    track:      10
+    tracktotal: 13
+    disc_mcn:   0093624861522
+    discid:     CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:       B1094E0D
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (0093)
+    title:      Unknown track
+    isrc:       USRE10400664
+
+  File(s):
+    Unknown disc (0093) [FLAC]/10 - Unknown track.flac
+
+Track 11 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:30.180
+    Samples:     9299220
+    Frames:      15815
+    Pregap LSN:  none
+    Start LSN:   131392
+    End LSN:     147206
+  Accurip:       disc found in database (max confidence: 200)
+
+  Metadata:
+    track:      11
+    tracktotal: 13
+    disc_mcn:   0093624861522
+    discid:     CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:       B1094E0D
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (0093)
+    title:      Unknown track
+    isrc:       USRE10400666
+
+  File(s):
+    Unknown disc (0093) [FLAC]/11 - Unknown track.flac
+
+Track 12 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:08.180
+    Samples:     8293740
+    Frames:      14105
+    Pregap LSN:  none
+    Start LSN:   147207
+    End LSN:     161311
+  Accurip:       disc found in database (max confidence: 200)
+
+  Metadata:
+    track:      12
+    tracktotal: 13
+    disc_mcn:   0093624861522
+    discid:     CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:       B1094E0D
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (0093)
+    title:      Unknown track
+    isrc:       USRE10400667
+
+  File(s):
+    Unknown disc (0093) [FLAC]/12 - Unknown track.flac
+
+Track 13 info:
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:51.180
+    Samples:     10221204
+    Frames:      17383
+    Pregap LSN:  none
+    Start LSN:   161312
+    End LSN:     178694
+  Accurip:       disc found in database (max confidence: 200)
+
+  Metadata:
+    track:      13
+    tracktotal: 13
+    disc_mcn:   0093624861522
+    discid:     CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:       B1094E0D
+    media_type: CD
+    comment:    cyanrip 0.9.3
+    album:      Unknown disc (0093)
+    title:      Unknown track
+    isrc:       USRE10400667
+
+  File(s):
+    Unknown disc (0093) [FLAC]/13 - Unknown track.flac
+

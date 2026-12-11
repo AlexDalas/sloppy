@@ -1,0 +1,673 @@
+cyanrip 0.9.3 (063d848)
+System device:  F:
+Device model:   HL-DT-ST DVDRAM GP65NB60  PF00
+Offset:         +6 samples
+Overread:       +1 frame
+Overread mode:  fill with silence in lead-in/lead-out
+Speed:          default (unchangeable)
+C2 errors:      supported by drive
+Paranoia level: max
+Frame retries:  10
+HDCD decoding:  disabled
+Album Art:      none
+Outputs:        flac
+Disc tracks:    12
+Tracks to rip:  all
+DiscID:         ae.KpaW2ZYdA4AZ5Xg_tclopOhY-
+CDDB ID:        A60C890C
+Album:          Unknown disc (AE.K)
+AccurateRip:    not found
+Total time:     00:53:29.318
+
+Gaps:
+    None signalled
+
+Tracks:
+Track 1 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -8.8 LUFS
+    Threshold: -18.9 LUFS
+
+  Loudness range:
+    LRA:         4.9 LU
+    Threshold: -28.9 LUFS
+    LRA low:   -11.7 LUFS
+    LRA high:   -6.8 LUFS
+
+  True peak:
+    Peak:        0.4 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:44.240
+    Samples:     12542040
+    Frames:      21330
+    Pregap LSN:  none
+    Start LSN:   0
+    End LSN:     21329 (with offset: 21330)
+
+  EAC CRC32:     032A8993
+  Accurip:       not found
+    Accurip v1:  00AB61FB
+    Accurip v2:  E45FC73D
+    Accurip 450: BFC524A8
+
+  Metadata:
+    track:                         1
+    tracktotal:                    12
+    discid:                        ae.KpaW2ZYdA4AZ5Xg_tclopOhY-
+    cddb:                          A60C890C
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (AE.K)
+    title:                         Unknown track
+    isrc:                          GBAYE9701274
+    creation_time:                 2026-12-08T17:32:35
+    REPLAYGAIN_TRACK_GAIN:         -9.23 dB
+    R128_TRACK_GAIN:               -1084
+    REPLAYGAIN_TRACK_RANGE:        4.88 dB
+    REPLAYGAIN_TRACK_PEAK:         1.051849
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/01.flac
+
+Track 2 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:         -10.4 LUFS
+    Threshold: -20.4 LUFS
+
+  Loudness range:
+    LRA:         7.4 LU
+    Threshold: -30.4 LUFS
+    LRA low:   -14.5 LUFS
+    LRA high:   -7.2 LUFS
+
+  True peak:
+    Peak:        0.7 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:06:23.360
+    Samples:     16912644
+    Frames:      28763
+    Pregap LSN:  none
+    Start LSN:   21330
+    End LSN:     50092 (with offset: 50093)
+
+  EAC CRC32:     8CCDE3C3
+  Accurip:       not found
+    Accurip v1:  9899130C
+    Accurip v2:  D5E1372F
+    Accurip 450: A97A5C1D
+
+  Metadata:
+    track:                         2
+    tracktotal:                    12
+    discid:                        ae.KpaW2ZYdA4AZ5Xg_tclopOhY-
+    cddb:                          A60C890C
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (AE.K)
+    title:                         Unknown track
+    isrc:                          GBAYE9701376
+    creation_time:                 2026-12-08T17:36:15
+    REPLAYGAIN_TRACK_GAIN:         -7.60 dB
+    R128_TRACK_GAIN:               -665
+    REPLAYGAIN_TRACK_RANGE:        7.38 dB
+    REPLAYGAIN_TRACK_PEAK:         1.080451
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/02.flac
+
+Track 3 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -8.4 LUFS
+    Threshold: -18.5 LUFS
+
+  Loudness range:
+    LRA:         2.6 LU
+    Threshold: -28.5 LUFS
+    LRA low:    -9.9 LUFS
+    LRA high:   -7.3 LUFS
+
+  True peak:
+    Peak:        0.9 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:27.240
+    Samples:     11805276
+    Frames:      20077
+    Pregap LSN:  none
+    Start LSN:   50093
+    End LSN:     70169 (with offset: 70170)
+
+  EAC CRC32:     469E9626
+  Accurip:       not found
+    Accurip v1:  10E7025E
+    Accurip v2:  A1002A3A
+    Accurip 450: 9B25704A
+
+  Metadata:
+    track:                         3
+    tracktotal:                    12
+    discid:                        ae.KpaW2ZYdA4AZ5Xg_tclopOhY-
+    cddb:                          A60C890C
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (AE.K)
+    title:                         Unknown track
+    isrc:                          GBAYE9701377
+    creation_time:                 2026-12-08T17:39:32
+    REPLAYGAIN_TRACK_GAIN:         -9.59 dB
+    R128_TRACK_GAIN:               -1174
+    REPLAYGAIN_TRACK_RANGE:        2.63 dB
+    REPLAYGAIN_TRACK_PEAK:         1.105974
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/03.flac
+
+Track 4 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:         -10.3 LUFS
+    Threshold: -21.5 LUFS
+
+  Loudness range:
+    LRA:        13.7 LU
+    Threshold: -31.4 LUFS
+    LRA low:   -20.5 LUFS
+    LRA high:   -6.9 LUFS
+
+  True peak:
+    Peak:        1.6 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:24.240
+    Samples:     11677680
+    Frames:      19860
+    Pregap LSN:  none
+    Start LSN:   70170
+    End LSN:     90029 (with offset: 90030)
+
+  EAC CRC32:     00907637
+  Accurip:       not found
+    Accurip v1:  6A42F810
+    Accurip v2:  9999C81A
+    Accurip 450: 68BD444E
+
+  Metadata:
+    track:                         4
+    tracktotal:                    12
+    discid:                        ae.KpaW2ZYdA4AZ5Xg_tclopOhY-
+    cddb:                          A60C890C
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (AE.K)
+    title:                         Unknown track
+    isrc:                          GBAYE9701372
+    creation_time:                 2026-12-08T17:41:37
+    REPLAYGAIN_TRACK_GAIN:         -7.67 dB
+    R128_TRACK_GAIN:               -683
+    REPLAYGAIN_TRACK_RANGE:        13.66 dB
+    REPLAYGAIN_TRACK_PEAK:         1.196872
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/04.flac
+
+Track 5 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -9.3 LUFS
+    Threshold: -19.4 LUFS
+
+  Loudness range:
+    LRA:         6.6 LU
+    Threshold: -29.4 LUFS
+    LRA low:   -14.4 LUFS
+    LRA high:   -7.8 LUFS
+
+  True peak:
+    Peak:        0.9 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:59.240
+    Samples:     13197660
+    Frames:      22445
+    Pregap LSN:  none
+    Start LSN:   90030
+    End LSN:     112474 (with offset: 112475)
+
+  EAC CRC32:     AF7D7349
+  Accurip:       not found
+    Accurip v1:  A015AB40
+    Accurip v2:  A617676A
+    Accurip 450: 98E4628A
+
+  Metadata:
+    track:                         5
+    tracktotal:                    12
+    discid:                        ae.KpaW2ZYdA4AZ5Xg_tclopOhY-
+    cddb:                          A60C890C
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (AE.K)
+    title:                         Unknown track
+    isrc:                          GBAYE9701374
+    creation_time:                 2026-12-08T17:43:38
+    REPLAYGAIN_TRACK_GAIN:         -8.71 dB
+    R128_TRACK_GAIN:               -949
+    REPLAYGAIN_TRACK_RANGE:        6.57 dB
+    REPLAYGAIN_TRACK_PEAK:         1.114574
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/05.flac
+
+Track 6 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -9.0 LUFS
+    Threshold: -19.2 LUFS
+
+  Loudness range:
+    LRA:         9.9 LU
+    Threshold: -29.2 LUFS
+    LRA low:   -16.9 LUFS
+    LRA high:   -7.0 LUFS
+
+  True peak:
+    Peak:        0.6 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:21.240
+    Samples:     11538324
+    Frames:      19623
+    Pregap LSN:  none
+    Start LSN:   112475
+    End LSN:     132097 (with offset: 132098)
+
+  EAC CRC32:     8CDCA0CF
+  Accurip:       not found
+    Accurip v1:  0ED130EA
+    Accurip v2:  2BB81EE0
+    Accurip 450: B3DD1A5A
+
+  Metadata:
+    track:                         6
+    tracktotal:                    12
+    discid:                        ae.KpaW2ZYdA4AZ5Xg_tclopOhY-
+    cddb:                          A60C890C
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (AE.K)
+    title:                         Unknown track
+    isrc:                          GBAYE9701368
+    creation_time:                 2026-12-08T17:45:55
+    REPLAYGAIN_TRACK_GAIN:         -9.01 dB
+    R128_TRACK_GAIN:               -1026
+    REPLAYGAIN_TRACK_RANGE:        9.88 dB
+    REPLAYGAIN_TRACK_PEAK:         1.066543
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/06.flac
+
+Track 7 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:         -13.5 LUFS
+    Threshold: -23.7 LUFS
+
+  Loudness range:
+    LRA:         3.7 LU
+    Threshold: -33.6 LUFS
+    LRA low:   -15.1 LUFS
+    LRA high:  -11.4 LUFS
+
+  True peak:
+    Peak:       -0.1 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:01:57.060
+    Samples:     5174400
+    Frames:      8800
+    Pregap LSN:  none
+    Start LSN:   132098
+    End LSN:     140897 (with offset: 140898)
+
+  EAC CRC32:     E6160CC8
+  Accurip:       not found
+    Accurip v1:  48009069
+    Accurip v2:  1C3BE31D
+    Accurip 450: 659A0C1C
+
+  Metadata:
+    track:                         7
+    tracktotal:                    12
+    discid:                        ae.KpaW2ZYdA4AZ5Xg_tclopOhY-
+    cddb:                          A60C890C
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (AE.K)
+    title:                         Unknown track
+    isrc:                          GBAYE9701373
+    creation_time:                 2026-12-08T17:47:53
+    REPLAYGAIN_TRACK_GAIN:         -4.49 dB
+    R128_TRACK_GAIN:               131
+    REPLAYGAIN_TRACK_RANGE:        3.73 dB
+    REPLAYGAIN_TRACK_PEAK:         0.983281
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/07.flac
+
+Track 8 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.2 LUFS
+    Threshold: -17.4 LUFS
+
+  Loudness range:
+    LRA:         2.1 LU
+    Threshold: -27.3 LUFS
+    LRA low:    -8.5 LUFS
+    LRA high:   -6.5 LUFS
+
+  True peak:
+    Peak:        0.5 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:50.180
+    Samples:     10170636
+    Frames:      17297
+    Pregap LSN:  none
+    Start LSN:   140898
+    End LSN:     158194 (with offset: 158195)
+
+  EAC CRC32:     B27B1112
+  Accurip:       not found
+    Accurip v1:  2A78121B
+    Accurip v2:  DE0C7FAB
+    Accurip 450: 5BDFA781
+
+  Metadata:
+    track:                         8
+    tracktotal:                    12
+    discid:                        ae.KpaW2ZYdA4AZ5Xg_tclopOhY-
+    cddb:                          A60C890C
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (AE.K)
+    title:                         Unknown track
+    isrc:                          GBAYE9701371
+    creation_time:                 2026-12-08T17:48:46
+    REPLAYGAIN_TRACK_GAIN:         -10.76 dB
+    R128_TRACK_GAIN:               -1474
+    REPLAYGAIN_TRACK_RANGE:        2.06 dB
+    REPLAYGAIN_TRACK_PEAK:         1.059695
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/08.flac
+
+Track 9 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -8.5 LUFS
+    Threshold: -18.9 LUFS
+
+  Loudness range:
+    LRA:         5.9 LU
+    Threshold: -28.9 LUFS
+    LRA low:   -12.5 LUFS
+    LRA high:   -6.7 LUFS
+
+  True peak:
+    Peak:        0.3 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:45.240
+    Samples:     12577320
+    Frames:      21390
+    Pregap LSN:  none
+    Start LSN:   158195
+    End LSN:     179584 (with offset: 179585)
+
+  EAC CRC32:     9FFCC9DB
+  Accurip:       not found
+    Accurip v1:  4B2E46EC
+    Accurip v2:  89D65641
+    Accurip 450: EBEFCA3B
+
+  Metadata:
+    track:                         9
+    tracktotal:                    12
+    discid:                        ae.KpaW2ZYdA4AZ5Xg_tclopOhY-
+    cddb:                          A60C890C
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (AE.K)
+    title:                         Unknown track
+    isrc:                          GBAYE9701370
+    creation_time:                 2026-12-08T17:50:26
+    REPLAYGAIN_TRACK_GAIN:         -9.48 dB
+    R128_TRACK_GAIN:               -1148
+    REPLAYGAIN_TRACK_RANGE:        5.87 dB
+    REPLAYGAIN_TRACK_PEAK:         1.033555
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/09.flac
+
+Track 10 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -9.9 LUFS
+    Threshold: -20.0 LUFS
+
+  Loudness range:
+    LRA:         4.8 LU
+    Threshold: -29.9 LUFS
+    LRA low:   -13.2 LUFS
+    LRA high:   -8.4 LUFS
+
+  True peak:
+    Peak:        1.1 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:48.180
+    Samples:     10078320
+    Frames:      17140
+    Pregap LSN:  none
+    Start LSN:   179585
+    End LSN:     196724 (with offset: 196725)
+
+  EAC CRC32:     6381539D
+  Accurip:       not found
+    Accurip v1:  D840A975
+    Accurip v2:  B067A016
+    Accurip 450: CCE5D09C
+
+  Metadata:
+    track:                         10
+    tracktotal:                    12
+    discid:                        ae.KpaW2ZYdA4AZ5Xg_tclopOhY-
+    cddb:                          A60C890C
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (AE.K)
+    title:                         Unknown track
+    isrc:                          GBAYE9700386
+    creation_time:                 2026-12-08T17:52:28
+    REPLAYGAIN_TRACK_GAIN:         -8.11 dB
+    R128_TRACK_GAIN:               -796
+    REPLAYGAIN_TRACK_RANGE:        4.81 dB
+    REPLAYGAIN_TRACK_PEAK:         1.131895
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/10.flac
+
+Track 11 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -8.8 LUFS
+    Threshold: -19.2 LUFS
+
+  Loudness range:
+    LRA:         3.1 LU
+    Threshold: -29.2 LUFS
+    LRA low:   -10.5 LUFS
+    LRA high:   -7.4 LUFS
+
+  True peak:
+    Peak:        0.7 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:19.240
+    Samples:     11450124
+    Frames:      19473
+    Pregap LSN:  none
+    Start LSN:   196725
+    End LSN:     216197 (with offset: 216198)
+
+  EAC CRC32:     40E0ADF6
+  Accurip:       not found
+    Accurip v1:  2D836BF5
+    Accurip v2:  BD27FBED
+    Accurip 450: 68D7415B
+
+  Metadata:
+    track:                         11
+    tracktotal:                    12
+    discid:                        ae.KpaW2ZYdA4AZ5Xg_tclopOhY-
+    cddb:                          A60C890C
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (AE.K)
+    title:                         Unknown track
+    isrc:                          GBAYE9701375
+    creation_time:                 2026-12-08T17:54:05
+    REPLAYGAIN_TRACK_GAIN:         -9.23 dB
+    R128_TRACK_GAIN:               -1083
+    REPLAYGAIN_TRACK_RANGE:        3.12 dB
+    REPLAYGAIN_TRACK_PEAK:         1.084955
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/11.flac
+
+Track 12 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -9.8 LUFS
+    Threshold: -20.0 LUFS
+
+  Loudness range:
+    LRA:         8.8 LU
+    Threshold: -30.0 LUFS
+    LRA low:   -15.9 LUFS
+    LRA high:   -7.1 LUFS
+
+  True peak:
+    Peak:        1.4 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:05:26.300
+    Samples:     14400120
+    Frames:      24490
+    Pregap LSN:  none
+    Start LSN:   216198
+    End LSN:     240687
+    Appended:    1 frames of silence
+
+  EAC CRC32:     F1941C1F
+  Accurip:       not found
+    Accurip v1:  B75954E4
+    Accurip v2:  300A89BC
+    Accurip 450: 2B143722
+
+  Metadata:
+    track:                         12
+    tracktotal:                    12
+    discid:                        ae.KpaW2ZYdA4AZ5Xg_tclopOhY-
+    cddb:                          A60C890C
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (AE.K)
+    title:                         Unknown track
+    isrc:                          GBAYE9701378
+    creation_time:                 2026-12-08T17:55:52
+    REPLAYGAIN_TRACK_GAIN:         -8.16 dB
+    R128_TRACK_GAIN:               -808
+    REPLAYGAIN_TRACK_RANGE:        8.77 dB
+    REPLAYGAIN_TRACK_PEAK:         1.175136
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/12.flac
+
+Album Loudness Summary:
+
+  Integrated loudness:
+    I:          -9.2 LUFS
+    Threshold: -19.5 LUFS
+
+  Loudness range:
+    LRA:         8.0 LU
+    Threshold: -29.5 LUFS
+    LRA low:   -14.9 LUFS
+    LRA high:   -6.9 LUFS
+
+  True peak:
+    Peak:        1.6 dBFS
+
+Paranoia status counts:
+  READ:          73724
+  VERIFY:        14714
+  OVERLAP:       3193
+
+Ripping errors: 0
+Ripping finished at 2026-12-08T17:58:06
+Log FUN512: E4uDwDOVHMEU0uKE5nHlK0E43CjmxOJgphn9.AbgvzcqKbVmQWOTqs8TWk6F1mZeaTo7I5oD71aVeS0xxTwzlA

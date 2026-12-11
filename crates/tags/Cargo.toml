@@ -1,0 +1,21 @@
+[package]
+name = "sloppy-tags"
+description = "Writing and reading tags and embedded art via lofty."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+lofty.workspace = true
+ebur128.workspace = true
+symphonia.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

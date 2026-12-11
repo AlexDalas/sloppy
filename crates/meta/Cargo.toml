@@ -1,0 +1,23 @@
+[package]
+name = "sloppy-meta"
+description = "MusicBrainz client, release matching and Picard-compatible tag mapping."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+sloppy-net.workspace = true
+serde.workspace = true
+sloppy-core-api.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tokio.workspace = true
+sloppy-settings.workspace = true
+
+[lints]
+workspace = true

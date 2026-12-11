@@ -1,0 +1,6522 @@
+{
+ "offset-count": 11,
+ "sectors": 198888,
+ "id": "VlyGG2LmFKYxS8GqkM78LOi7EeI-",
+ "offsets": [
+  150,
+  19360,
+  39528,
+  61785,
+  76765,
+  94058,
+  111020,
+  129548,
+  145165,
+  161665,
+  180393
+ ],
+ "releases": [
+  {
+   "artist-credit": [
+    {
+     "artist": {
+      "disambiguation": "American rock band",
+      "name": "R.E.M.",
+      "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+      "sort-name": "R.E.M.",
+      "country": "US",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+     },
+     "name": "R.E.M.",
+     "joinphrase": ""
+    }
+   ],
+   "barcode": "075992649629",
+   "cover-art-archive": {
+    "back": true,
+    "artwork": true,
+    "front": true,
+    "darkened": false,
+    "count": 10
+   },
+   "country": "DE",
+   "quality": "normal",
+   "title": "Out of Time",
+   "disambiguation": "",
+   "label-info": [
+    {
+     "catalog-number": "7599-26496-2",
+     "label": {
+      "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across",
+      "id": "c595c289-47ce-4fba-b999-b87503e8cb71",
+      "name": "Warner Bros. Records",
+      "label-code": 392,
+      "sort-name": "Warner Bros. Records",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "type": "Imprint"
+     }
+    }
+   ],
+   "date": "1991-03-08",
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   },
+   "id": "bd797f26-ddc1-43ae-8950-1757e28753cb",
+   "media": [
+    {
+     "track-count": 11,
+     "id": "1295f75f-35d6-3595-8329-ee5dc8718ec7",
+     "track-offset": 0,
+     "discs": [
+      {
+       "offsets": [
+        150,
+        19136,
+        39096,
+        61194,
+        75884,
+        92969,
+        109756,
+        128063,
+        143489,
+        159740,
+        178270
+       ],
+       "id": "6To4Y3hdIWXSlGuSaU21OmwQ6GA-",
+       "sectors": 196763,
+       "offset-count": 11
+      },
+      {
+       "sectors": 198861,
+       "offset-count": 11,
+       "id": "T_uGY2RFukAlFxM90xy_NphPGUg-",
+       "offsets": [
+        150,
+        19360,
+        39528,
+        61785,
+        76765,
+        94058,
+        111020,
+        129548,
+        145165,
+        161665,
+        180393
+       ]
+      },
+      {
+       "offset-count": 11,
+       "sectors": 198915,
+       "id": "Tj6Ac59Yy5PM.oE6wM0bzs94Tz0-",
+       "offsets": [
+        183,
+        19368,
+        39535,
+        61790,
+        76770,
+        94065,
+        111028,
+        129553,
+        145175,
+        161673,
+        180400
+       ]
+      },
+      {
+       "sectors": 198833,
+       "offset-count": 11,
+       "id": "UHkVz6wei1GffNIlc.8MUjyg8VM-",
+       "offsets": [
+        150,
+        19303,
+        39473,
+        61725,
+        76708,
+        94003,
+        110968,
+        129488,
+        145113,
+        161613,
+        180340
+       ]
+      },
+      {
+       "offsets": [
+        150,
+        19360,
+        39528,
+        61785,
+        76765,
+        94058,
+        111020,
+        129548,
+        145165,
+        161665,
+        180393
+       ],
+       "sectors": 198888,
+       "offset-count": 11,
+       "id": "VlyGG2LmFKYxS8GqkM78LOi7EeI-"
+      },
+      {
+       "offsets": [
+        150,
+        19307,
+        39480,
+        61737,
+        76710,
+        94000,
+        110970,
+        129492,
+        145115,
+        161617,
+        180345
+       ],
+       "offset-count": 11,
+       "sectors": 198817,
+       "id": "WfjXOJfpk5voqmg5XerFvgFI8jM-"
+      },
+      {
+       "offsets": [
+        182,
+        19335,
+        39505,
+        61757,
+        76740,
+        94035,
+        111000,
+        129520,
+        145145,
+        161645,
+        180372
+       ],
+       "id": "YJkLEEqpbgbbMArXD1WckOtG9ao-",
+       "offset-count": 11,
+       "sectors": 198865
+      },
+      {
+       "sectors": 198822,
+       "offset-count": 11,
+       "id": "YpTOvbdWk9wVx8WjEDmnPqfvpME-",
+       "offsets": [
+        150,
+        19317,
+        39475,
+        61737,
+        76712,
+        94005,
+        110972,
+        129495,
+        145115,
+        161615,
+        180340
+       ]
+      },
+      {
+       "offsets": [
+        150,
+        19117,
+        39101,
+        61167,
+        75964,
+        93073,
+        109852,
+        128186,
+        143625,
+        159940,
+        178481
+       ],
+       "offset-count": 11,
+       "sectors": 196974,
+       "id": "aWqtRzBnFKe8KwMDRwnl5tNCk2w-"
+      },
+      {
+       "offsets": [
+        150,
+        19512,
+        39832,
+        62241,
+        77373,
+        94818,
+        111932,
+        130612,
+        146381,
+        163033,
+        181913
+       ],
+       "id": "iMt7fbtk3CkTUE3AIctQn_BM41k-",
+       "offset-count": 11,
+       "sectors": 200408
+      },
+      {
+       "id": "y_cEA6v5VudzjcGiCqBoGfjM4OI-",
+       "offset-count": 11,
+       "sectors": 198865,
+       "offsets": [
+        150,
+        19302,
+        39472,
+        61725,
+        76707,
+        94002,
+        110967,
+        129487,
+        145112,
+        161612,
+        180340
+       ]
+      }
+     ],
+     "format": "CD",
+     "title": "",
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "tracks": [
+      {
+       "number": "1",
+       "recording": {
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "id": "64aad9b3-f3fe-4398-bc00-292bc43f79aa",
+        "isrcs": [
+         "USC4R1605372",
+         "USWB19901520"
+        ],
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "sort-name": "R.E.M."
+          }
+         }
+        ],
+        "length": 255133,
+        "title": "Radio Song",
+        "disambiguation": ""
+       },
+       "length": 256133,
+       "title": "Radio Song",
+       "position": 1,
+       "id": "88aac9c5-c983-374a-b6b9-c14ba4b45edd",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ]
+      },
+      {
+       "position": 2,
+       "title": "Losing My Religion",
+       "length": 268906,
+       "number": "2",
+       "recording": {
+        "disambiguation": "",
+        "title": "Losing My Religion",
+        "length": 268427,
+        "artist-credit": [
+         {
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M."
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "isrcs": [
+         "USC4R1605373",
+         "USWB10402077",
+         "USWB11102866",
+         "USWB19901521"
+        ],
+        "id": "d4e0a590-e461-499a-8f62-b595b6c65ada",
+        "first-release-date": "1991-02",
+        "video": false
+       },
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "id": "5474d71e-511c-39f5-8556-44c5657322da"
+      },
+      {
+       "position": 3,
+       "title": "Low",
+       "length": 296760,
+       "number": "3",
+       "recording": {
+        "length": 296733,
+        "title": "Low",
+        "disambiguation": "",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "id": "dcff956e-74a0-4d93-8a3d-edd09d75daf8",
+        "isrcs": [
+         "USC4R1605374",
+         "USWB19901522"
+        ],
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ]
+       },
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "country": "US",
+          "sort-name": "R.E.M."
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "id": "65dc9352-bc16-3ea2-bed3-5d5e3eb50ee7"
+      },
+      {
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "sort-name": "R.E.M."
+         }
+        }
+       ],
+       "id": "8378b17d-da9f-3957-b103-9af035eca84b",
+       "position": 4,
+       "title": "Near Wild Heaven",
+       "length": 199733,
+       "number": "4",
+       "recording": {
+        "title": "Near Wild Heaven",
+        "disambiguation": "",
+        "length": 199360,
+        "id": "e267afb8-98f3-409e-82d1-16de477aa5f9",
+        "isrcs": [
+         "USC4R1605375",
+         "USWB19901523"
+        ],
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band"
+          }
+         }
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08"
+       }
+      },
+      {
+       "id": "cf0fadcb-055e-39c4-9164-67dbfa0670c7",
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "isrcs": [
+         "USC4R1605376",
+         "USWB19901524"
+        ],
+        "id": "52dfd3b8-6124-409c-8b70-44e33bebf0e3",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "disambiguation": "",
+        "title": "Endgame",
+        "length": 230573
+       },
+       "number": "5",
+       "length": 230573,
+       "title": "Endgame",
+       "position": 5
+      },
+      {
+       "id": "f8f3f6f0-2172-39cc-8f70-e9b8357a8fe5",
+       "artist-credit": [
+        {
+         "artist": {
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "number": "6",
+       "recording": {
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          }
+         }
+        ],
+        "id": "c4b618c1-9507-4238-8e13-657286547b09",
+        "isrcs": [
+         "USC4R1605377",
+         "USWB11102868",
+         "USWB19901525"
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "disambiguation": "",
+        "title": "Shiny Happy People",
+        "length": 225786
+       },
+       "length": 226160,
+       "title": "Shiny Happy People",
+       "position": 6
+      },
+      {
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         }
+        }
+       ],
+       "id": "fa30c867-6414-35ec-8b14-73d61e08f846",
+       "length": 247040,
+       "recording": {
+        "disambiguation": "",
+        "title": "Belong",
+        "length": 246973,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605378",
+         "USWB19901526"
+        ],
+        "id": "bc8bfa74-2e93-433d-bab8-a6f44d55d3cb",
+        "first-release-date": "1991-03-08",
+        "video": false
+       },
+       "number": "7",
+       "position": 7,
+       "title": "Belong"
+      },
+      {
+       "length": 208226,
+       "recording": {
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "artist-credit": [
+         {
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "isrcs": [
+         "USC4R1605379",
+         "USWB19901527"
+        ],
+        "id": "183b0586-b8dc-4bd4-9abb-17e98fb3f29f",
+        "length": 208000,
+        "disambiguation": "",
+        "title": "Half a World Away"
+       },
+       "number": "8",
+       "position": 8,
+       "title": "Half a World Away",
+       "artist-credit": [
+        {
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "id": "8e579790-f48b-351f-9a41-ce41210887ca"
+      },
+      {
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "id": "22426d6c-a4b5-3fb1-bacb-e0e93dcb3379",
+       "position": 9,
+       "title": "Texarkana",
+       "length": 220000,
+       "number": "9",
+       "recording": {
+        "id": "742ec33d-5320-45a7-9adf-bfbaa858d2aa",
+        "isrcs": [
+         "USC4R1605380",
+         "USWB19901528"
+        ],
+        "artist-credit": [
+         {
+          "artist": {
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M."
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "title": "Texarkana",
+        "disambiguation": "",
+        "length": 220000
+       }
+      },
+      {
+       "position": 10,
+       "title": "Country Feedback",
+       "length": 249706,
+       "number": "10",
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "id": "0c4b7e22-9b70-4a6c-bc96-60258ae3d372",
+        "isrcs": [
+         "USC4R1605381",
+         "USWB11102867",
+         "USWB19901529"
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "disambiguation": "",
+        "title": "Country Feedback",
+        "length": 249560
+       },
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "id": "4b09c818-0c94-3075-a247-a56944f3287d"
+      },
+      {
+       "number": "11",
+       "recording": {
+        "length": 246600,
+        "disambiguation": "",
+        "title": "Me in Honey",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "artist-credit": [
+         {
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M."
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "id": "09aa0113-99af-4f4e-aea6-8636de91bce9",
+        "isrcs": [
+         "USC4R1605382",
+         "USWB19901530"
+        ]
+       },
+       "length": 246600,
+       "title": "Me in Honey",
+       "position": 11,
+       "id": "2f7e59ed-0b06-3973-8c1e-aa2c3c5af544",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         }
+        }
+       ]
+      }
+     ],
+     "position": 1
+    }
+   ],
+   "asin": "B000002LOE",
+   "status": "Official",
+   "release-events": [
+    {
+     "date": "1991-03-08",
+     "area": {
+      "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+      "name": "Germany",
+      "disambiguation": "",
+      "iso-3166-1-codes": [
+       "DE"
+      ],
+      "type": null,
+      "type-id": null,
+      "sort-name": "Germany"
+     }
+    },
+    {
+     "date": "1991-03-11",
+     "area": {
+      "disambiguation": "",
+      "name": "Europe",
+      "sort-name": "Europe",
+      "type-id": null,
+      "type": null,
+      "iso-3166-1-codes": [
+       "XE"
+      ],
+      "id": "89a675c2-3e37-3518-b83c-418bad59a85a"
+     }
+    }
+   ],
+   "release-group": {
+    "artist-credit": [
+     {
+      "name": "R.E.M.",
+      "joinphrase": "",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "sort-name": "R.E.M.",
+       "country": "US",
+       "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+       "name": "R.E.M.",
+       "disambiguation": "American rock band"
+      }
+     }
+    ],
+    "id": "400a5fdd-e616-3598-a9bf-cd8275cb53d0",
+    "secondary-types": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "secondary-type-ids": [],
+    "first-release-date": "1991-03-08",
+    "primary-type": "Album",
+    "disambiguation": "",
+    "title": "Out of Time"
+   },
+   "packaging": "Jewel Case",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+  },
+  {
+   "country": "US",
+   "quality": "normal",
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+   "label-info": [
+    {
+     "catalog-number": "9 26496-2",
+     "label": {
+      "name": "Warner Bros. Records",
+      "id": "c595c289-47ce-4fba-b999-b87503e8cb71",
+      "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across",
+      "type": "Imprint",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "label-code": 392,
+      "sort-name": "Warner Bros. Records"
+     }
+    }
+   ],
+   "disambiguation": "barcode on center left edge",
+   "date": "1991-03-12",
+   "title": "Out of Time",
+   "cover-art-archive": {
+    "artwork": true,
+    "back": true,
+    "front": true,
+    "darkened": false,
+    "count": 7
+   },
+   "artist-credit": [
+    {
+     "joinphrase": "",
+     "name": "R.E.M.",
+     "artist": {
+      "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+      "name": "R.E.M.",
+      "disambiguation": "American rock band",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "type": "Group",
+      "country": "US",
+      "sort-name": "R.E.M."
+     }
+    }
+   ],
+   "barcode": "075992649629",
+   "release-events": [
+    {
+     "area": {
+      "disambiguation": "",
+      "name": "United States",
+      "sort-name": "United States",
+      "type": null,
+      "iso-3166-1-codes": [
+       "US"
+      ],
+      "type-id": null,
+      "id": "489ce91b-6658-3307-9877-795b68554c98"
+     },
+     "date": "1991-03-12"
+    }
+   ],
+   "status": "Official",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-group": {
+    "disambiguation": "",
+    "title": "Out of Time",
+    "secondary-type-ids": [],
+    "first-release-date": "1991-03-08",
+    "primary-type": "Album",
+    "artist-credit": [
+     {
+      "name": "R.E.M.",
+      "joinphrase": "",
+      "artist": {
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "sort-name": "R.E.M.",
+       "country": "US",
+       "name": "R.E.M.",
+       "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+       "disambiguation": "American rock band"
+      }
+     }
+    ],
+    "id": "400a5fdd-e616-3598-a9bf-cd8275cb53d0",
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "secondary-types": []
+   },
+   "packaging": "Jewel Case",
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "asin": "B000002LOE",
+   "media": [
+    {
+     "title": "",
+     "tracks": [
+      {
+       "title": "Radio Song",
+       "position": 1,
+       "number": "1",
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "country": "US",
+           "sort-name": "R.E.M."
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "isrcs": [
+         "USC4R1605372",
+         "USWB19901520"
+        ],
+        "id": "64aad9b3-f3fe-4398-bc00-292bc43f79aa",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "disambiguation": "",
+        "title": "Radio Song",
+        "length": 255133
+       },
+       "length": 255373,
+       "id": "8542281a-0eb1-3b4b-ae57-47e8b5f93812",
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ]
+      },
+      {
+       "length": 268933,
+       "number": "2",
+       "recording": {
+        "video": false,
+        "first-release-date": "1991-02",
+        "id": "d4e0a590-e461-499a-8f62-b595b6c65ada",
+        "isrcs": [
+         "USC4R1605373",
+         "USWB10402077",
+         "USWB11102866",
+         "USWB19901521"
+        ],
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "length": 268427,
+        "title": "Losing My Religion",
+        "disambiguation": ""
+       },
+       "position": 2,
+       "title": "Losing My Religion",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         }
+        }
+       ],
+       "id": "d92ae389-0a6b-3394-a3a6-0bd6836c6807"
+      },
+      {
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "id": "3f05ed79-d7b2-3caf-bc0f-347881b2b230",
+       "length": 296693,
+       "recording": {
+        "disambiguation": "",
+        "title": "Low",
+        "length": 296733,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          }
+         }
+        ],
+        "id": "dcff956e-74a0-4d93-8a3d-edd09d75daf8",
+        "isrcs": [
+         "USC4R1605374",
+         "USWB19901522"
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08"
+       },
+       "number": "3",
+       "position": 3,
+       "title": "Low"
+      },
+      {
+       "length": 199773,
+       "number": "4",
+       "recording": {
+        "isrcs": [
+         "USC4R1605375",
+         "USWB19901523"
+        ],
+        "id": "e267afb8-98f3-409e-82d1-16de477aa5f9",
+        "artist-credit": [
+         {
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "title": "Near Wild Heaven",
+        "disambiguation": "",
+        "length": 199360
+       },
+       "position": 4,
+       "title": "Near Wild Heaven",
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "id": "c2223221-4bee-3bb2-b135-148199eebe94"
+      },
+      {
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         }
+        }
+       ],
+       "id": "e0a1c58a-73f6-32e9-8b9d-e95f472cdc42",
+       "length": 230600,
+       "number": "5",
+       "recording": {
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M."
+          }
+         }
+        ],
+        "id": "52dfd3b8-6124-409c-8b70-44e33bebf0e3",
+        "isrcs": [
+         "USC4R1605376",
+         "USWB19901524"
+        ],
+        "length": 230573,
+        "disambiguation": "",
+        "title": "Endgame"
+       },
+       "position": 5,
+       "title": "Endgame"
+      },
+      {
+       "title": "Shiny Happy People",
+       "position": 6,
+       "recording": {
+        "disambiguation": "",
+        "title": "Shiny Happy People",
+        "length": 225786,
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605377",
+         "USWB11102868",
+         "USWB19901525"
+        ],
+        "id": "c4b618c1-9507-4238-8e13-657286547b09",
+        "first-release-date": "1991-03-08",
+        "video": false
+       },
+       "number": "6",
+       "length": 226200,
+       "id": "b396201e-dec8-3b71-9fb9-164a1f87a456",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "country": "US",
+          "sort-name": "R.E.M."
+         }
+        }
+       ]
+      },
+      {
+       "recording": {
+        "id": "bc8bfa74-2e93-433d-bab8-a6f44d55d3cb",
+        "isrcs": [
+         "USC4R1605378",
+         "USWB19901526"
+        ],
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group"
+          }
+         }
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "title": "Belong",
+        "disambiguation": "",
+        "length": 246973
+       },
+       "number": "7",
+       "length": 246933,
+       "title": "Belong",
+       "position": 7,
+       "id": "7b5066c4-881f-3a9a-9706-7b321e35068f",
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ]
+      },
+      {
+       "title": "Half a World Away",
+       "position": 8,
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "isrcs": [
+         "USC4R1605379",
+         "USWB19901527"
+        ],
+        "id": "183b0586-b8dc-4bd4-9abb-17e98fb3f29f",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "disambiguation": "",
+        "title": "Half a World Away",
+        "length": 208000
+       },
+       "number": "8",
+       "length": 208333,
+       "id": "94c3ca49-c659-3846-8751-f907eb052de4",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ]
+      },
+      {
+       "artist-credit": [
+        {
+         "artist": {
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "id": "dd72d603-f328-31ef-8d01-f831a037c2ef",
+       "position": 9,
+       "title": "Texarkana",
+       "length": 220000,
+       "number": "9",
+       "recording": {
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band"
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605380",
+         "USWB19901528"
+        ],
+        "id": "742ec33d-5320-45a7-9adf-bfbaa858d2aa",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "disambiguation": "",
+        "title": "Texarkana",
+        "length": 220000
+       }
+      },
+      {
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         }
+        }
+       ],
+       "id": "cd3744b7-21d5-32ba-a0ed-1e26e2189b2e",
+       "position": 10,
+       "title": "Country Feedback",
+       "length": 249693,
+       "recording": {
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "id": "0c4b7e22-9b70-4a6c-bc96-60258ae3d372",
+        "isrcs": [
+         "USC4R1605381",
+         "USWB11102867",
+         "USWB19901529"
+        ],
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "length": 249560,
+        "title": "Country Feedback",
+        "disambiguation": ""
+       },
+       "number": "10"
+      },
+      {
+       "recording": {
+        "length": 246600,
+        "title": "Me in Honey",
+        "disambiguation": "",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "isrcs": [
+         "USC4R1605382",
+         "USWB19901530"
+        ],
+        "id": "09aa0113-99af-4f4e-aea6-8636de91bce9",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band"
+          }
+         }
+        ]
+       },
+       "number": "11",
+       "length": 246573,
+       "title": "Me in Honey",
+       "position": 11,
+       "id": "0405910d-f56b-3d14-a5ae-916594e250b0",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         }
+        }
+       ]
+      }
+     ],
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "position": 1,
+     "format": "CD",
+     "id": "d41adac0-e9a1-39dc-ac18-c2d5491ff1db",
+     "track-offset": 0,
+     "discs": [
+      {
+       "offset-count": 11,
+       "sectors": 198208,
+       "id": ".4SzDWOJmnVHn9doiYv5MYtkFdg-",
+       "offsets": [
+        150,
+        19227,
+        39320,
+        61572,
+        76396,
+        93618,
+        110546,
+        128989,
+        144568,
+        160953,
+        179620
+       ]
+      },
+      {
+       "offsets": [
+        150,
+        19136,
+        39096,
+        61194,
+        75884,
+        92969,
+        109756,
+        128063,
+        143489,
+        159740,
+        178270
+       ],
+       "offset-count": 11,
+       "sectors": 196763,
+       "id": "6To4Y3hdIWXSlGuSaU21OmwQ6GA-"
+      },
+      {
+       "offsets": [
+        150,
+        19225,
+        39330,
+        61572,
+        76411,
+        93642,
+        110572,
+        129019,
+        144594,
+        160985,
+        179655
+       ],
+       "offset-count": 11,
+       "sectors": 198148,
+       "id": "HaytvkQix0d3bsIuhhdvBZAAaz8-"
+      },
+      {
+       "offset-count": 11,
+       "sectors": 198861,
+       "id": "T_uGY2RFukAlFxM90xy_NphPGUg-",
+       "offsets": [
+        150,
+        19360,
+        39528,
+        61785,
+        76765,
+        94058,
+        111020,
+        129548,
+        145165,
+        161665,
+        180393
+       ]
+      },
+      {
+       "offsets": [
+        183,
+        19368,
+        39535,
+        61790,
+        76770,
+        94065,
+        111028,
+        129553,
+        145175,
+        161673,
+        180400
+       ],
+       "sectors": 198915,
+       "offset-count": 11,
+       "id": "Tj6Ac59Yy5PM.oE6wM0bzs94Tz0-"
+      },
+      {
+       "offsets": [
+        150,
+        19303,
+        39473,
+        61725,
+        76708,
+        94003,
+        110968,
+        129488,
+        145113,
+        161613,
+        180340
+       ],
+       "sectors": 198833,
+       "offset-count": 11,
+       "id": "UHkVz6wei1GffNIlc.8MUjyg8VM-"
+      },
+      {
+       "offsets": [
+        150,
+        19360,
+        39528,
+        61785,
+        76765,
+        94058,
+        111020,
+        129548,
+        145165,
+        161665,
+        180393
+       ],
+       "id": "VlyGG2LmFKYxS8GqkM78LOi7EeI-",
+       "offset-count": 11,
+       "sectors": 198888
+      },
+      {
+       "offsets": [
+        150,
+        19307,
+        39480,
+        61737,
+        76710,
+        94000,
+        110970,
+        129492,
+        145115,
+        161617,
+        180345
+       ],
+       "id": "WfjXOJfpk5voqmg5XerFvgFI8jM-",
+       "offset-count": 11,
+       "sectors": 198817
+      },
+      {
+       "id": "YJkLEEqpbgbbMArXD1WckOtG9ao-",
+       "offset-count": 11,
+       "sectors": 198865,
+       "offsets": [
+        182,
+        19335,
+        39505,
+        61757,
+        76740,
+        94035,
+        111000,
+        129520,
+        145145,
+        161645,
+        180372
+       ]
+      },
+      {
+       "offset-count": 11,
+       "sectors": 198822,
+       "id": "YpTOvbdWk9wVx8WjEDmnPqfvpME-",
+       "offsets": [
+        150,
+        19317,
+        39475,
+        61737,
+        76712,
+        94005,
+        110972,
+        129495,
+        145115,
+        161615,
+        180340
+       ]
+      },
+      {
+       "sectors": 196974,
+       "offset-count": 11,
+       "id": "aWqtRzBnFKe8KwMDRwnl5tNCk2w-",
+       "offsets": [
+        150,
+        19117,
+        39101,
+        61167,
+        75964,
+        93073,
+        109852,
+        128186,
+        143625,
+        159940,
+        178481
+       ]
+      },
+      {
+       "offsets": [
+        150,
+        19302,
+        39472,
+        61725,
+        76707,
+        94002,
+        110967,
+        129487,
+        145112,
+        161612,
+        180340
+       ],
+       "offset-count": 11,
+       "sectors": 198865,
+       "id": "y_cEA6v5VudzjcGiCqBoGfjM4OI-"
+      }
+     ],
+     "track-count": 11
+    }
+   ],
+   "id": "e62cecad-7029-3efd-8535-477cd74851fe"
+  },
+  {
+   "status": "Official",
+   "release-events": [
+    {
+     "date": "1991",
+     "area": {
+      "disambiguation": "",
+      "name": "Canada",
+      "sort-name": "Canada",
+      "type-id": null,
+      "type": null,
+      "iso-3166-1-codes": [
+       "CA"
+      ],
+      "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "400a5fdd-e616-3598-a9bf-cd8275cb53d0",
+    "secondary-types": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "country": "US",
+       "sort-name": "R.E.M.",
+       "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+       "name": "R.E.M.",
+       "disambiguation": "American rock band"
+      },
+      "joinphrase": "",
+      "name": "R.E.M."
+     }
+    ],
+    "primary-type": "Album",
+    "secondary-type-ids": [],
+    "first-release-date": "1991-03-08",
+    "title": "Out of Time",
+    "disambiguation": ""
+   },
+   "packaging": null,
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "asin": "B000002LOE",
+   "media": [
+    {
+     "format": "CD",
+     "position": 1,
+     "tracks": [
+      {
+       "title": "Radio Song",
+       "position": 1,
+       "recording": {
+        "length": 255133,
+        "disambiguation": "",
+        "title": "Radio Song",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "country": "US",
+           "sort-name": "R.E.M."
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605372",
+         "USWB19901520"
+        ],
+        "id": "64aad9b3-f3fe-4398-bc00-292bc43f79aa"
+       },
+       "number": "1",
+       "length": 256133,
+       "id": "93dacc2a-e4e1-3458-8714-8b292968fee8",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+         }
+        }
+       ]
+      },
+      {
+       "id": "37bf276f-c9ca-34f3-a148-4f771c0f4fb5",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "country": "US",
+          "sort-name": "R.E.M."
+         }
+        }
+       ],
+       "title": "Losing My Religion",
+       "position": 2,
+       "number": "2",
+       "recording": {
+        "first-release-date": "1991-02",
+        "video": false,
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M."
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605373",
+         "USWB10402077",
+         "USWB11102866",
+         "USWB19901521"
+        ],
+        "id": "d4e0a590-e461-499a-8f62-b595b6c65ada",
+        "length": 268427,
+        "disambiguation": "",
+        "title": "Losing My Religion"
+       },
+       "length": 268906
+      },
+      {
+       "recording": {
+        "length": 296733,
+        "title": "Low",
+        "disambiguation": "",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "id": "dcff956e-74a0-4d93-8a3d-edd09d75daf8",
+        "isrcs": [
+         "USC4R1605374",
+         "USWB19901522"
+        ],
+        "artist-credit": [
+         {
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ]
+       },
+       "number": "3",
+       "length": 296760,
+       "title": "Low",
+       "position": 3,
+       "id": "56b16675-3b3b-3557-9e41-39ca04d858e1",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         }
+        }
+       ]
+      },
+      {
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         }
+        }
+       ],
+       "id": "621e5ba4-bc23-3642-9fb6-5aeddb5a0e9f",
+       "position": 4,
+       "title": "Near Wild Heaven",
+       "length": 199733,
+       "recording": {
+        "title": "Near Wild Heaven",
+        "disambiguation": "",
+        "length": 199360,
+        "isrcs": [
+         "USC4R1605375",
+         "USWB19901523"
+        ],
+        "id": "e267afb8-98f3-409e-82d1-16de477aa5f9",
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band"
+          }
+         }
+        ],
+        "first-release-date": "1991-03-08",
+        "video": false
+       },
+       "number": "4"
+      },
+      {
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "id": "34bbad1f-b122-3679-b991-3bb4e89fa211",
+       "position": 5,
+       "title": "Endgame",
+       "length": 230573,
+       "number": "5",
+       "recording": {
+        "length": 230573,
+        "title": "Endgame",
+        "disambiguation": "",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "isrcs": [
+         "USC4R1605376",
+         "USWB19901524"
+        ],
+        "id": "52dfd3b8-6124-409c-8b70-44e33bebf0e3",
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         }
+        }
+       ],
+       "id": "fe60046f-262d-3a1f-8821-34838772d33c",
+       "position": 6,
+       "title": "Shiny Happy People",
+       "length": 226160,
+       "number": "6",
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "id": "c4b618c1-9507-4238-8e13-657286547b09",
+        "isrcs": [
+         "USC4R1605377",
+         "USWB11102868",
+         "USWB19901525"
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "disambiguation": "",
+        "title": "Shiny Happy People",
+        "length": 225786
+       }
+      },
+      {
+       "id": "5a25807d-3f58-3932-8ce5-eb1917b1b26d",
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "title": "Belong",
+       "position": 7,
+       "number": "7",
+       "recording": {
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "id": "bc8bfa74-2e93-433d-bab8-a6f44d55d3cb",
+        "isrcs": [
+         "USC4R1605378",
+         "USWB19901526"
+        ],
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+          }
+         }
+        ],
+        "length": 246973,
+        "title": "Belong",
+        "disambiguation": ""
+       },
+       "length": 247040
+      },
+      {
+       "id": "f5045dae-c803-3b98-847d-9a12dc56923b",
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "country": "US",
+          "sort-name": "R.E.M."
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "number": "8",
+       "recording": {
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "isrcs": [
+         "USC4R1605379",
+         "USWB19901527"
+        ],
+        "id": "183b0586-b8dc-4bd4-9abb-17e98fb3f29f",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M."
+          }
+         }
+        ],
+        "length": 208000,
+        "title": "Half a World Away",
+        "disambiguation": ""
+       },
+       "length": 208226,
+       "title": "Half a World Away",
+       "position": 8
+      },
+      {
+       "length": 220000,
+       "recording": {
+        "disambiguation": "",
+        "title": "Texarkana",
+        "length": 220000,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "id": "742ec33d-5320-45a7-9adf-bfbaa858d2aa",
+        "isrcs": [
+         "USC4R1605380",
+         "USWB19901528"
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08"
+       },
+       "number": "9",
+       "position": 9,
+       "title": "Texarkana",
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "id": "83746390-47d6-328b-94b1-341639e19471"
+      },
+      {
+       "title": "Country Feedback",
+       "position": 10,
+       "recording": {
+        "title": "Country Feedback",
+        "disambiguation": "",
+        "length": 249560,
+        "isrcs": [
+         "USC4R1605381",
+         "USWB11102867",
+         "USWB19901529"
+        ],
+        "id": "0c4b7e22-9b70-4a6c-bc96-60258ae3d372",
+        "artist-credit": [
+         {
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "sort-name": "R.E.M."
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "first-release-date": "1991-03-08",
+        "video": false
+       },
+       "number": "10",
+       "length": 249706,
+       "id": "c2eac0a0-88f7-32ee-8b0e-568b67c179ff",
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ]
+      },
+      {
+       "id": "7be449d3-095b-352f-a240-36b81e90b335",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "number": "11",
+       "recording": {
+        "length": 246600,
+        "title": "Me in Honey",
+        "disambiguation": "",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "id": "09aa0113-99af-4f4e-aea6-8636de91bce9",
+        "isrcs": [
+         "USC4R1605382",
+         "USWB19901530"
+        ],
+        "artist-credit": [
+         {
+          "artist": {
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M."
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ]
+       },
+       "length": 246600,
+       "title": "Me in Honey",
+       "position": 11
+      }
+     ],
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "title": "",
+     "track-count": 11,
+     "track-offset": 0,
+     "discs": [
+      {
+       "offsets": [
+        150,
+        19136,
+        39096,
+        61194,
+        75884,
+        92969,
+        109756,
+        128063,
+        143489,
+        159740,
+        178270
+       ],
+       "offset-count": 11,
+       "sectors": 196763,
+       "id": "6To4Y3hdIWXSlGuSaU21OmwQ6GA-"
+      },
+      {
+       "offsets": [
+        150,
+        19360,
+        39528,
+        61785,
+        76765,
+        94058,
+        111020,
+        129548,
+        145165,
+        161665,
+        180393
+       ],
+       "sectors": 198861,
+       "offset-count": 11,
+       "id": "T_uGY2RFukAlFxM90xy_NphPGUg-"
+      },
+      {
+       "sectors": 198915,
+       "offset-count": 11,
+       "id": "Tj6Ac59Yy5PM.oE6wM0bzs94Tz0-",
+       "offsets": [
+        183,
+        19368,
+        39535,
+        61790,
+        76770,
+        94065,
+        111028,
+        129553,
+        145175,
+        161673,
+        180400
+       ]
+      },
+      {
+       "id": "UHkVz6wei1GffNIlc.8MUjyg8VM-",
+       "offset-count": 11,
+       "sectors": 198833,
+       "offsets": [
+        150,
+        19303,
+        39473,
+        61725,
+        76708,
+        94003,
+        110968,
+        129488,
+        145113,
+        161613,
+        180340
+       ]
+      },
+      {
+       "offsets": [
+        150,
+        19360,
+        39528,
+        61785,
+        76765,
+        94058,
+        111020,
+        129548,
+        145165,
+        161665,
+        180393
+       ],
+       "sectors": 198888,
+       "offset-count": 11,
+       "id": "VlyGG2LmFKYxS8GqkM78LOi7EeI-"
+      },
+      {
+       "offsets": [
+        150,
+        19307,
+        39480,
+        61737,
+        76710,
+        94000,
+        110970,
+        129492,
+        145115,
+        161617,
+        180345
+       ],
+       "id": "WfjXOJfpk5voqmg5XerFvgFI8jM-",
+       "offset-count": 11,
+       "sectors": 198817
+      },
+      {
+       "offsets": [
+        182,
+        19335,
+        39505,
+        61757,
+        76740,
+        94035,
+        111000,
+        129520,
+        145145,
+        161645,
+        180372
+       ],
+       "id": "YJkLEEqpbgbbMArXD1WckOtG9ao-",
+       "sectors": 198865,
+       "offset-count": 11
+      },
+      {
+       "sectors": 198822,
+       "offset-count": 11,
+       "id": "YpTOvbdWk9wVx8WjEDmnPqfvpME-",
+       "offsets": [
+        150,
+        19317,
+        39475,
+        61737,
+        76712,
+        94005,
+        110972,
+        129495,
+        145115,
+        161615,
+        180340
+       ]
+      },
+      {
+       "offset-count": 11,
+       "sectors": 196974,
+       "id": "aWqtRzBnFKe8KwMDRwnl5tNCk2w-",
+       "offsets": [
+        150,
+        19117,
+        39101,
+        61167,
+        75964,
+        93073,
+        109852,
+        128186,
+        143625,
+        159940,
+        178481
+       ]
+      },
+      {
+       "offsets": [
+        150,
+        19302,
+        39472,
+        61725,
+        76707,
+        94002,
+        110967,
+        129487,
+        145112,
+        161612,
+        180340
+       ],
+       "id": "y_cEA6v5VudzjcGiCqBoGfjM4OI-",
+       "offset-count": 11,
+       "sectors": 198865
+      }
+     ],
+     "id": "e9ffa2aa-1b6b-37a4-8572-f2f4b7f98132"
+    }
+   ],
+   "id": "8d6128fa-1dd5-3e48-8959-3cdc881ffde2",
+   "country": "CA",
+   "quality": "normal",
+   "title": "Out of Time",
+   "packaging-id": null,
+   "label-info": [
+    {
+     "label": {
+      "label-code": 392,
+      "sort-name": "Warner Bros. Records",
+      "type": "Imprint",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across",
+      "name": "Warner Bros. Records",
+      "id": "c595c289-47ce-4fba-b999-b87503e8cb71"
+     },
+     "catalog-number": "CD 26496"
+    }
+   ],
+   "date": "1991",
+   "disambiguation": "",
+   "cover-art-archive": {
+    "count": 0,
+    "front": false,
+    "darkened": false,
+    "artwork": false,
+    "back": false
+   },
+   "artist-credit": [
+    {
+     "artist": {
+      "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+      "name": "R.E.M.",
+      "disambiguation": "American rock band",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "type": "Group",
+      "sort-name": "R.E.M.",
+      "country": "US"
+     },
+     "name": "R.E.M.",
+     "joinphrase": ""
+    }
+   ],
+   "barcode": "075992649629"
+  },
+  {
+   "title": "Out of Time",
+   "label-info": [
+    {
+     "catalog-number": "WBCD 1701",
+     "label": {
+      "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across",
+      "name": "Warner Bros. Records",
+      "id": "c595c289-47ce-4fba-b999-b87503e8cb71",
+      "label-code": 392,
+      "sort-name": "Warner Bros. Records",
+      "type": "Imprint",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+     }
+    }
+   ],
+   "date": "1991",
+   "disambiguation": "",
+   "packaging-id": null,
+   "country": "ZA",
+   "quality": "normal",
+   "artist-credit": [
+    {
+     "joinphrase": "",
+     "name": "R.E.M.",
+     "artist": {
+      "disambiguation": "American rock band",
+      "name": "R.E.M.",
+      "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+      "country": "US",
+      "sort-name": "R.E.M.",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+     }
+    }
+   ],
+   "barcode": "6001491155624",
+   "cover-art-archive": {
+    "count": 5,
+    "front": true,
+    "darkened": false,
+    "back": true,
+    "artwork": true
+   },
+   "packaging": null,
+   "release-group": {
+    "disambiguation": "",
+    "title": "Out of Time",
+    "first-release-date": "1991-03-08",
+    "secondary-type-ids": [],
+    "primary-type": "Album",
+    "artist-credit": [
+     {
+      "name": "R.E.M.",
+      "joinphrase": "",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "country": "US",
+       "sort-name": "R.E.M.",
+       "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+       "name": "R.E.M.",
+       "disambiguation": "American rock band"
+      }
+     }
+    ],
+    "secondary-types": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "id": "400a5fdd-e616-3598-a9bf-cd8275cb53d0"
+   },
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "status": "Official",
+   "release-events": [
+    {
+     "date": "1991",
+     "area": {
+      "id": "50cc7852-862e-30ae-aa82-385fe7135b7f",
+      "disambiguation": "",
+      "name": "South Africa",
+      "sort-name": "South Africa",
+      "type-id": null,
+      "type": null,
+      "iso-3166-1-codes": [
+       "ZA"
+      ]
+     }
+    }
+   ],
+   "media": [
+    {
+     "discs": [
+      {
+       "offset-count": 11,
+       "sectors": 196763,
+       "id": "6To4Y3hdIWXSlGuSaU21OmwQ6GA-",
+       "offsets": [
+        150,
+        19136,
+        39096,
+        61194,
+        75884,
+        92969,
+        109756,
+        128063,
+        143489,
+        159740,
+        178270
+       ]
+      },
+      {
+       "offsets": [
+        150,
+        19360,
+        39528,
+        61785,
+        76765,
+        94058,
+        111020,
+        129548,
+        145165,
+        161665,
+        180393
+       ],
+       "sectors": 198861,
+       "offset-count": 11,
+       "id": "T_uGY2RFukAlFxM90xy_NphPGUg-"
+      },
+      {
+       "offsets": [
+        183,
+        19368,
+        39535,
+        61790,
+        76770,
+        94065,
+        111028,
+        129553,
+        145175,
+        161673,
+        180400
+       ],
+       "offset-count": 11,
+       "sectors": 198915,
+       "id": "Tj6Ac59Yy5PM.oE6wM0bzs94Tz0-"
+      },
+      {
+       "offsets": [
+        150,
+        19303,
+        39473,
+        61725,
+        76708,
+        94003,
+        110968,
+        129488,
+        145113,
+        161613,
+        180340
+       ],
+       "sectors": 198833,
+       "offset-count": 11,
+       "id": "UHkVz6wei1GffNIlc.8MUjyg8VM-"
+      },
+      {
+       "offsets": [
+        150,
+        19360,
+        39528,
+        61785,
+        76765,
+        94058,
+        111020,
+        129548,
+        145165,
+        161665,
+        180393
+       ],
+       "offset-count": 11,
+       "sectors": 198888,
+       "id": "VlyGG2LmFKYxS8GqkM78LOi7EeI-"
+      },
+      {
+       "offset-count": 11,
+       "sectors": 198817,
+       "id": "WfjXOJfpk5voqmg5XerFvgFI8jM-",
+       "offsets": [
+        150,
+        19307,
+        39480,
+        61737,
+        76710,
+        94000,
+        110970,
+        129492,
+        145115,
+        161617,
+        180345
+       ]
+      },
+      {
+       "offsets": [
+        182,
+        19335,
+        39505,
+        61757,
+        76740,
+        94035,
+        111000,
+        129520,
+        145145,
+        161645,
+        180372
+       ],
+       "sectors": 198865,
+       "offset-count": 11,
+       "id": "YJkLEEqpbgbbMArXD1WckOtG9ao-"
+      },
+      {
+       "id": "YpTOvbdWk9wVx8WjEDmnPqfvpME-",
+       "offset-count": 11,
+       "sectors": 198822,
+       "offsets": [
+        150,
+        19317,
+        39475,
+        61737,
+        76712,
+        94005,
+        110972,
+        129495,
+        145115,
+        161615,
+        180340
+       ]
+      },
+      {
+       "offsets": [
+        150,
+        19117,
+        39101,
+        61167,
+        75964,
+        93073,
+        109852,
+        128186,
+        143625,
+        159940,
+        178481
+       ],
+       "id": "aWqtRzBnFKe8KwMDRwnl5tNCk2w-",
+       "sectors": 196974,
+       "offset-count": 11
+      },
+      {
+       "offset-count": 11,
+       "sectors": 198865,
+       "id": "y_cEA6v5VudzjcGiCqBoGfjM4OI-",
+       "offsets": [
+        150,
+        19302,
+        39472,
+        61725,
+        76707,
+        94002,
+        110967,
+        129487,
+        145112,
+        161612,
+        180340
+       ]
+      }
+     ],
+     "track-offset": 0,
+     "id": "d37780e4-651f-39e5-8ccf-27561d23ae2a",
+     "track-count": 11,
+     "position": 1,
+     "tracks": [
+      {
+       "id": "c2e9e896-9c68-313c-956a-3303ce74f597",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         }
+        }
+       ],
+       "recording": {
+        "length": 255133,
+        "disambiguation": "",
+        "title": "Radio Song",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "artist-credit": [
+         {
+          "artist": {
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "isrcs": [
+         "USC4R1605372",
+         "USWB19901520"
+        ],
+        "id": "64aad9b3-f3fe-4398-bc00-292bc43f79aa"
+       },
+       "number": "1",
+       "length": 256133,
+       "title": "Radio Song",
+       "position": 1
+      },
+      {
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "id": "c3be4d67-d28f-35e2-9596-30e245f9c722",
+       "length": 268906,
+       "number": "2",
+       "recording": {
+        "first-release-date": "1991-02",
+        "video": false,
+        "isrcs": [
+         "USC4R1605373",
+         "USWB10402077",
+         "USWB11102866",
+         "USWB19901521"
+        ],
+        "id": "d4e0a590-e461-499a-8f62-b595b6c65ada",
+        "artist-credit": [
+         {
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "length": 268427,
+        "title": "Losing My Religion",
+        "disambiguation": ""
+       },
+       "position": 2,
+       "title": "Losing My Religion"
+      },
+      {
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         }
+        }
+       ],
+       "id": "43106cf9-33b7-3bf0-aec2-bb13cacbb8b0",
+       "position": 3,
+       "title": "Low",
+       "length": 296760,
+       "recording": {
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "isrcs": [
+         "USC4R1605374",
+         "USWB19901522"
+        ],
+        "id": "dcff956e-74a0-4d93-8a3d-edd09d75daf8",
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "length": 296733,
+        "title": "Low",
+        "disambiguation": ""
+       },
+       "number": "3"
+      },
+      {
+       "id": "9f572b01-9f6a-3a75-a133-9d0e57efb236",
+       "artist-credit": [
+        {
+         "artist": {
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "recording": {
+        "length": 199360,
+        "disambiguation": "",
+        "title": "Near Wild Heaven",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group"
+          }
+         }
+        ],
+        "id": "e267afb8-98f3-409e-82d1-16de477aa5f9",
+        "isrcs": [
+         "USC4R1605375",
+         "USWB19901523"
+        ]
+       },
+       "number": "4",
+       "length": 199733,
+       "title": "Near Wild Heaven",
+       "position": 4
+      },
+      {
+       "title": "Endgame",
+       "position": 5,
+       "recording": {
+        "length": 230573,
+        "disambiguation": "",
+        "title": "Endgame",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+          }
+         }
+        ],
+        "id": "52dfd3b8-6124-409c-8b70-44e33bebf0e3",
+        "isrcs": [
+         "USC4R1605376",
+         "USWB19901524"
+        ]
+       },
+       "number": "5",
+       "length": 230573,
+       "id": "b0872beb-4d27-3d20-b684-de7e3f10111a",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ]
+      },
+      {
+       "recording": {
+        "disambiguation": "",
+        "title": "Shiny Happy People",
+        "length": 225786,
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "isrcs": [
+         "USC4R1605377",
+         "USWB11102868",
+         "USWB19901525"
+        ],
+        "id": "c4b618c1-9507-4238-8e13-657286547b09",
+        "first-release-date": "1991-03-08",
+        "video": false
+       },
+       "number": "6",
+       "length": 226160,
+       "title": "Shiny Happy People",
+       "position": 6,
+       "id": "890b23fd-a66a-362a-b117-ae877bef3938",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ]
+      },
+      {
+       "position": 7,
+       "title": "Belong",
+       "length": 247040,
+       "number": "7",
+       "recording": {
+        "length": 246973,
+        "title": "Belong",
+        "disambiguation": "",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "id": "bc8bfa74-2e93-433d-bab8-a6f44d55d3cb",
+        "isrcs": [
+         "USC4R1605378",
+         "USWB19901526"
+        ],
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          }
+         }
+        ]
+       },
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band"
+         }
+        }
+       ],
+       "id": "c968df62-0027-3e82-a1e4-d6c2a1922910"
+      },
+      {
+       "title": "Half a World Away",
+       "position": 8,
+       "recording": {
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "id": "183b0586-b8dc-4bd4-9abb-17e98fb3f29f",
+        "isrcs": [
+         "USC4R1605379",
+         "USWB19901527"
+        ],
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "length": 208000,
+        "title": "Half a World Away",
+        "disambiguation": ""
+       },
+       "number": "8",
+       "length": 208226,
+       "id": "8e9237f8-85f5-34ea-8106-c45c1782748c",
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ]
+      },
+      {
+       "position": 9,
+       "title": "Texarkana",
+       "length": 220000,
+       "recording": {
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band"
+          }
+         }
+        ],
+        "id": "742ec33d-5320-45a7-9adf-bfbaa858d2aa",
+        "isrcs": [
+         "USC4R1605380",
+         "USWB19901528"
+        ],
+        "length": 220000,
+        "disambiguation": "",
+        "title": "Texarkana"
+       },
+       "number": "9",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "id": "4d819fed-71ab-33bc-a81a-5eb0f05efc44"
+      },
+      {
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         }
+        }
+       ],
+       "id": "09b6c03c-e717-3cf8-a569-95d75b9b7ea0",
+       "position": 10,
+       "title": "Country Feedback",
+       "length": 249706,
+       "recording": {
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          }
+         }
+        ],
+        "id": "0c4b7e22-9b70-4a6c-bc96-60258ae3d372",
+        "isrcs": [
+         "USC4R1605381",
+         "USWB11102867",
+         "USWB19901529"
+        ],
+        "length": 249560,
+        "disambiguation": "",
+        "title": "Country Feedback"
+       },
+       "number": "10"
+      },
+      {
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         }
+        }
+       ],
+       "id": "6e10d23c-2f35-3805-bf8a-fee967a0dbb6",
+       "length": 246600,
+       "number": "11",
+       "recording": {
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605382",
+         "USWB19901530"
+        ],
+        "id": "09aa0113-99af-4f4e-aea6-8636de91bce9",
+        "length": 246600,
+        "disambiguation": "",
+        "title": "Me in Honey"
+       },
+       "position": 11,
+       "title": "Me in Honey"
+      }
+     ],
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "title": "",
+     "format": "CD"
+    }
+   ],
+   "id": "7cc7bc77-1cb1-3c5e-b436-12328842dd03",
+   "asin": null,
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   }
+  },
+  {
+   "cover-art-archive": {
+    "artwork": false,
+    "back": false,
+    "darkened": false,
+    "front": false,
+    "count": 0
+   },
+   "barcode": null,
+   "artist-credit": [
+    {
+     "name": "R.E.M.",
+     "joinphrase": "",
+     "artist": {
+      "disambiguation": "American rock band",
+      "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+      "name": "R.E.M.",
+      "country": "US",
+      "sort-name": "R.E.M.",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "type": "Group"
+     }
+    }
+   ],
+   "packaging-id": null,
+   "disambiguation": "",
+   "label-info": [
+    {
+     "label": {
+      "type": "Imprint",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "sort-name": "Warner Bros. Records",
+      "label-code": 392,
+      "name": "Warner Bros. Records",
+      "id": "c595c289-47ce-4fba-b999-b87503e8cb71",
+      "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across"
+     },
+     "catalog-number": "7599-26496-2"
+    }
+   ],
+   "date": "1999",
+   "title": "Out of Time",
+   "country": "XE",
+   "quality": "normal",
+   "asin": null,
+   "media": [
+    {
+     "tracks": [
+      {
+       "recording": {
+        "disambiguation": "",
+        "title": "Radio Song",
+        "length": 255133,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group"
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605372",
+         "USWB19901520"
+        ],
+        "id": "64aad9b3-f3fe-4398-bc00-292bc43f79aa",
+        "first-release-date": "1991-03-08",
+        "video": false
+       },
+       "number": "1",
+       "length": 256133,
+       "title": "Radio Song",
+       "position": 1,
+       "id": "73cc2068-5244-4686-a213-0208fe062941",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         }
+        }
+       ]
+      },
+      {
+       "id": "4fff8bf5-9d2b-4fa6-a5f9-0b89e0af7184",
+       "artist-credit": [
+        {
+         "artist": {
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "title": "Losing My Religion",
+       "position": 2,
+       "number": "2",
+       "recording": {
+        "disambiguation": "",
+        "title": "Losing My Religion",
+        "length": 268427,
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M."
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605373",
+         "USWB10402077",
+         "USWB11102866",
+         "USWB19901521"
+        ],
+        "id": "d4e0a590-e461-499a-8f62-b595b6c65ada",
+        "first-release-date": "1991-02",
+        "video": false
+       },
+       "length": 268906
+      },
+      {
+       "id": "2d47d7c9-a834-4853-b91e-67380938e617",
+       "artist-credit": [
+        {
+         "artist": {
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "number": "3",
+       "recording": {
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "sort-name": "R.E.M."
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605374",
+         "USWB19901522"
+        ],
+        "id": "dcff956e-74a0-4d93-8a3d-edd09d75daf8",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "disambiguation": "",
+        "title": "Low",
+        "length": 296733
+       },
+       "length": 296760,
+       "title": "Low",
+       "position": 3
+      },
+      {
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "id": "4619b77c-5942-42e2-88bb-9581d0abf242",
+       "position": 4,
+       "title": "Near Wild Heaven",
+       "length": 199733,
+       "recording": {
+        "length": 199360,
+        "title": "Near Wild Heaven",
+        "disambiguation": "",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "isrcs": [
+         "USC4R1605375",
+         "USWB19901523"
+        ],
+        "id": "e267afb8-98f3-409e-82d1-16de477aa5f9",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ]
+       },
+       "number": "4"
+      },
+      {
+       "title": "Endgame",
+       "position": 5,
+       "recording": {
+        "length": 230573,
+        "title": "Endgame",
+        "disambiguation": "",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "id": "52dfd3b8-6124-409c-8b70-44e33bebf0e3",
+        "isrcs": [
+         "USC4R1605376",
+         "USWB19901524"
+        ],
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          }
+         }
+        ]
+       },
+       "number": "5",
+       "length": 230573,
+       "id": "cd02b718-7814-40ec-b1cf-6b6ce26267e7",
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ]
+      },
+      {
+       "number": "6",
+       "recording": {
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "country": "US",
+           "sort-name": "R.E.M."
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "id": "c4b618c1-9507-4238-8e13-657286547b09",
+        "isrcs": [
+         "USC4R1605377",
+         "USWB11102868",
+         "USWB19901525"
+        ],
+        "length": 225786,
+        "disambiguation": "",
+        "title": "Shiny Happy People"
+       },
+       "length": 226160,
+       "title": "Shiny Happy People",
+       "position": 6,
+       "id": "31b79f2c-98dc-4384-8827-7cc2af4dd1e0",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         }
+        }
+       ]
+      },
+      {
+       "recording": {
+        "title": "Belong",
+        "disambiguation": "",
+        "length": 246973,
+        "id": "bc8bfa74-2e93-433d-bab8-a6f44d55d3cb",
+        "isrcs": [
+         "USC4R1605378",
+         "USWB19901526"
+        ],
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08"
+       },
+       "number": "7",
+       "length": 247040,
+       "title": "Belong",
+       "position": 7,
+       "id": "650b209b-020b-4e84-b551-035651687e9f",
+       "artist-credit": [
+        {
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ]
+      },
+      {
+       "id": "4cbd0d59-52cf-4d96-8b74-043fc1d9dde4",
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "recording": {
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "isrcs": [
+         "USC4R1605379",
+         "USWB19901527"
+        ],
+        "id": "183b0586-b8dc-4bd4-9abb-17e98fb3f29f",
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+          }
+         }
+        ],
+        "length": 208000,
+        "title": "Half a World Away",
+        "disambiguation": ""
+       },
+       "number": "8",
+       "length": 208226,
+       "title": "Half a World Away",
+       "position": 8
+      },
+      {
+       "recording": {
+        "length": 220000,
+        "disambiguation": "",
+        "title": "Texarkana",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "id": "742ec33d-5320-45a7-9adf-bfbaa858d2aa",
+        "isrcs": [
+         "USC4R1605380",
+         "USWB19901528"
+        ]
+       },
+       "number": "9",
+       "length": 220000,
+       "title": "Texarkana",
+       "position": 9,
+       "id": "0c481afa-5407-43d7-b19f-36497bb16ba1",
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "country": "US",
+          "sort-name": "R.E.M."
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ]
+      },
+      {
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "id": "180e1fab-a1ec-48c1-a1c3-2d2f9303b38b",
+       "position": 10,
+       "title": "Country Feedback",
+       "length": 249706,
+       "number": "10",
+       "recording": {
+        "title": "Country Feedback",
+        "disambiguation": "",
+        "length": 249560,
+        "id": "0c4b7e22-9b70-4a6c-bc96-60258ae3d372",
+        "isrcs": [
+         "USC4R1605381",
+         "USWB11102867",
+         "USWB19901529"
+        ],
+        "artist-credit": [
+         {
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M."
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08"
+       }
+      },
+      {
+       "title": "Me in Honey",
+       "position": 11,
+       "recording": {
+        "length": 246600,
+        "title": "Me in Honey",
+        "disambiguation": "",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "id": "09aa0113-99af-4f4e-aea6-8636de91bce9",
+        "isrcs": [
+         "USC4R1605382",
+         "USWB19901530"
+        ],
+        "artist-credit": [
+         {
+          "artist": {
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ]
+       },
+       "number": "11",
+       "length": 246600,
+       "id": "3ccea4c5-bd66-46da-8770-9caeb3dba3c5",
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "sort-name": "R.E.M."
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ]
+      }
+     ],
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "position": 1,
+     "title": "",
+     "format": "CD",
+     "discs": [
+      {
+       "sectors": 198888,
+       "offset-count": 11,
+       "id": "VlyGG2LmFKYxS8GqkM78LOi7EeI-",
+       "offsets": [
+        150,
+        19360,
+        39528,
+        61785,
+        76765,
+        94058,
+        111020,
+        129548,
+        145165,
+        161665,
+        180393
+       ]
+      }
+     ],
+     "track-offset": 0,
+     "id": "2ead8b94-9054-3163-94ef-3c8f3b8e05d7",
+     "track-count": 11
+    }
+   ],
+   "id": "66798e45-9d57-41df-8902-9236ef9e57dd",
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "packaging": null,
+   "release-group": {
+    "primary-type": "Album",
+    "secondary-type-ids": [],
+    "first-release-date": "1991-03-08",
+    "id": "400a5fdd-e616-3598-a9bf-cd8275cb53d0",
+    "secondary-types": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "R.E.M.",
+       "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+       "disambiguation": "American rock band",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "country": "US",
+       "sort-name": "R.E.M."
+      },
+      "joinphrase": "",
+      "name": "R.E.M."
+     }
+    ],
+    "title": "Out of Time",
+    "disambiguation": ""
+   },
+   "release-events": [
+    {
+     "date": "1999",
+     "area": {
+      "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+      "name": "Europe",
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "iso-3166-1-codes": [
+       "XE"
+      ],
+      "sort-name": "Europe"
+     }
+    }
+   ],
+   "status": "Official"
+  },
+  {
+   "cover-art-archive": {
+    "darkened": false,
+    "front": true,
+    "back": true,
+    "artwork": true,
+    "count": 5
+   },
+   "barcode": "081227395124",
+   "artist-credit": [
+    {
+     "artist": {
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "type": "Group",
+      "sort-name": "R.E.M.",
+      "country": "US",
+      "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+      "name": "R.E.M.",
+      "disambiguation": "American rock band"
+     },
+     "name": "R.E.M.",
+     "joinphrase": ""
+    }
+   ],
+   "packaging-id": "8f931351-d2e2-310f-afc6-37b89ddba246",
+   "date": "2005-02-28",
+   "label-info": [
+    {
+     "label": {
+      "type": "Imprint",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "label-code": 392,
+      "sort-name": "Warner Bros. Records",
+      "name": "Warner Bros. Records",
+      "id": "c595c289-47ce-4fba-b999-b87503e8cb71",
+      "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across"
+     },
+     "catalog-number": "8122-73951-2"
+    }
+   ],
+   "disambiguation": "",
+   "title": "Out of Time",
+   "country": "XE",
+   "quality": "normal",
+   "asin": null,
+   "media": [
+    {
+     "title": "CD",
+     "position": 1,
+     "tracks": [
+      {
+       "artist-credit": [
+        {
+         "artist": {
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "id": "30a168d5-3441-4a39-8f38-d509d782545a",
+       "position": 1,
+       "title": "Radio Song",
+       "length": 256133,
+       "recording": {
+        "disambiguation": "",
+        "title": "Radio Song",
+        "length": 255133,
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "id": "64aad9b3-f3fe-4398-bc00-292bc43f79aa",
+        "isrcs": [
+         "USC4R1605372",
+         "USWB19901520"
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08"
+       },
+       "number": "1"
+      },
+      {
+       "id": "0d570a43-6ba8-47b0-8240-e29928d1422c",
+       "artist-credit": [
+        {
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "title": "Losing My Religion",
+       "position": 2,
+       "number": "2",
+       "recording": {
+        "length": 268427,
+        "title": "Losing My Religion",
+        "disambiguation": "",
+        "video": false,
+        "first-release-date": "1991-02",
+        "id": "d4e0a590-e461-499a-8f62-b595b6c65ada",
+        "isrcs": [
+         "USC4R1605373",
+         "USWB10402077",
+         "USWB11102866",
+         "USWB19901521"
+        ],
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "country": "US",
+           "sort-name": "R.E.M."
+          }
+         }
+        ]
+       },
+       "length": 268906
+      },
+      {
+       "title": "Low",
+       "position": 3,
+       "recording": {
+        "id": "dcff956e-74a0-4d93-8a3d-edd09d75daf8",
+        "isrcs": [
+         "USC4R1605374",
+         "USWB19901522"
+        ],
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "title": "Low",
+        "disambiguation": "",
+        "length": 296733
+       },
+       "number": "3",
+       "length": 296760,
+       "id": "a455822e-d2d2-47c3-b01f-073b6c1e0e7b",
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ]
+      },
+      {
+       "number": "4",
+       "recording": {
+        "disambiguation": "",
+        "title": "Near Wild Heaven",
+        "length": 199360,
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "id": "e267afb8-98f3-409e-82d1-16de477aa5f9",
+        "isrcs": [
+         "USC4R1605375",
+         "USWB19901523"
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08"
+       },
+       "length": 199733,
+       "title": "Near Wild Heaven",
+       "position": 4,
+       "id": "aa7ef721-fb12-4508-9308-14f1196d46d9",
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ]
+      },
+      {
+       "id": "f8fa4fd3-21f8-4ec7-ad5e-2717c57385f1",
+       "artist-credit": [
+        {
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "number": "5",
+       "recording": {
+        "id": "52dfd3b8-6124-409c-8b70-44e33bebf0e3",
+        "isrcs": [
+         "USC4R1605376",
+         "USWB19901524"
+        ],
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          }
+         }
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "title": "Endgame",
+        "disambiguation": "",
+        "length": 230573
+       },
+       "length": 230573,
+       "title": "Endgame",
+       "position": 5
+      },
+      {
+       "recording": {
+        "isrcs": [
+         "USC4R1605377",
+         "USWB11102868",
+         "USWB19901525"
+        ],
+        "id": "c4b618c1-9507-4238-8e13-657286547b09",
+        "artist-credit": [
+         {
+          "artist": {
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "title": "Shiny Happy People",
+        "disambiguation": "",
+        "length": 225786
+       },
+       "number": "6",
+       "length": 226160,
+       "title": "Shiny Happy People",
+       "position": 6,
+       "id": "c6c331f2-a306-4776-a64f-24c4e67df102",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         }
+        }
+       ]
+      },
+      {
+       "id": "30f1def2-4980-47ec-bf82-af775cef03c2",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "sort-name": "R.E.M."
+         }
+        }
+       ],
+       "recording": {
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "isrcs": [
+         "USC4R1605378",
+         "USWB19901526"
+        ],
+        "id": "bc8bfa74-2e93-433d-bab8-a6f44d55d3cb",
+        "artist-credit": [
+         {
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "length": 246973,
+        "title": "Belong",
+        "disambiguation": ""
+       },
+       "number": "7",
+       "length": 247040,
+       "title": "Belong",
+       "position": 7
+      },
+      {
+       "id": "232ac6a7-7694-466f-b94d-379d7c37a145",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         }
+        }
+       ],
+       "title": "Half a World Away",
+       "position": 8,
+       "number": "8",
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "isrcs": [
+         "USC4R1605379",
+         "USWB19901527"
+        ],
+        "id": "183b0586-b8dc-4bd4-9abb-17e98fb3f29f",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "disambiguation": "",
+        "title": "Half a World Away",
+        "length": 208000
+       },
+       "length": 208226
+      },
+      {
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "sort-name": "R.E.M."
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "id": "1e9cf1e7-dea2-4c5f-b02e-cf7f102ddf06",
+       "position": 9,
+       "title": "Texarkana",
+       "length": 220000,
+       "recording": {
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group"
+          }
+         }
+        ],
+        "id": "742ec33d-5320-45a7-9adf-bfbaa858d2aa",
+        "isrcs": [
+         "USC4R1605380",
+         "USWB19901528"
+        ],
+        "length": 220000,
+        "disambiguation": "",
+        "title": "Texarkana"
+       },
+       "number": "9"
+      },
+      {
+       "id": "7d5838cc-4ca4-474b-92fe-ec8680cad023",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         }
+        }
+       ],
+       "number": "10",
+       "recording": {
+        "length": 249560,
+        "disambiguation": "",
+        "title": "Country Feedback",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "isrcs": [
+         "USC4R1605381",
+         "USWB11102867",
+         "USWB19901529"
+        ],
+        "id": "0c4b7e22-9b70-4a6c-bc96-60258ae3d372"
+       },
+       "length": 249706,
+       "title": "Country Feedback",
+       "position": 10
+      },
+      {
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         }
+        }
+       ],
+       "id": "e77cbaf8-340f-40ef-aa4e-d2010ad09d11",
+       "position": 11,
+       "title": "Me in Honey",
+       "length": 246600,
+       "number": "11",
+       "recording": {
+        "title": "Me in Honey",
+        "disambiguation": "",
+        "length": 246600,
+        "id": "09aa0113-99af-4f4e-aea6-8636de91bce9",
+        "isrcs": [
+         "USC4R1605382",
+         "USWB19901530"
+        ],
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08"
+       }
+      }
+     ],
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "format": "CD",
+     "id": "e8ce8f49-404f-33b5-9e3c-92024892a293",
+     "discs": [
+      {
+       "offsets": [
+        150,
+        19360,
+        39528,
+        61785,
+        76765,
+        94058,
+        111020,
+        129548,
+        145165,
+        161665,
+        180393
+       ],
+       "id": "VlyGG2LmFKYxS8GqkM78LOi7EeI-",
+       "sectors": 198888,
+       "offset-count": 11
+      }
+     ],
+     "track-offset": 0,
+     "track-count": 11
+    },
+    {
+     "format": "DVD-Audio",
+     "format-id": "9d7fa8ab-3bb4-36f6-a8c6-b7eed946fc4b",
+     "tracks": [
+      {
+       "length": 255000,
+       "number": "1",
+       "recording": {
+        "length": 255133,
+        "title": "Radio Song",
+        "disambiguation": "",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "isrcs": [
+         "USC4R1605372",
+         "USWB19901520"
+        ],
+        "id": "64aad9b3-f3fe-4398-bc00-292bc43f79aa",
+        "artist-credit": [
+         {
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ]
+       },
+       "position": 1,
+       "title": "Radio Song",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         }
+        }
+       ],
+       "id": "d6b96e95-6657-4464-bff3-8cb885485768"
+      },
+      {
+       "length": 268906,
+       "number": "2",
+       "recording": {
+        "disambiguation": "",
+        "title": "Losing My Religion",
+        "length": 268427,
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group"
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605373",
+         "USWB10402077",
+         "USWB11102866",
+         "USWB19901521"
+        ],
+        "id": "d4e0a590-e461-499a-8f62-b595b6c65ada",
+        "first-release-date": "1991-02",
+        "video": false
+       },
+       "position": 2,
+       "title": "Losing My Religion",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "id": "d19d9431-9898-4fea-aab0-26763ffd263c"
+      },
+      {
+       "id": "1806ffef-df44-45dc-a109-fe9c7b15a0d2",
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "title": "Low",
+       "position": 3,
+       "recording": {
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "isrcs": [
+         "USC4R1605374",
+         "USWB19901522"
+        ],
+        "id": "dcff956e-74a0-4d93-8a3d-edd09d75daf8",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          }
+         }
+        ],
+        "length": 296733,
+        "title": "Low",
+        "disambiguation": ""
+       },
+       "number": "3",
+       "length": 296760
+      },
+      {
+       "number": "4",
+       "recording": {
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M."
+          }
+         }
+        ],
+        "id": "e267afb8-98f3-409e-82d1-16de477aa5f9",
+        "isrcs": [
+         "USC4R1605375",
+         "USWB19901523"
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "disambiguation": "",
+        "title": "Near Wild Heaven",
+        "length": 199360
+       },
+       "length": 199000,
+       "title": "Near Wild Heaven",
+       "position": 4,
+       "id": "af8ca09c-1356-4586-a2fb-4b03d761ab4f",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         }
+        }
+       ]
+      },
+      {
+       "position": 5,
+       "title": "Endgame",
+       "length": 230573,
+       "number": "5",
+       "recording": {
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "id": "52dfd3b8-6124-409c-8b70-44e33bebf0e3",
+        "isrcs": [
+         "USC4R1605376",
+         "USWB19901524"
+        ],
+        "artist-credit": [
+         {
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "length": 230573,
+        "title": "Endgame",
+        "disambiguation": ""
+       },
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "id": "08df561e-6cc1-49e0-9878-8cfd41cc43c2"
+      },
+      {
+       "position": 6,
+       "title": "Shiny Happy People",
+       "length": 226160,
+       "recording": {
+        "id": "c4b618c1-9507-4238-8e13-657286547b09",
+        "isrcs": [
+         "USC4R1605377",
+         "USWB11102868",
+         "USWB19901525"
+        ],
+        "artist-credit": [
+         {
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "sort-name": "R.E.M."
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "title": "Shiny Happy People",
+        "disambiguation": "",
+        "length": 225786
+       },
+       "number": "6",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         }
+        }
+       ],
+       "id": "00938c33-19bb-494c-9b2c-988067875832"
+      },
+      {
+       "id": "dce22768-124c-4c67-b1cd-c06a27d571e0",
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "recording": {
+        "length": 246973,
+        "title": "Belong",
+        "disambiguation": "",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "id": "bc8bfa74-2e93-433d-bab8-a6f44d55d3cb",
+        "isrcs": [
+         "USC4R1605378",
+         "USWB19901526"
+        ],
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M."
+          }
+         }
+        ]
+       },
+       "number": "7",
+       "length": 247040,
+       "title": "Belong",
+       "position": 7
+      },
+      {
+       "length": 209000,
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "sort-name": "R.E.M."
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "id": "183b0586-b8dc-4bd4-9abb-17e98fb3f29f",
+        "isrcs": [
+         "USC4R1605379",
+         "USWB19901527"
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "disambiguation": "",
+        "title": "Half a World Away",
+        "length": 208000
+       },
+       "number": "8",
+       "position": 8,
+       "title": "Half a World Away",
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "id": "149d6928-1438-42e0-bcbd-a8ea9b74f6f5"
+      },
+      {
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         }
+        }
+       ],
+       "id": "e788ba83-e998-43a4-9079-80cbe36dd1f4",
+       "position": 9,
+       "title": "Texarkana",
+       "length": 220000,
+       "recording": {
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          }
+         }
+        ],
+        "id": "742ec33d-5320-45a7-9adf-bfbaa858d2aa",
+        "isrcs": [
+         "USC4R1605380",
+         "USWB19901528"
+        ],
+        "length": 220000,
+        "disambiguation": "",
+        "title": "Texarkana"
+       },
+       "number": "9"
+      },
+      {
+       "number": "10",
+       "recording": {
+        "length": 249560,
+        "disambiguation": "",
+        "title": "Country Feedback",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "artist-credit": [
+         {
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "id": "0c4b7e22-9b70-4a6c-bc96-60258ae3d372",
+        "isrcs": [
+         "USC4R1605381",
+         "USWB11102867",
+         "USWB19901529"
+        ]
+       },
+       "length": 249706,
+       "title": "Country Feedback",
+       "position": 10,
+       "id": "43e024fb-6b0c-44a6-8529-40cc17e0a195",
+       "artist-credit": [
+        {
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ]
+      },
+      {
+       "id": "48a000b4-1334-478a-af87-8139110fb74c",
+       "artist-credit": [
+        {
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "title": "Me in Honey",
+       "position": 11,
+       "number": "11",
+       "recording": {
+        "disambiguation": "",
+        "title": "Me in Honey",
+        "length": 246600,
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band"
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605382",
+         "USWB19901530"
+        ],
+        "id": "09aa0113-99af-4f4e-aea6-8636de91bce9",
+        "first-release-date": "1991-03-08",
+        "video": false
+       },
+       "length": 250000
+      },
+      {
+       "title": "Radio Song (5.1 mix)",
+       "position": 12,
+       "number": "12",
+       "recording": {
+        "first-release-date": "2005-02-28",
+        "video": false,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "country": "US",
+           "sort-name": "R.E.M."
+          }
+         }
+        ],
+        "isrcs": [],
+        "id": "dedff1e0-2b37-4f63-b1dc-b2d842c8afa6",
+        "length": 255000,
+        "disambiguation": "",
+        "title": "Radio Song (5.1 surround sound)"
+       },
+       "length": 255000,
+       "id": "8be83282-4cfd-4b94-b45d-887460c29bcb",
+       "artist-credit": [
+        {
+         "artist": {
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ]
+      },
+      {
+       "length": 270000,
+       "number": "13",
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "isrcs": [],
+        "id": "25d9813b-1fda-44be-b8db-821ed59c83c6",
+        "first-release-date": "2005-02-28",
+        "video": false,
+        "disambiguation": "",
+        "title": "Losing My Religion (5.1 surround sound)",
+        "length": 269000
+       },
+       "position": 13,
+       "title": "Losing My Religion (5.1 mix)",
+       "artist-credit": [
+        {
+         "artist": {
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "sort-name": "R.E.M.",
+          "country": "US"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "id": "a174951b-95af-4926-b69d-dff13529336c"
+      },
+      {
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         }
+        }
+       ],
+       "id": "184e9a9d-b58e-4830-a471-6fad8ab579ac",
+       "length": 297000,
+       "recording": {
+        "disambiguation": "",
+        "title": "Low (5.1 surround sound)",
+        "length": 297000,
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "isrcs": [],
+        "id": "a8a300a8-456b-429b-9e5f-bd801783c501",
+        "first-release-date": "2005-02-28",
+        "video": false
+       },
+       "number": "14",
+       "position": 14,
+       "title": "Low (5.1 mix)"
+      },
+      {
+       "id": "f30d1f87-b702-4dbe-b8a9-8b704a15754f",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+         }
+        }
+       ],
+       "recording": {
+        "disambiguation": "",
+        "title": "Near Wild Heaven (5.1 surround sound)",
+        "length": 199000,
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "country": "US",
+           "sort-name": "R.E.M."
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "id": "1aba8f05-3fc0-4a06-b2c1-b59ace1bc1a8",
+        "isrcs": [],
+        "video": false,
+        "first-release-date": "2005-02-28"
+       },
+       "number": "15",
+       "length": 199000,
+       "title": "Near Wild Heaven (5.1 mix)",
+       "position": 15
+      },
+      {
+       "id": "559578f0-11b2-4db9-9411-c3f6d1acd61a",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         }
+        }
+       ],
+       "title": "Endgame (5.1 mix)",
+       "position": 16,
+       "recording": {
+        "length": 231000,
+        "title": "Endgame (5.1 surround sound)",
+        "disambiguation": "",
+        "video": false,
+        "first-release-date": "2005-02-28",
+        "id": "3bb967d2-0274-4c4b-9615-8769bb7ce469",
+        "isrcs": [],
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "country": "US",
+           "sort-name": "R.E.M."
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ]
+       },
+       "number": "16",
+       "length": 231000
+      },
+      {
+       "title": "Shiny Happy People (5.1 mix)",
+       "position": 17,
+       "recording": {
+        "id": "ead08744-3d79-4ec2-af45-faa048fb87f5",
+        "isrcs": [],
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band"
+          }
+         }
+        ],
+        "video": false,
+        "first-release-date": "2005-02-28",
+        "title": "Shiny Happy People (5.1 surround sound)",
+        "disambiguation": "",
+        "length": 226000
+       },
+       "number": "17",
+       "length": 226000,
+       "id": "6f8f48a1-57cb-4d34-b4c4-456b81f14310",
+       "artist-credit": [
+        {
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ]
+      },
+      {
+       "number": "18",
+       "recording": {
+        "artist-credit": [
+         {
+          "artist": {
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "isrcs": [],
+        "id": "a0b2ef8e-9fc0-4b06-8ade-210052ae2182",
+        "first-release-date": "2005-02-28",
+        "video": false,
+        "disambiguation": "",
+        "title": "Belong (5.1 surround sound)",
+        "length": 247000
+       },
+       "length": 247000,
+       "title": "Belong (5.1 mix)",
+       "position": 18,
+       "id": "4dd5086f-f8ff-40e1-a4c6-6a6a25f981f9",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         }
+        }
+       ]
+      },
+      {
+       "length": 208000,
+       "recording": {
+        "length": 208000,
+        "disambiguation": "",
+        "title": "Half a World Away (5.1 surround sound)",
+        "first-release-date": "2005-02-28",
+        "video": false,
+        "artist-credit": [
+         {
+          "artist": {
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "isrcs": [],
+        "id": "ec91cb15-7c0a-432b-a4fb-03955296cd47"
+       },
+       "number": "19",
+       "position": 19,
+       "title": "Half a World Away (5.1 mix)",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band"
+         }
+        }
+       ],
+       "id": "689da9d4-9fbe-431a-91ed-84a811427358"
+      },
+      {
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         }
+        }
+       ],
+       "id": "ad85920d-3992-48db-b9af-296a7f11aae1",
+       "position": 20,
+       "title": "Texarkana (5.1 mix)",
+       "length": 220000,
+       "recording": {
+        "length": 220000,
+        "disambiguation": "",
+        "title": "Texarkana (5.1 surround sound)",
+        "video": false,
+        "first-release-date": "2005-02-28",
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          }
+         }
+        ],
+        "id": "e7c6c2b5-9665-48b3-bb35-cdec6d247342",
+        "isrcs": []
+       },
+       "number": "20"
+      },
+      {
+       "title": "Country Feedback (5.1 mix)",
+       "position": 21,
+       "recording": {
+        "first-release-date": "2005-02-28",
+        "video": false,
+        "isrcs": [],
+        "id": "bfccdef8-51ac-4f86-893a-05692902679f",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "sort-name": "R.E.M."
+          }
+         }
+        ],
+        "length": 250000,
+        "title": "Country Feedback (5.1 surround sound)",
+        "disambiguation": ""
+       },
+       "number": "21",
+       "length": 250000,
+       "id": "868396fc-c8cd-452c-af24-32f9a6714a98",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band"
+         }
+        }
+       ]
+      },
+      {
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         }
+        }
+       ],
+       "id": "df4f0e65-1c0d-4d57-b2a6-b7872d73f593",
+       "position": 22,
+       "title": "Me in Honey (5.1 mix)",
+       "length": 250000,
+       "number": "22",
+       "recording": {
+        "title": "Me in Honey (5.1 surround sound)",
+        "disambiguation": "",
+        "length": 247000,
+        "isrcs": [],
+        "id": "58101555-8b3e-49f0-b046-6fcb7a88d14c",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+          }
+         }
+        ],
+        "first-release-date": "2005-02-28",
+        "video": false
+       }
+      }
+     ],
+     "position": 2,
+     "title": "DVD",
+     "track-count": 22,
+     "track-offset": 0,
+     "discs": [],
+     "id": "da413e0d-34d2-3d0a-b399-30fb76564881"
+    }
+   ],
+   "id": "49812e21-3bd9-4656-9fae-862337e0f545",
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "packaging": "Digipak",
+   "release-group": {
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "American rock band",
+       "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+       "name": "R.E.M.",
+       "country": "US",
+       "sort-name": "R.E.M.",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group"
+      },
+      "joinphrase": "",
+      "name": "R.E.M."
+     }
+    ],
+    "id": "400a5fdd-e616-3598-a9bf-cd8275cb53d0",
+    "secondary-types": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "secondary-type-ids": [],
+    "first-release-date": "1991-03-08",
+    "primary-type": "Album",
+    "disambiguation": "",
+    "title": "Out of Time"
+   },
+   "release-events": [
+    {
+     "area": {
+      "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+      "iso-3166-1-codes": [
+       "XE"
+      ],
+      "type": null,
+      "type-id": null,
+      "sort-name": "Europe",
+      "name": "Europe",
+      "disambiguation": ""
+     },
+     "date": "2005-02-28"
+    }
+   ],
+   "status": "Official"
+  },
+  {
+   "country": "DE",
+   "quality": "normal",
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+   "label-info": [
+    {
+     "catalog-number": "7599-26496-2",
+     "label": {
+      "sort-name": "Warner Bros. Records",
+      "label-code": 392,
+      "type": "Imprint",
+      "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+      "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across",
+      "name": "Warner Bros. Records",
+      "id": "c595c289-47ce-4fba-b999-b87503e8cb71"
+     }
+    }
+   ],
+   "disambiguation": "759926496-2 RSA",
+   "date": "1991-03-08",
+   "title": "Out of Time",
+   "cover-art-archive": {
+    "back": true,
+    "artwork": true,
+    "front": true,
+    "darkened": false,
+    "count": 17
+   },
+   "artist-credit": [
+    {
+     "joinphrase": "",
+     "name": "R.E.M.",
+     "artist": {
+      "name": "R.E.M.",
+      "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+      "disambiguation": "American rock band",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "sort-name": "R.E.M.",
+      "country": "US"
+     }
+    }
+   ],
+   "barcode": "075992649629",
+   "release-events": [
+    {
+     "date": "1991-03-08",
+     "area": {
+      "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+      "type-id": null,
+      "type": null,
+      "iso-3166-1-codes": [
+       "DE"
+      ],
+      "sort-name": "Germany",
+      "name": "Germany",
+      "disambiguation": ""
+     }
+    },
+    {
+     "date": "1991-03-11",
+     "area": {
+      "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+      "sort-name": "Europe",
+      "type-id": null,
+      "type": null,
+      "iso-3166-1-codes": [
+       "XE"
+      ],
+      "disambiguation": "",
+      "name": "Europe"
+     }
+    },
+    {
+     "area": {
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "sort-name": "United Kingdom",
+      "type-id": null,
+      "type": null,
+      "iso-3166-1-codes": [
+       "GB"
+      ],
+      "disambiguation": "",
+      "name": "United Kingdom"
+     },
+     "date": "1991-03-11"
+    }
+   ],
+   "status": "Official",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "packaging": "Jewel Case",
+   "release-group": {
+    "disambiguation": "",
+    "title": "Out of Time",
+    "first-release-date": "1991-03-08",
+    "secondary-type-ids": [],
+    "primary-type": "Album",
+    "artist-credit": [
+     {
+      "name": "R.E.M.",
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "R.E.M.",
+       "country": "US",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "disambiguation": "American rock band",
+       "name": "R.E.M.",
+       "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+      }
+     }
+    ],
+    "secondary-types": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "id": "400a5fdd-e616-3598-a9bf-cd8275cb53d0"
+   },
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   },
+   "asin": null,
+   "id": "d06c3c82-67db-4c67-b2f2-e3845c9c605f",
+   "media": [
+    {
+     "format": "CD",
+     "position": 1,
+     "tracks": [
+      {
+       "position": 1,
+       "title": "Radio Song",
+       "length": 256133,
+       "recording": {
+        "length": 255133,
+        "title": "Radio Song",
+        "disambiguation": "",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "isrcs": [
+         "USC4R1605372",
+         "USWB19901520"
+        ],
+        "id": "64aad9b3-f3fe-4398-bc00-292bc43f79aa",
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M."
+          }
+         }
+        ]
+       },
+       "number": "1",
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "id": "07d0ebc9-aa80-4c6d-bfa2-a38e93924684"
+      },
+      {
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "sort-name": "R.E.M."
+         }
+        }
+       ],
+       "id": "94f22b96-35af-4aef-8142-0ddb8182832b",
+       "length": 268906,
+       "recording": {
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group"
+          }
+         }
+        ],
+        "id": "d4e0a590-e461-499a-8f62-b595b6c65ada",
+        "isrcs": [
+         "USC4R1605373",
+         "USWB10402077",
+         "USWB11102866",
+         "USWB19901521"
+        ],
+        "video": false,
+        "first-release-date": "1991-02",
+        "disambiguation": "",
+        "title": "Losing My Religion",
+        "length": 268427
+       },
+       "number": "2",
+       "position": 2,
+       "title": "Losing My Religion"
+      },
+      {
+       "title": "Low",
+       "position": 3,
+       "recording": {
+        "title": "Low",
+        "disambiguation": "",
+        "length": 296733,
+        "id": "dcff956e-74a0-4d93-8a3d-edd09d75daf8",
+        "isrcs": [
+         "USC4R1605374",
+         "USWB19901522"
+        ],
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "sort-name": "R.E.M."
+          }
+         }
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08"
+       },
+       "number": "3",
+       "length": 296760,
+       "id": "3bb26443-9ab3-48b8-aee3-32fd192946e9",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+         }
+        }
+       ]
+      },
+      {
+       "title": "Near Wild Heaven",
+       "position": 4,
+       "recording": {
+        "length": 199360,
+        "disambiguation": "",
+        "title": "Near Wild Heaven",
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band"
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605375",
+         "USWB19901523"
+        ],
+        "id": "e267afb8-98f3-409e-82d1-16de477aa5f9"
+       },
+       "number": "4",
+       "length": 199733,
+       "id": "72efb725-2fa9-4ce1-a7b1-e1cc8d5c8d44",
+       "artist-credit": [
+        {
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ]
+      },
+      {
+       "id": "24f78a12-179f-4ded-b6de-a28014cbf5c8",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M."
+         }
+        }
+       ],
+       "number": "5",
+       "recording": {
+        "disambiguation": "",
+        "title": "Endgame",
+        "length": 230573,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "disambiguation": "American rock band",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M."
+          }
+         }
+        ],
+        "id": "52dfd3b8-6124-409c-8b70-44e33bebf0e3",
+        "isrcs": [
+         "USC4R1605376",
+         "USWB19901524"
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08"
+       },
+       "length": 230573,
+       "title": "Endgame",
+       "position": 5
+      },
+      {
+       "length": 226160,
+       "number": "6",
+       "recording": {
+        "id": "c4b618c1-9507-4238-8e13-657286547b09",
+        "isrcs": [
+         "USC4R1605377",
+         "USWB11102868",
+         "USWB19901525"
+        ],
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band"
+          }
+         }
+        ],
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "title": "Shiny Happy People",
+        "disambiguation": "",
+        "length": 225786
+       },
+       "position": 6,
+       "title": "Shiny Happy People",
+       "artist-credit": [
+        {
+         "artist": {
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "disambiguation": "American rock band"
+         },
+         "joinphrase": "",
+         "name": "R.E.M."
+        }
+       ],
+       "id": "24bbc092-f9e5-49ab-8beb-57d09c1c7401"
+      },
+      {
+       "id": "d4f72f2c-297e-434d-9efd-d91b5f6988ab",
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         }
+        }
+       ],
+       "recording": {
+        "length": 246973,
+        "disambiguation": "",
+        "title": "Belong",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "id": "bc8bfa74-2e93-433d-bab8-a6f44d55d3cb",
+        "isrcs": [
+         "USC4R1605378",
+         "USWB19901526"
+        ]
+       },
+       "number": "7",
+       "length": 247040,
+       "title": "Belong",
+       "position": 7
+      },
+      {
+       "length": 208226,
+       "recording": {
+        "disambiguation": "",
+        "title": "Half a World Away",
+        "length": 208000,
+        "artist-credit": [
+         {
+          "name": "R.E.M.",
+          "joinphrase": "",
+          "artist": {
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605379",
+         "USWB19901527"
+        ],
+        "id": "183b0586-b8dc-4bd4-9abb-17e98fb3f29f",
+        "first-release-date": "1991-03-08",
+        "video": false
+       },
+       "number": "8",
+       "position": 8,
+       "title": "Half a World Away",
+       "artist-credit": [
+        {
+         "joinphrase": "",
+         "name": "R.E.M.",
+         "artist": {
+          "sort-name": "R.E.M.",
+          "country": "US",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "disambiguation": "American rock band",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58"
+         }
+        }
+       ],
+       "id": "5e0f3390-28e9-4a21-a4ab-84b8ca90fb90"
+      },
+      {
+       "artist-credit": [
+        {
+         "name": "R.E.M.",
+         "joinphrase": "",
+         "artist": {
+          "disambiguation": "American rock band",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "name": "R.E.M.",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "type": "Group"
+         }
+        }
+       ],
+       "id": "c8c2040a-1186-4079-8c14-13b46fbfb50b",
+       "position": 9,
+       "title": "Texarkana",
+       "length": 220000,
+       "recording": {
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "artist-credit": [
+         {
+          "joinphrase": "",
+          "name": "R.E.M.",
+          "artist": {
+           "disambiguation": "American rock band",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "sort-name": "R.E.M.",
+           "country": "US",
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+          }
+         }
+        ],
+        "isrcs": [
+         "USC4R1605380",
+         "USWB19901528"
+        ],
+        "id": "742ec33d-5320-45a7-9adf-bfbaa858d2aa",
+        "length": 220000,
+        "disambiguation": "",
+        "title": "Texarkana"
+       },
+       "number": "9"
+      },
+      {
+       "artist-credit": [
+        {
+         "artist": {
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "sort-name": "R.E.M.",
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band"
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "id": "7a6d2bd5-42b2-4c9f-8986-6690465be4c4",
+       "position": 10,
+       "title": "Country Feedback",
+       "length": 249706,
+       "number": "10",
+       "recording": {
+        "isrcs": [
+         "USC4R1605381",
+         "USWB11102867",
+         "USWB19901529"
+        ],
+        "id": "0c4b7e22-9b70-4a6c-bc96-60258ae3d372",
+        "artist-credit": [
+         {
+          "artist": {
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "name": "R.E.M.",
+           "disambiguation": "American rock band",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "type": "Group",
+           "sort-name": "R.E.M.",
+           "country": "US"
+          },
+          "joinphrase": "",
+          "name": "R.E.M."
+         }
+        ],
+        "first-release-date": "1991-03-08",
+        "video": false,
+        "title": "Country Feedback",
+        "disambiguation": "",
+        "length": 249560
+       }
+      },
+      {
+       "id": "5e808486-2939-4e5c-a5c1-d6dff69a8b77",
+       "artist-credit": [
+        {
+         "artist": {
+          "name": "R.E.M.",
+          "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+          "disambiguation": "American rock band",
+          "type": "Group",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+          "country": "US",
+          "sort-name": "R.E.M."
+         },
+         "name": "R.E.M.",
+         "joinphrase": ""
+        }
+       ],
+       "title": "Me in Honey",
+       "position": 11,
+       "recording": {
+        "length": 246600,
+        "disambiguation": "",
+        "title": "Me in Honey",
+        "video": false,
+        "first-release-date": "1991-03-08",
+        "artist-credit": [
+         {
+          "artist": {
+           "type": "Group",
+           "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+           "country": "US",
+           "sort-name": "R.E.M.",
+           "name": "R.E.M.",
+           "id": "ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+           "disambiguation": "American rock band"
+          },
+          "name": "R.E.M.",
+          "joinphrase": ""
+         }
+        ],
+        "id": "09aa0113-99af-4f4e-aea6-8636de91bce9",
+        "isrcs": [
+         "USC4R1605382",
+         "USWB19901530"
+        ]
+       },
+       "number": "11",
+       "length": 246600
+      }
+     ],
+     "format-id": "9712d52a-4509-3d4b-a1a2-67c88c643e31",
+     "title": "",
+     "track-count": 11,
+     "track-offset": 0,
+     "discs": [
+      {
+       "sectors": 198888,
+       "offset-count": 11,
+       "id": "VlyGG2LmFKYxS8GqkM78LOi7EeI-",
+       "offsets": [
+        150,
+        19360,
+        39528,
+        61785,
+        76765,
+        94058,
+        111020,
+        129548,
+        145165,
+        161665,
+        180393
+       ]
+      }
+     ],
+     "id": "7ea652f1-e3a3-3260-841b-2ea33ea72fd4"
+    }
+   ]
+  }
+ ]
+}

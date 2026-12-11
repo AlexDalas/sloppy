@@ -1,0 +1,10 @@
+
+
+
+{
+ "resultCount":1,
+ "results": [
+{"wrapperType":"collection", "collectionType":"Album", "artistId":14748659, "collectionId":1156311431, "amgArtistId":533805, "artistName":"My Chemical Romance", "collectionName":"Three Cheers for Sweet Revenge", "collectionCensoredName":"Three Cheers for Sweet Revenge", "artistViewUrl":"https://music.apple.com/us/artist/my-chemical-romance/14748659?uo=4", "collectionViewUrl":"https://music.apple.com/us/album/three-cheers-for-sweet-revenge/1156311431?uo=4", "artworkUrl60":"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/42/58/f7/4258f7bb-eb5b-62b8-573d-6200df0fe3e1/093624917731.jpg/60x60bb.jpg", "artworkUrl100":"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/42/58/f7/4258f7bb-eb5b-62b8-573d-6200df0fe3e1/093624917731.jpg/100x100bb.jpg", "collectionPrice":10.99, "collectionExplicitness":"explicit", "contentAdvisoryRating":"Explicit", "trackCount":13, "copyright":"℗ 2004 Reprise Records", "country":"USA", "currency":"USD", "releaseDate":"2004-06-08T07:00:00Z", "primaryGenreName":"Rock"}]
+}
+
+

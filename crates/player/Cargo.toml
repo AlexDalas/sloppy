@@ -1,0 +1,25 @@
+[package]
+name = "sloppy-player"
+description = "Queue, playback state machine, gapless playback, lyric clock."
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+# Decoding is Symphonia through rodio (rodio 0.23 is built on Symphonia 0.5.5;
+# see docs/decisions/0003-symphonia-through-rodio.md).
+rodio = { workspace = true, default-features = false, features = ["playback", "flac"] }
+# Sample-rate conversion (rodio's restarts every span and skips samples;
+# decision 0005).
+rubato.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+anyhow.workspace = true
+
+[lints]
+workspace = true

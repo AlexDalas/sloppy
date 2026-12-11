@@ -1,0 +1,686 @@
+// "Send to server": set up the server once, then compare and send.
+
+import { LineEdit, ListView, ScrollView } from "std-widgets.slint";
+import { Theme } from "theme.slint";
+import { Button, ChoiceButton, FieldFrame, Heading, IconButton, Icons, Label, Spinner } from "widgets.slint";
+import { Card } from "dialogs.slint";
+
+export enum SendStageUi { not-set-up, testing, ready, previewing, previewed, sending, fetching, sent, failed }
+
+// How an album row's state reads: waiting or to copy (muted), being copied,
+// arrived, or with files that failed.
+export enum SendRowKind { muted, busy, good, bad }
+
+// One album in the list under the headline.
+export struct SendAlbumItem {
+    title: string,
+    artist: string,
+    // "12 files · 312 MB"
+    detail: string,
+    // "New", "Waiting", "Sending 42%", "Sent", "1 file failed"...
+    state: string,
+    kind: SendRowKind,
+    // 0 to 1 while copying, else -1.
+    progress: float,
+}
+
+// The set-up form's contents (also the saved server, to start from).
+export struct ServerFormData {
+    // 0: SMB share, 1: SFTP, 2: a folder.
+    kind: int,
+    host: string,
+    // Empty: the usual port.
+    port: string,
+    user: string,
+    share: string,
+    path: string,
+    key-file: string,
+}
+
+component Field inherits HorizontalLayout {
+    in property <string> label;
+    in property <string> hint;
+    alignment: start;
+    spacing: Theme.space-m;
+    Label {
+        text: root.label;
+        width: Theme.settings-label-width;
+        vertical-alignment: center;
+    }
+    @children
+    if root.hint != "": Label {
+        text: root.hint;
+        color: Theme.text-muted;
+        font-size: Theme.font-small;
+        vertical-alignment: center;
+        horizontal-stretch: 1;
+        // The hint wraps; the field keeps its width.
+        min-width: 0;
+    }
+}
+
+component ServerSetup inherits Card {
+    in property <ServerFormData> saved;
+    in property <bool> has-saved;
+    // A password is kept for the saved server.
+    in property <bool> has-password;
+    in property <string> default-key-file;
+    in property <bool> testing;
+    in property <string> problem;
+    // The problem asks for the diagnostics: offer to copy them.
+    in property <bool> problem-diagnostics;
+    callback copy-diagnostics();
+    callback save(ServerFormData, string);
+    callback cancel();
+
+    property <int> kind: root.has-saved ? root.saved.kind : 0;
+    // SFTP with a key file logs in without a password.
+    property <bool> wants-password: root.kind == 0 || (root.kind == 1 && root.key-text == "");
+    property <bool> same-login: root.has-saved && root.saved.kind == root.kind
+        && root.saved.host == root.host-text && root.saved.user == root.user-text;
+
+    VerticalLayout {
+        padding: Theme.space-l;
+        spacing: Theme.space-m;
+        Label {
+            text: "Where should your music go? Media servers like Navidrome, Jellyfin or Plex pick it up from there.";
+        }
+        HorizontalLayout {
+            spacing: Theme.space-s;
+            alignment: start;
+            ChoiceButton {
+                text: "Windows share (SMB)";
+                chosen: root.kind == 0;
+                clicked => { root.kind = 0; }
+            }
+            ChoiceButton {
+                text: "SFTP";
+                chosen: root.kind == 1;
+                clicked => { root.kind = 1; }
+            }
+            ChoiceButton {
+                text: "A folder";
+                chosen: root.kind == 2;
+                clicked => { root.kind = 2; }
+            }
+        }
+        if root.kind != 2: Field {
+            label: "Server";
+            hint: "Its name or address, like 192.168.1.20";
+            FieldFrame {
+                LineEdit {
+                    width: Theme.settings-field-width;
+                    text: root.saved.host;
+                    accessible-label: "Server";
+                    edited(t) => { root.host-text = t; }
+                    init => { root.host-text = self.text; }
+                }
+            }
+        }
+        if root.kind == 0: Field {
+            label: "Share";
+            hint: "The shared folder, like Music";
+            FieldFrame {
+                LineEdit {
+                    width: Theme.settings-field-width;
+                    text: root.saved.kind == 0 ? root.saved.share : "";
+                    accessible-label: "Share";
+                    edited(t) => { root.share-text = t; }
+                    init => { root.share-text = self.text; }
+                }
+            }
+        }
+        if root.kind != 2: Field {
+            label: root.kind == 0 ? "Folder in the share" : "Folder on the server";
+            hint: root.kind == 0 ? "Leave empty for the whole share" : "The full path, like /mnt/user/music";
+            FieldFrame {
+                LineEdit {
+                    width: Theme.settings-field-width;
+                    text: root.saved.kind == root.kind ? root.saved.path : "";
+                    accessible-label: root.kind == 0 ? "Folder in the share" : "Folder on the server";
+                    edited(t) => { root.path-text = t; }
+                    init => { root.path-text = self.text; }
+                }
+            }
+        }
+        if root.kind == 2: Field {
+            label: "Folder";
+            hint: "A mapped drive or another disk";
+            FieldFrame {
+                LineEdit {
+                    width: Theme.settings-field-width;
+                    text: root.saved.kind == 2 ? root.saved.path : "";
+                    accessible-label: "Folder";
+                    edited(t) => { root.path-text = t; }
+                    init => { root.path-text = self.text; }
+                }
+            }
+        }
+        if root.kind != 2: Field {
+            label: "User";
+            FieldFrame {
+                LineEdit {
+                    width: Theme.settings-short-field-width;
+                    text: root.saved.kind == root.kind ? root.saved.user : "";
+                    accessible-label: "User";
+                    edited(t) => { root.user-text = t; }
+                    init => { root.user-text = self.text; }
+                }
+            }
+        }
+        if root.kind == 1: Field {
+            label: "Key file";
+            hint: "Your SSH key; leave empty to use a password";
+            FieldFrame {
+                LineEdit {
+                    width: Theme.settings-field-width;
+                    text: root.saved.kind == 1 ? root.saved.key-file : root.default-key-file;
+                    accessible-label: "Key file";
+                    edited(t) => { root.key-text = t; }
+                    init => { root.key-text = self.text; }
+                }
+            }
+        }
+        if root.kind == 1: Field {
+            label: "Port";
+            hint: "Usually 22";
+            FieldFrame {
+                LineEdit {
+                    width: Theme.settings-short-field-width;
+                    text: root.saved.kind == 1 ? root.saved.port : "";
+                    accessible-label: "Port";
+                    edited(t) => { root.port-text = t; }
+                    init => { root.port-text = self.text; }
+                }
+            }
+        }
+        if root.wants-password: Field {
+            label: "Password";
+            hint: root.same-login && root.has-password ? "Saved; type to change it" : "Kept in this computer's password store";
+            FieldFrame {
+                LineEdit {
+                    width: Theme.settings-short-field-width;
+                    input-type: password;
+                    accessible-label: "Password";
+                    edited(t) => { root.password-text = t; }
+                }
+            }
+        }
+        if root.problem != "": Label {
+            text: root.problem;
+            color: Theme.danger;
+            accessible-role: text;
+        }
+        if root.problem-diagnostics: HorizontalLayout {
+            alignment: start;
+            Button { text: "Copy diagnostics"; clicked => { root.copy-diagnostics(); } }
+        }
+        HorizontalLayout {
+            spacing: Theme.space-s;
+            alignment: start;
+            Button {
+                text: root.testing ? "Checking..." : "Check and save";
+                primary: true;
+                enabled: !root.testing;
+                clicked => {
+                    root.save({
+                        kind: root.kind,
+                        host: root.host-text,
+                        port: root.port-text,
+                        user: root.user-text,
+                        share: root.share-text,
+                        path: root.path-text,
+                        key-file: root.kind == 1 ? root.key-text : "",
+                    }, root.wants-password ? root.password-text : "");
+                }
+            }
+            if root.has-saved: Button {
+                text: "Cancel";
+                enabled: !root.testing;
+                clicked => { root.cancel(); }
+            }
+            if root.testing: Spinner { }
+        }
+    }
+
+    // What is typed (fields come and go with the kind).
+    property <string> host-text: root.saved.host;
+    property <string> user-text: root.saved.user;
+    property <string> share-text: root.saved.share;
+    property <string> path-text: root.saved.path;
+    property <string> key-text: root.saved.key-file;
+    property <string> port-text: root.saved.port;
+    property <string> password-text;
+}
+
+component AlbumRow inherits Rectangle {
+    in property <SendAlbumItem> item;
+    height: Theme.row-height;
+    accessible-role: list-item;
+    accessible-label: root.item.title + ", " + root.item.artist + ", " + root.item.state;
+    HorizontalLayout {
+        spacing: Theme.space-s;
+        padding-right: Theme.space-s;
+        Text {
+            horizontal-stretch: 2;
+            preferred-width: 0;
+            min-width: 0;
+            text: root.item.title;
+            color: Theme.text;
+            overflow: elide;
+            vertical-alignment: center;
+            accessible-role: none;
+        }
+        Text {
+            horizontal-stretch: 1;
+            preferred-width: 0;
+            min-width: 0;
+            text: root.item.artist;
+            color: Theme.text-muted;
+            overflow: elide;
+            vertical-alignment: center;
+            accessible-role: none;
+        }
+        Text {
+            width: Theme.send-files-width;
+            text: root.item.detail;
+            color: Theme.text-muted;
+            font-size: Theme.font-small;
+            horizontal-alignment: right;
+            vertical-alignment: center;
+            accessible-role: none;
+        }
+        Rectangle {
+            width: Theme.cd-state-width;
+            if root.item.progress >= 0: Rectangle {
+                y: parent.height - Theme.cd-progress-height - Theme.space-xs;
+                height: Theme.cd-progress-height;
+                width: parent.width;
+                border-radius: Theme.radius-s;
+                background: Theme.surface-raised;
+                Rectangle {
+                    x: 0;
+                    width: parent.width * root.item.progress;
+                    height: parent.height;
+                    border-radius: Theme.radius-s;
+                    background: Theme.accent;
+                }
+            }
+            Text {
+                text: root.item.state;
+                vertical-alignment: center;
+                color: root.item.kind == SendRowKind.good ? Theme.success
+                    : root.item.kind == SendRowKind.bad ? Theme.danger
+                    : root.item.kind == SendRowKind.busy ? Theme.text
+                    : Theme.text-muted;
+                font-weight: root.item.kind == SendRowKind.bad ? Theme.weight-bold : Theme.weight-normal;
+                accessible-role: none;
+            }
+        }
+    }
+}
+
+// A message across the page: good news, or something to know.
+component Note inherits Card {
+    in property <string> message;
+    in property <bool> bad;
+    // Something to know, neither good nor bad.
+    in property <bool> info;
+    edge: root.bad ? Theme.danger : root.info ? Theme.accent : Theme.success;
+    accessible-role: AccessibleRole.text;
+    accessible-label: root.message;
+    HorizontalLayout {
+        padding: Theme.space-m;
+        Label { text: root.message; vertical-alignment: center; }
+    }
+}
+
+export component SendPage inherits Rectangle {
+    in property <SendStageUi> stage;
+    // The screen is about bringing music from the server (looking, the
+    // offer, copying, the result).
+    in property <bool> bringing;
+    in property <string> server-text;
+    in property <ServerFormData> server;
+    in property <bool> has-server;
+    in property <bool> has-password;
+    in property <string> default-key-file;
+    // The headline ("20 albums to send") and the line under it.
+    in property <string> status;
+    in property <string> detail;
+    // The detail (or the setup problem) asks for the diagnostics.
+    in property <bool> detail-diagnostics;
+    in property <bool> setup-diagnostics;
+    callback copy-diagnostics();
+    // Good news until the next step ("Connected to ...").
+    in property <string> notice;
+    in property <string> setup-problem;
+    // Something to know before sending ("" when nothing).
+    in property <string> warning;
+    // Sending: "Send 3.4 GB"; bringing: "Copy 2.1 GB to this computer"
+    // ("" when there is nothing to copy).
+    in property <string> copy-label;
+    // 0 to 1, or -1 when not copying.
+    in property <float> progress: -1;
+    in property <string> progress-text;
+    in property <string> last-sent;
+    in property <[string]> problems;
+    // Another computer sent since this one last downloaded (empty: no).
+    in property <string> newer;
+    // What the copy on offer moves into a trash (empty: nothing).
+    in property <string> removing;
+    // What the trash holds (empty: it is empty).
+    in property <string> trash-text;
+    callback send-anyway();
+    callback empty-trash();
+    in property <[SendAlbumItem]> albums;
+    // Above the list: "20 albums".
+    in property <string> list-title;
+    // A small window: no picture, so the list keeps some room.
+    in property <bool> compact;
+    // The user stopped the copy (not an error).
+    in property <bool> stopped;
+    callback save-server(ServerFormData, string);
+    // Compare with the server again (for sending).
+    callback check-again();
+    // The set-up form was closed without saving.
+    callback form-closed();
+    callback send();
+    callback stop();
+    // "Download music from server": look on the server.
+    callback fetch();
+    // Copy what was found (the window asks "Are you sure?" first).
+    callback fetch-wanted();
+    // Back from bringing music to sending.
+    callback back();
+
+    // The set-up form shows when nothing is set up, or to change the server.
+    in-out property <bool> editing;
+    property <bool> show-form: !root.has-server || root.editing || root.stage == SendStageUi.testing;
+    property <bool> copying: root.stage == SendStageUi.sending || root.stage == SendStageUi.fetching;
+    property <bool> busy: root.stage == SendStageUi.previewing || root.copying;
+    // All done, nothing left to copy.
+    // (A copy that ran to the end counts as done, even with a few files
+    // that failed: they are listed, and "Try again" sends them.)
+    property <bool> all-done: (root.stage == SendStageUi.previewed && root.copy-label == "")
+        || root.stage == SendStageUi.sent;
+    property <bool> failed: root.stage == SendStageUi.failed && !root.stopped;
+
+    // A server just saved: back to sending.
+    changed server-text => { root.editing = false; }
+    // A check that passed closes the form (also when only the password
+    // changed, which leaves `server-text` as it was).
+    property <bool> was-testing;
+    changed stage => {
+        if (root.stage == SendStageUi.testing) {
+            root.was-testing = true;
+        } else if (root.was-testing) {
+            root.was-testing = false;
+            if (root.setup-problem == "") {
+                root.editing = false;
+            }
+        }
+    }
+
+    if root.show-form: ScrollView {
+        VerticalLayout {
+            alignment: start;
+            spacing: Theme.space-m;
+            padding-right: Theme.space-m;
+            padding-bottom: Theme.space-l;
+            Heading { text: root.has-server ? "Change server" : "Send to server"; }
+            ServerSetup {
+                saved: root.server;
+                has-saved: root.has-server;
+                has-password: root.has-password;
+                default-key-file: root.default-key-file;
+                testing: root.stage == SendStageUi.testing;
+                problem: root.setup-problem;
+                problem-diagnostics: root.setup-diagnostics;
+                copy-diagnostics => { root.copy-diagnostics(); }
+                save(form, password) => { root.save-server(form, password); }
+                cancel => {
+                    root.editing = false;
+                    root.form-closed();
+                }
+            }
+        }
+    }
+
+    if !root.show-form: VerticalLayout {
+        spacing: Theme.space-m;
+        padding-right: Theme.space-m;
+
+        HorizontalLayout {
+            spacing: Theme.space-m;
+            alignment: start;
+            Heading {
+                text: root.bringing ? "Download music from server" : "Send to server";
+                vertical-alignment: center;
+            }
+            Label {
+                text: root.server-text;
+                color: Theme.text-muted;
+                vertical-alignment: center;
+                wrap: no-wrap;
+                overflow: elide;
+                horizontal-stretch: 1;
+                min-width: 0;
+            }
+            VerticalLayout {
+                alignment: center;
+                IconButton {
+                    icon: Icons.edit;
+                    label: "Change server";
+                    enabled: !root.busy;
+                    clicked => { root.editing = true; }
+                }
+            }
+        }
+
+        // Where things are up to: a big picture, the headline, the details
+        // and the buttons (laid out like the CD screen's album).
+        HorizontalLayout {
+            spacing: Theme.space-l;
+            if !root.compact: Rectangle {
+                width: Theme.cd-cover-size;
+                height: Theme.cd-cover-size;
+                border-radius: Theme.radius-m;
+                background: Theme.surface;
+                accessible-role: none;
+                Path {
+                    width: Theme.empty-icon-size;
+                    height: Theme.empty-icon-size;
+                    viewbox-width: 24;
+                    viewbox-height: 24;
+                    commands: root.failed ? Icons.cloud-off
+                        : root.all-done ? Icons.cloud-done
+                        : root.bringing ? Icons.cloud-download : Icons.upload;
+                    fill: root.failed ? Theme.danger : root.all-done ? Theme.success
+                        : root.stopped ? Theme.text-muted : Theme.accent;
+                    stroke-width: 0;
+                    accessible-role: none;
+                }
+            }
+            VerticalLayout {
+                spacing: Theme.space-s;
+                alignment: center;
+                HorizontalLayout {
+                    spacing: Theme.space-s;
+                    alignment: start;
+                    if root.busy: VerticalLayout { alignment: center; Spinner { } }
+                    Text {
+                        text: root.status;
+                        color: Theme.text;
+                        font-size: root.compact ? Theme.font-title : Theme.font-display;
+                        font-weight: Theme.weight-bold;
+                        wrap: word-wrap;
+                        accessible-role: text;
+                        accessible-label: root.status;
+                    }
+                }
+                if root.detail != "": Label {
+                    text: root.detail;
+                    color: root.stage == SendStageUi.failed ? Theme.text : Theme.text-muted;
+                    accessible-role: text;
+                }
+                if root.progress >= 0: Rectangle {
+                    height: Theme.cd-progress-height;
+                    max-width: Theme.content-max-width;
+                    border-radius: Theme.cd-progress-height / 2;
+                    background: Theme.surface-raised;
+                    accessible-role: progress-indicator;
+                    accessible-value: round(root.progress * 100) + "%";
+                    Rectangle {
+                        x: 0;
+                        width: parent.width * root.progress;
+                        border-radius: parent.border-radius;
+                        background: Theme.accent;
+                    }
+                }
+                if root.progress-text != "": Label {
+                    text: root.progress-text;
+                    color: Theme.text-muted;
+                }
+                if !root.bringing && !root.busy && root.last-sent != "": Label {
+                    text: root.last-sent;
+                    color: Theme.text-muted;
+                    font-size: Theme.font-small;
+                }
+                HorizontalLayout {
+                    spacing: Theme.space-s;
+                    alignment: start;
+                    // Sending, after another computer sent: download first
+                    // (recommended, blue) or send anyway.
+                    if !root.bringing && root.stage == SendStageUi.previewed && root.newer != "" && root.copy-label != "": Button {
+                        text: "Download first";
+                        primary: true;
+                        clicked => { root.fetch(); }
+                    }
+                    if !root.bringing && root.stage == SendStageUi.previewed && root.newer != "" && root.copy-label != "": Button {
+                        text: "Send anyway";
+                        clicked => { root.send-anyway(); }
+                    }
+                    // Sending.
+                    if !root.bringing && root.stage == SendStageUi.previewed && root.newer == "" && root.copy-label != "": Button {
+                        text: root.copy-label;
+                        primary: true;
+                        clicked => { root.send(); }
+                    }
+                    if !root.bringing && root.stage == SendStageUi.sent: Button {
+                        text: root.problems.length > 0 ? "Try again" : "OK";
+                        primary: true;
+                        clicked => { root.check-again(); }
+                    }
+                    if !root.bringing && (root.stage == SendStageUi.failed || root.stage == SendStageUi.ready): Button {
+                        text: root.stage == SendStageUi.ready ? "Compare"
+                            : root.stopped ? "Carry on" : "Try again";
+                        primary: true;
+                        clicked => { root.check-again(); }
+                    }
+                    if root.stage == SendStageUi.failed && root.detail-diagnostics: Button {
+                        text: "Copy diagnostics";
+                        clicked => { root.copy-diagnostics(); }
+                    }
+                    // Bringing music.
+                    if root.bringing && root.stage == SendStageUi.previewed && root.copy-label != "": Button {
+                        text: root.copy-label;
+                        primary: true;
+                        clicked => { root.fetch-wanted(); }
+                    }
+                    if root.bringing && (root.stage == SendStageUi.sent || (root.stage == SendStageUi.previewed && root.copy-label == "")): Button {
+                        text: "OK";
+                        primary: true;
+                        clicked => { root.back(); }
+                    }
+                    if root.bringing && root.stage == SendStageUi.failed: Button {
+                        text: "Try again";
+                        primary: true;
+                        clicked => { root.fetch(); }
+                    }
+                    if root.bringing && (root.stage == SendStageUi.failed || root.stage == SendStageUi.previewing
+                        || (root.stage == SendStageUi.previewed && root.copy-label != "")): Button {
+                        text: "Cancel";
+                        clicked => { root.back(); }
+                    }
+                    if root.copying: Button {
+                        text: "Stop";
+                        clicked => { root.stop(); }
+                    }
+                    // Compare again (found in testing: a blue text button, before the
+                    // download button).
+                    if !root.bringing && root.stage == SendStageUi.previewed && root.newer == "": Button {
+                        text: "Check for new music";
+                        primary: true;
+                        clicked => { root.check-again(); }
+                    }
+                    // The other way, when nothing is running.
+                    if !root.bringing && !root.busy && root.stage != SendStageUi.sent
+                        && !(root.newer != "" && root.copy-label != ""): Button {
+                        text: "Download music from server";
+                        clicked => { root.fetch(); }
+                    }
+                }
+            }
+        }
+
+        if root.notice != "": Note { message: root.notice; }
+        if !root.bringing && root.stage == SendStageUi.previewed && root.newer != "": Note {
+            message: root.newer;
+            bad: true;
+        }
+        if root.stage == SendStageUi.previewed && root.removing != "": Note { message: root.removing; info: true; }
+        if root.warning != "": Note { message: root.warning; bad: true; }
+        if root.trash-text != "" && !root.busy: Card {
+            HorizontalLayout {
+                padding: Theme.space-m;
+                spacing: Theme.space-m;
+                Label {
+                    text: root.trash-text;
+                    horizontal-stretch: 1;
+                    vertical-alignment: center;
+                }
+                VerticalLayout {
+                    alignment: center;
+                    Button {
+                        text: "Empty trash";
+                        clicked => { root.empty-trash(); }
+                    }
+                }
+            }
+        }
+        if root.problems.length > 0: Card {
+            edge: Theme.danger;
+            VerticalLayout {
+                padding: Theme.space-m;
+                spacing: Theme.space-xs;
+                Label {
+                    text: "These files could not be copied:";
+                    font-weight: Theme.weight-bold;
+                }
+                for p in root.problems: Label {
+                    text: p;
+                    font-size: Theme.font-small;
+                }
+            }
+        }
+
+        // Room between the picture and the list.
+        if root.albums.length > 0: VerticalLayout {
+            padding-top: Theme.space-s;
+            Text {
+                text: root.list-title;
+                color: Theme.text-muted;
+                font-size: Theme.font-small;
+                font-weight: Theme.weight-bold;
+                accessible-role: text;
+            }
+        }
+        if root.albums.length > 0: ListView {
+            vertical-stretch: 1;
+            for a in root.albums: AlbumRow { item: a; }
+        }
+        // Keeps the picture at the top when there is no list.
+        if root.albums.length == 0: Rectangle { vertical-stretch: 1; }
+    }
+}

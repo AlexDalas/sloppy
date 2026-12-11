@@ -1,0 +1,634 @@
+cyanrip 0.9.3 (063d848)
+System device:  H:
+Device model:   HL-DT-ST DVDRAM GP60NB50  RF02
+Offset:         +6 samples
+Overread:       +1 frame
+Overread mode:  fill with silence in lead-in/lead-out
+Speed:          default (unchangeable)
+C2 errors:      supported by drive
+Paranoia level: max
+Frame retries:  10
+HDCD decoding:  disabled
+Album Art:      none
+Outputs:        flac
+Disc tracks:    11
+Tracks to rip:  all
+DiscID:         WAUA_.iv1e.Vx10aJSe4aKW1dhs-
+CDDB ID:        8F0A5D0B
+Disc MCN:       0888072554658
+Album:          Unknown disc (0888)
+AccurateRip:    not found
+Total time:     00:44:13.264
+
+Gaps:
+    None signalled
+
+Tracks:
+Track 1 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.0 LUFS
+    Threshold: -17.0 LUFS
+
+  Loudness range:
+    LRA:         3.5 LU
+    Threshold: -27.0 LUFS
+    LRA low:    -9.1 LUFS
+    LRA high:   -5.6 LUFS
+
+  True peak:
+    Peak:       -0.0 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:34.180
+    Samples:     9477972
+    Frames:      16119
+    Pregap LSN:  none
+    Start LSN:   0
+    End LSN:     16118 (with offset: 16119)
+
+  EAC CRC32:     FE9B2C21
+  Accurip:       not found
+    Accurip v1:  9FB5C28D
+    Accurip v2:  F4804483
+    Accurip 450: 8B5F16CB
+
+  Metadata:
+    track:                         1
+    tracktotal:                    11
+    disc_mcn:                      0888072554658
+    discid:                        WAUA_.iv1e.Vx10aJSe4aKW1dhs-
+    cddb:                          8F0A5D0B
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0888)
+    title:                         Unknown track
+    isrc:                          USC4R2337141
+    creation_time:                 2026-12-08T16:38:15
+    REPLAYGAIN_TRACK_GAIN:         -11.04 dB
+    R128_TRACK_GAIN:               -1546
+    REPLAYGAIN_TRACK_RANGE:        3.51 dB
+    REPLAYGAIN_TRACK_PEAK:         0.999583
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/01.flac
+
+Track 2 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -5.7 LUFS
+    Threshold: -16.1 LUFS
+
+  Loudness range:
+    LRA:         6.9 LU
+    Threshold: -26.1 LUFS
+    LRA low:   -11.4 LUFS
+    LRA high:   -4.5 LUFS
+
+  True peak:
+    Peak:       -0.1 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:56.180
+    Samples:     10425240
+    Frames:      17730
+    Pregap LSN:  none
+    Start LSN:   16119
+    End LSN:     33848 (with offset: 33849)
+
+  EAC CRC32:     C1B6B307
+  Accurip:       not found
+    Accurip v1:  02F42BA6
+    Accurip v2:  E8C15765
+    Accurip 450: BDA01E6B
+
+  Metadata:
+    track:                         2
+    tracktotal:                    11
+    disc_mcn:                      0888072554658
+    discid:                        WAUA_.iv1e.Vx10aJSe4aKW1dhs-
+    cddb:                          8F0A5D0B
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0888)
+    title:                         Unknown track
+    isrc:                          USC4R2337142
+    creation_time:                 2026-12-08T16:40:21
+    REPLAYGAIN_TRACK_GAIN:         -12.26 dB
+    R128_TRACK_GAIN:               -1860
+    REPLAYGAIN_TRACK_RANGE:        6.85 dB
+    REPLAYGAIN_TRACK_PEAK:         0.988976
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/02.flac
+
+Track 3 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -6.8 LUFS
+    Threshold: -16.9 LUFS
+
+  Loudness range:
+    LRA:         7.7 LU
+    Threshold: -26.9 LUFS
+    LRA low:   -12.9 LUFS
+    LRA high:   -5.2 LUFS
+
+  True peak:
+    Peak:       -0.1 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:15.180
+    Samples:     8630664
+    Frames:      14678
+    Pregap LSN:  none
+    Start LSN:   33849
+    End LSN:     48526 (with offset: 48527)
+
+  EAC CRC32:     B2C085F9
+  Accurip:       not found
+    Accurip v1:  A6565161
+    Accurip v2:  97EED5E1
+    Accurip 450: 93F20DB0
+
+  Metadata:
+    track:                         3
+    tracktotal:                    11
+    disc_mcn:                      0888072554658
+    discid:                        WAUA_.iv1e.Vx10aJSe4aKW1dhs-
+    cddb:                          8F0A5D0B
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0888)
+    title:                         Unknown track
+    isrc:                          USC4R2337143
+    creation_time:                 2026-12-08T16:42:20
+    REPLAYGAIN_TRACK_GAIN:         -11.22 dB
+    R128_TRACK_GAIN:               -1592
+    REPLAYGAIN_TRACK_RANGE:        7.69 dB
+    REPLAYGAIN_TRACK_PEAK:         0.983314
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/03.flac
+
+Track 4 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -8.9 LUFS
+    Threshold: -19.8 LUFS
+
+  Loudness range:
+    LRA:        14.5 LU
+    Threshold: -29.8 LUFS
+    LRA low:   -20.3 LUFS
+    LRA high:   -5.8 LUFS
+
+  True peak:
+    Peak:       -0.3 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:22.240
+    Samples:     11587128
+    Frames:      19706
+    Pregap LSN:  none
+    Start LSN:   48527
+    End LSN:     68232 (with offset: 68233)
+
+  EAC CRC32:     25BB568D
+  Accurip:       not found
+    Accurip v1:  BE590E3A
+    Accurip v2:  6ABDD1EC
+    Accurip 450: 68919B0D
+
+  Metadata:
+    track:                         4
+    tracktotal:                    11
+    disc_mcn:                      0888072554658
+    discid:                        WAUA_.iv1e.Vx10aJSe4aKW1dhs-
+    cddb:                          8F0A5D0B
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0888)
+    title:                         Unknown track
+    isrc:                          USC4R2337144
+    creation_time:                 2026-12-08T16:44:21
+    REPLAYGAIN_TRACK_GAIN:         -9.08 dB
+    R128_TRACK_GAIN:               -1046
+    REPLAYGAIN_TRACK_RANGE:        14.52 dB
+    REPLAYGAIN_TRACK_PEAK:         0.964245
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/04.flac
+
+Track 5 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.0 LUFS
+    Threshold: -17.0 LUFS
+
+  Loudness range:
+    LRA:         5.8 LU
+    Threshold: -27.0 LUFS
+    LRA low:   -10.8 LUFS
+    LRA high:   -5.0 LUFS
+
+  True peak:
+    Peak:       -0.2 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:05.180
+    Samples:     8159676
+    Frames:      13877
+    Pregap LSN:  none
+    Start LSN:   68233
+    End LSN:     82109 (with offset: 82110)
+
+  EAC CRC32:     3DD98B7E
+  Accurip:       not found
+    Accurip v1:  0D6E4744
+    Accurip v2:  A04C5774
+    Accurip 450: ADF49015
+
+  Metadata:
+    track:                         5
+    tracktotal:                    11
+    disc_mcn:                      0888072554658
+    discid:                        WAUA_.iv1e.Vx10aJSe4aKW1dhs-
+    cddb:                          8F0A5D0B
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0888)
+    title:                         Unknown track
+    isrc:                          USC4R2337145
+    creation_time:                 2026-12-08T16:46:53
+    REPLAYGAIN_TRACK_GAIN:         -11.03 dB
+    R128_TRACK_GAIN:               -1544
+    REPLAYGAIN_TRACK_RANGE:        5.79 dB
+    REPLAYGAIN_TRACK_PEAK:         0.981967
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/05.flac
+
+Track 6 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -8.5 LUFS
+    Threshold: -18.9 LUFS
+
+  Loudness range:
+    LRA:        10.6 LU
+    Threshold: -28.9 LUFS
+    LRA low:   -17.3 LUFS
+    LRA high:   -6.7 LUFS
+
+  True peak:
+    Peak:       -0.1 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:38.240
+    Samples:     12272148
+    Frames:      20871
+    Pregap LSN:  none
+    Start LSN:   82110
+    End LSN:     102980 (with offset: 102981)
+
+  EAC CRC32:     E4EE5EEB
+  Accurip:       not found
+    Accurip v1:  2793197F
+    Accurip v2:  4161EC5D
+    Accurip 450: DD72AF87
+
+  Metadata:
+    track:                         6
+    tracktotal:                    11
+    disc_mcn:                      0888072554658
+    discid:                        WAUA_.iv1e.Vx10aJSe4aKW1dhs-
+    cddb:                          8F0A5D0B
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0888)
+    title:                         Unknown track
+    isrc:                          USC4R2337146
+    creation_time:                 2026-12-08T16:48:36
+    REPLAYGAIN_TRACK_GAIN:         -9.54 dB
+    R128_TRACK_GAIN:               -1162
+    REPLAYGAIN_TRACK_RANGE:        10.63 dB
+    REPLAYGAIN_TRACK_PEAK:         0.994206
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/06.flac
+
+Track 7 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.1 LUFS
+    Threshold: -17.2 LUFS
+
+  Loudness range:
+    LRA:         8.3 LU
+    Threshold: -27.1 LUFS
+    LRA low:   -13.4 LUFS
+    LRA high:   -5.1 LUFS
+
+  True peak:
+    Peak:       -0.1 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:16.240
+    Samples:     11306064
+    Frames:      19228
+    Pregap LSN:  none
+    Start LSN:   102981
+    End LSN:     122208 (with offset: 122209)
+
+  EAC CRC32:     63D03EDD
+  Accurip:       not found
+    Accurip v1:  5A56BA79
+    Accurip v2:  36AEA2F2
+    Accurip 450: 78CB1849
+
+  Metadata:
+    track:                         7
+    tracktotal:                    11
+    disc_mcn:                      0888072554658
+    discid:                        WAUA_.iv1e.Vx10aJSe4aKW1dhs-
+    cddb:                          8F0A5D0B
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0888)
+    title:                         Unknown track
+    isrc:                          USC4R2337147
+    creation_time:                 2026-12-08T16:51:06
+    REPLAYGAIN_TRACK_GAIN:         -10.90 dB
+    R128_TRACK_GAIN:               -1510
+    REPLAYGAIN_TRACK_RANGE:        8.29 dB
+    REPLAYGAIN_TRACK_PEAK:         0.987008
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/07.flac
+
+Track 8 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -8.1 LUFS
+    Threshold: -18.4 LUFS
+
+  Loudness range:
+    LRA:         6.8 LU
+    Threshold: -28.4 LUFS
+    LRA low:   -13.2 LUFS
+    LRA high:   -6.4 LUFS
+
+  True peak:
+    Peak:       -0.2 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:48.180
+    Samples:     10062444
+    Frames:      17113
+    Pregap LSN:  none
+    Start LSN:   122209
+    End LSN:     139321 (with offset: 139322)
+
+  EAC CRC32:     74F678D4
+  Accurip:       not found
+    Accurip v1:  B37F1AAA
+    Accurip v2:  56B7153C
+    Accurip 450: 4D475C20
+
+  Metadata:
+    track:                         8
+    tracktotal:                    11
+    disc_mcn:                      0888072554658
+    discid:                        WAUA_.iv1e.Vx10aJSe4aKW1dhs-
+    cddb:                          8F0A5D0B
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0888)
+    title:                         Unknown track
+    isrc:                          USC4R2337148
+    creation_time:                 2026-12-08T16:53:23
+    REPLAYGAIN_TRACK_GAIN:         -9.87 dB
+    R128_TRACK_GAIN:               -1248
+    REPLAYGAIN_TRACK_RANGE:        6.83 dB
+    REPLAYGAIN_TRACK_PEAK:         0.981538
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/08.flac
+
+Track 9 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:         -14.5 LUFS
+    Threshold: -24.9 LUFS
+
+  Loudness range:
+    LRA:         8.4 LU
+    Threshold: -34.9 LUFS
+    LRA low:   -19.3 LUFS
+    LRA high:  -10.9 LUFS
+
+  True peak:
+    Peak:       -0.3 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:40.180
+    Samples:     9735516
+    Frames:      16557
+    Pregap LSN:  none
+    Start LSN:   139322
+    End LSN:     155878 (with offset: 155879)
+
+  EAC CRC32:     0522BB8B
+  Accurip:       not found
+    Accurip v1:  D4775737
+    Accurip v2:  5BFD58E2
+    Accurip 450: 8E85C9BC
+
+  Metadata:
+    track:                         9
+    tracktotal:                    11
+    disc_mcn:                      0888072554658
+    discid:                        WAUA_.iv1e.Vx10aJSe4aKW1dhs-
+    cddb:                          8F0A5D0B
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0888)
+    title:                         Unknown track
+    isrc:                          USC4R2337149
+    creation_time:                 2026-12-08T16:55:17
+    REPLAYGAIN_TRACK_GAIN:         -3.45 dB
+    R128_TRACK_GAIN:               396
+    REPLAYGAIN_TRACK_RANGE:        8.38 dB
+    REPLAYGAIN_TRACK_PEAK:         0.964359
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/09.flac
+
+Track 10 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.1 LUFS
+    Threshold: -17.6 LUFS
+
+  Loudness range:
+    LRA:         6.0 LU
+    Threshold: -27.5 LUFS
+    LRA low:   -11.5 LUFS
+    LRA high:   -5.6 LUFS
+
+  True peak:
+    Peak:       -0.2 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:07.240
+    Samples:     10907988
+    Frames:      18551
+    Pregap LSN:  none
+    Start LSN:   155879
+    End LSN:     174429 (with offset: 174430)
+
+  EAC CRC32:     CD821905
+  Accurip:       not found
+    Accurip v1:  6A8BE848
+    Accurip v2:  942A4324
+    Accurip 450: C454DA84
+
+  Metadata:
+    track:                         10
+    tracktotal:                    11
+    disc_mcn:                      0888072554658
+    discid:                        WAUA_.iv1e.Vx10aJSe4aKW1dhs-
+    cddb:                          8F0A5D0B
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0888)
+    title:                         Unknown track
+    isrc:                          USC4R2337150
+    creation_time:                 2026-12-08T16:57:06
+    REPLAYGAIN_TRACK_GAIN:         -10.91 dB
+    R128_TRACK_GAIN:               -1513
+    REPLAYGAIN_TRACK_RANGE:        5.97 dB
+    REPLAYGAIN_TRACK_PEAK:         0.978899
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/10.flac
+
+Track 11 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -7.6 LUFS
+    Threshold: -18.1 LUFS
+
+  Loudness range:
+    LRA:         7.1 LU
+    Threshold: -28.1 LUFS
+    LRA low:   -13.0 LUFS
+    LRA high:   -6.0 LUFS
+
+  True peak:
+    Peak:       -0.2 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:05:27.300
+    Samples:     14434224
+    Frames:      24548
+    Pregap LSN:  none
+    Start LSN:   174430
+    End LSN:     198977
+    Appended:    1 frames of silence
+
+  EAC CRC32:     CD21F3C0
+  Accurip:       not found
+    Accurip v1:  E4217276
+    Accurip v2:  ABD9905C
+    Accurip 450: 755D0833
+
+  Metadata:
+    track:                         11
+    tracktotal:                    11
+    disc_mcn:                      0888072554658
+    discid:                        WAUA_.iv1e.Vx10aJSe4aKW1dhs-
+    cddb:                          8F0A5D0B
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0888)
+    title:                         Unknown track
+    isrc:                          USC4R2337151
+    creation_time:                 2026-12-08T16:59:10
+    REPLAYGAIN_TRACK_GAIN:         -10.36 dB
+    R128_TRACK_GAIN:               -1373
+    REPLAYGAIN_TRACK_RANGE:        7.05 dB
+    REPLAYGAIN_TRACK_PEAK:         0.980699
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/11.flac
+
+Album Loudness Summary:
+
+  Integrated loudness:
+    I:          -7.5 LUFS
+    Threshold: -18.0 LUFS
+
+  Loudness range:
+    LRA:        11.5 LU
+    Threshold: -28.0 LUFS
+    LRA low:   -16.6 LUFS
+    LRA high:   -5.1 LUFS
+
+  True peak:
+    Peak:       -0.0 dBFS
+
+Paranoia status counts:
+  READ:          60842
+  VERIFY:        11881
+  FIXUP_ATOM:    2
+  OVERLAP:       2513
+
+Ripping errors: 0
+Ripping finished at 2026-12-08T17:01:45
+Log FUN512: 4BPc5ux9ve9Ks.m6BmNiHrLs.R2SlDO2h7kCWJmECCDaYjov0ZhOZdO6Zr8ahH9p4_QPCPZoT.u9fjm0Wn_zPg

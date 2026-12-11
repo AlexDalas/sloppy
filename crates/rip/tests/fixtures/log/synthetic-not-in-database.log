@@ -1,0 +1,45 @@
+cyanrip 0.9.3 (523e132)
+System device:  /dev/sr4
+Device model:   HL-DT-ST DVDRAM GP65NB60  PF00 SCSI CD-ROM
+Offset:         +6 samples
+Paranoia level: max
+Outputs:        flac
+Disc tracks:    1
+Tracks to rip:  1
+DiscID:         N_3JuF9ZgfDvHLUUyiPosRsG7VM-
+CDDB ID:        A00CF50F
+AccurateRip:    not found
+Total time:     00:55:17.330
+
+Tracks:
+Track 1 ripped and encoded successfully!
+Summary:
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:04:00.000
+    Samples:     10584000
+    Frames:      18000
+    Pregap LSN:  none
+    Start LSN:   0
+    End LSN:     17999
+
+  EAC CRC32:     ABCDEF01
+  Accurip:       not found
+    Accurip v1:  12345678
+    Accurip v2:  9ABCDEF0
+    Accurip 450: 0FEDCBA9
+
+  Metadata:
+    track:      1
+
+  File(s):
+    disc/01.flac
+
+Paranoia status counts:
+  none
+
+Ripping errors: 0
+Ripping finished at 2026-12-06T19:10:00
+Log FUN512: notARealHash

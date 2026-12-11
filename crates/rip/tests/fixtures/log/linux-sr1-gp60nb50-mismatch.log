@@ -1,0 +1,208 @@
+cyanrip 0.9.3 (523e132)
+System device:  /dev/sr1
+Device model:   HL-DT-ST DVDRAM GP60NB50  RF02 SCSI CD-ROM
+Offset:         +0 samples
+Overread:       +0 frames
+Overread mode:  fill with silence in lead-in/lead-out
+Speed:          default (unchangeable)
+C2 errors:      supported by drive
+Paranoia level: none
+Frame retries:  10
+HDCD decoding:  disabled
+Album Art:      none
+Outputs:        flac
+Disc tracks:    13
+Tracks to rip:  1, 2, 3
+DiscID:         CcIn7Q4pv122cwPiqQxlcmga9.s-
+CDDB ID:        B1094E0D
+Disc MCN:       0093624861522
+Album:          Unknown disc (0093)
+AccurateRip:    found
+Total time:     00:39:42.234
+
+Gaps:
+    None signalled
+
+Tracks:
+Track 1 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -5.2 LUFS
+    Threshold: -15.6 LUFS
+
+  Loudness range:
+    LRA:         4.9 LU
+    Threshold: -25.5 LUFS
+    LRA low:    -9.3 LUFS
+    LRA high:   -4.4 LUFS
+
+  True peak:
+    Peak:        0.8 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:22.180
+    Samples:     8944656
+    Frames:      15212
+    Pregap LSN:  none
+    Start LSN:   0
+    End LSN:     15211
+
+  EAC CRC32:     A24CB514
+  Accurip:       disc found in database (max confidence: 200)
+    Accurip v1:  ECC00C08 (not found, either a new pressing, or bad rip)
+    Accurip v2:  DA1BBC72 (not found, either a new pressing, or bad rip)
+    Accurip 450: C82CFD62 (not found)
+
+  Metadata:
+    track:                         1
+    tracktotal:                    13
+    disc_mcn:                      0093624861522
+    discid:                        CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:                          B1094E0D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0093)
+    title:                         Unknown track
+    isrc:                          USRE10400656
+    creation_time:                 2026-12-11T18:05:15
+    REPLAYGAIN_TRACK_GAIN:         -12.80 dB
+    R128_TRACK_GAIN:               -1998
+    REPLAYGAIN_TRACK_RANGE:        4.87 dB
+    REPLAYGAIN_TRACK_PEAK:         1.094357
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/01.flac
+
+Track 2 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -5.6 LUFS
+    Threshold: -15.6 LUFS
+
+  Loudness range:
+    LRA:         2.0 LU
+    Threshold: -25.6 LUFS
+    LRA low:    -6.9 LUFS
+    LRA high:   -4.9 LUFS
+
+  True peak:
+    Peak:        0.7 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:02:18.120
+    Samples:     6122844
+    Frames:      10413
+    Pregap LSN:  none
+    Start LSN:   15212
+    End LSN:     25624
+
+  EAC CRC32:     495FFA8B
+  Accurip:       disc found in database (max confidence: 200)
+    Accurip v1:  A05BA157 (not found, either a new pressing, or bad rip)
+    Accurip v2:  6FC9C624 (not found, either a new pressing, or bad rip)
+    Accurip 450: 1E215332 (not found)
+
+  Metadata:
+    track:                         2
+    tracktotal:                    13
+    disc_mcn:                      0093624861522
+    discid:                        CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:                          B1094E0D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0093)
+    title:                         Unknown track
+    isrc:                          USRE10400657
+    creation_time:                 2026-12-11T18:06:31
+    REPLAYGAIN_TRACK_GAIN:         -12.43 dB
+    R128_TRACK_GAIN:               -1902
+    REPLAYGAIN_TRACK_RANGE:        2.02 dB
+    REPLAYGAIN_TRACK_PEAK:         1.084966
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/02.flac
+
+Track 3 ripped and encoded successfully!
+Summary:
+
+  Integrated loudness:
+    I:          -6.5 LUFS
+    Threshold: -16.5 LUFS
+
+  Loudness range:
+    LRA:         4.9 LU
+    Threshold: -26.5 LUFS
+    LRA low:    -9.9 LUFS
+    LRA high:   -5.0 LUFS
+
+  True peak:
+    Peak:        0.5 dBFS
+
+  Preemphasis:   none detected
+
+  Properties:
+    Duration:    00:03:01.180
+    Samples:     7983276
+    Frames:      13577
+    Pregap LSN:  none
+    Start LSN:   25625
+    End LSN:     39201
+
+  EAC CRC32:     ECB1044B
+  Accurip:       disc found in database (max confidence: 200)
+    Accurip v1:  75C7F985 (not found, either a new pressing, or bad rip)
+    Accurip v2:  653B08F4 (not found, either a new pressing, or bad rip)
+    Accurip 450: FC4F8C76 (not found)
+
+  Metadata:
+    track:                         3
+    tracktotal:                    13
+    disc_mcn:                      0093624861522
+    discid:                        CcIn7Q4pv122cwPiqQxlcmga9.s-
+    cddb:                          B1094E0D
+    media_type:                    CD
+    comment:                       cyanrip 0.9.3
+    album:                         Unknown disc (0093)
+    title:                         Unknown track
+    isrc:                          USRE10400658
+    creation_time:                 2026-12-11T18:07:26
+    REPLAYGAIN_TRACK_GAIN:         -11.53 dB
+    R128_TRACK_GAIN:               -1673
+    REPLAYGAIN_TRACK_RANGE:        4.89 dB
+    REPLAYGAIN_TRACK_PEAK:         1.058135
+    REPLAYGAIN_REFERENCE_LOUDNESS: -18.00 LUFS
+
+  File(s):
+    disc/03.flac
+
+Album Loudness Summary:
+
+  Integrated loudness:
+    I:          -5.7 LUFS
+    Threshold: -15.9 LUFS
+
+  Loudness range:
+    LRA:         4.0 LU
+    Threshold: -25.9 LUFS
+    LRA low:    -8.5 LUFS
+    LRA high:   -4.5 LUFS
+
+  True peak:
+    Peak:        0.8 dBFS
+
+Tracks ripped accurately: 0/13
+
+Paranoia status counts:
+  READ:          1632
+
+Ripping errors: 0
+Ripping finished at 2026-12-11T18:08:35
+Log FUN512: Ndn1QaAesCuSYYzF.mGv1UK5uxLu99220GNVxzS_N1cFTgbrjmrRZmalZsCGO5qbjiA.fUV_AFgJyn7gN6sTNg
