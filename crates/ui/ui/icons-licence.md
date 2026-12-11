@@ -7,4 +7,4 @@ Material Icons (https://github.com/google/material-design-icons), used
 under the Apache License, Version 2.0:
 https://www.apache.org/licenses/LICENSE-2.0
 
-The installer's licences folder must include this notice (M7).
+This notice is shipped in the installers' licences folder (`packaging/licences`).

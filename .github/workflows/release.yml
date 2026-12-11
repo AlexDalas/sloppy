@@ -1,0 +1,141 @@
+# Installers (decision 0009). A `v*` tag builds them and attaches them to a
+# draft GitHub release, which the maintainer checks and publishes (the app's
+# update check only sees published releases). "Run workflow" by hand builds
+# them without a release; they are kept as the run's artefacts.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  CARGO_TERM_COLOR: always
+  PACKAGER_VERSION: 0.11.8
+  ABOUT_VERSION: 0.9.3
+
+jobs:
+  linux:
+    # The oldest supported Ubuntu, so the packages run on newer distros.
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: The tag matches the version
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: bash
+        run: |
+          version=$(cargo metadata --no-deps --format-version 1 |
+            python3 -c 'import json,sys; print(next(p["version"] for p in json.load(sys.stdin)["packages"] if p["name"] == "sloppy-app"))')
+          [[ "$GITHUB_REF_NAME" == "v$version" ]] || { echo "tag $GITHUB_REF_NAME but Cargo.toml says $version"; exit 1; }
+      - name: Build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libasound2-dev libfontconfig1-dev libxkbcommon-dev \
+            libxcb-shape0-dev libxcb-xfixes0-dev \
+            meson ninja-build nasm pkg-config \
+            libcdio-dev libcdio-paranoia-dev libmusicbrainz5-dev libcurl4-openssl-dev
+      - name: Packaging tools
+        run: |
+          cargo install --locked cargo-packager@"$PACKAGER_VERSION"
+          cargo install --locked --features cli cargo-about@"$ABOUT_VERSION"
+      - name: cyanrip
+        run: scripts/build-cyanrip-linux.sh
+      - name: rclone
+        run: python3 scripts/fetch-tools.py linux-x64
+      - name: Licences of the Rust libraries
+        run: cargo about generate -o target/THIRD-PARTY.html packaging/about.hbs
+      - name: Stage
+        run: python3 scripts/stage-package.py linux-x64
+      - name: .deb
+        run: cargo packager -p sloppy-app --release --formats deb
+      - name: AppImage
+        env:
+          # No FUSE on the runner: linuxdeploy unpacks itself instead.
+          APPIMAGE_EXTRACT_AND_RUN: 1
+        run: |
+          # cargo-packager 0.11.8 saves the AppImage tools it downloads as
+          # rwxrw-r--, which appimagetool refuses for AppRun: fix and retry.
+          cargo packager -p sloppy-app --release --formats appimage || {
+            chmod 755 ~/.cache/.cargo-packager/AppImage/*
+            cargo packager -p sloppy-app --release --formats appimage
+          }
+      - uses: actions/upload-artifact@v7
+        with:
+          name: linux
+          path: |
+            target/packages/*.deb
+            target/packages/*.AppImage
+          if-no-files-found: error
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Packaging tools
+        shell: bash
+        run: |
+          cargo install --locked cargo-packager@"$PACKAGER_VERSION"
+          cargo install --locked --features cli cargo-about@"$ABOUT_VERSION"
+      - name: cyanrip and rclone
+        run: python scripts/fetch-tools.py windows-x64
+      - name: Licences of the Rust libraries
+        run: cargo about generate -o target/THIRD-PARTY.html packaging/about.hbs
+      - name: Stage
+        run: python scripts/stage-package.py windows-x64
+      - name: Installer
+        run: cargo packager -p sloppy-app --release --formats nsis
+      - name: Portable ZIP
+        shell: pwsh
+        run: |
+          $version = (cargo metadata --no-deps --format-version 1 | ConvertFrom-Json).packages |
+            Where-Object name -eq "sloppy-app" | Select-Object -ExpandProperty version
+          $dir = "target/portable/Sloppy CD Organiser"
+          New-Item -ItemType Directory -Force $dir | Out-Null
+          Copy-Item target/release/sloppy-cd-organiser.exe $dir
+          Copy-Item -Recurse target/bundle-extra/tools, target/bundle-extra/licences $dir
+          Compress-Archive -Path $dir -DestinationPath "target/packages/sloppy-cd-organiser_${version}_x64-portable.zip"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: windows
+          path: |
+            target/packages/*.exe
+            target/packages/*.zip
+          if-no-files-found: error
+
+  release:
+    needs: [linux, windows]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Checksums
+        working-directory: dist
+        run: sha256sum * > SHA256SUMS.txt
+      - name: Draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/* --draft \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Sloppy CD Organiser ${GITHUB_REF_NAME#v}" \
+            --notes "Windows: run the .exe installer (no administrator needed), or unpack the portable ZIP. Windows shows a SmartScreen warning because the installer is not signed: choose More info, then Run anyway.
+
+          Linux: install the .deb (Debian, Ubuntu), or make the AppImage executable and run it (any distro).
+
+          cyanrip and rclone are included. SHA256SUMS.txt lists the checksum of every file."

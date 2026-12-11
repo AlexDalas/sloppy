@@ -1,6 +1,6 @@
 # 0001: No upstream Linux cyanrip binary
 
-Date: 6 Dec 2026 · Status: **deferred by the maintainer (6 Dec 2026)**: don't bundle on Linux yet; use the system cyanrip (AUR 0.9.3.1 installed). Revisit at M7 packaging.
+Date: 6 Dec 2026 · Status: **deferred by the maintainer (6 Dec 2026)**: don't bundle on Linux yet; use the system cyanrip (AUR 0.9.3.1 installed). Revisit at M7 packaging. **Update 12 Dec 2026:** decided in 0009: the Linux packages bundle the pinned cyanrip, built from source in CI (option 1 here).
 
 ## Finding
 

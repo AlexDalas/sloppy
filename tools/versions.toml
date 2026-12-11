@@ -14,10 +14,21 @@ sha256 = "ea9075cad63ccecedfacefb8481c13b40d3ffb124a5c8c1bad7b408660a1c08d"
 # TODO(M1): check whether the FFmpeg inside this build is LGPL or GPL.
 
 [cyanrip.linux-x64]
-# No upstream Linux binary. AppImage: build from source_url in CI (M1/M7).
-# .deb: depend on the distro `cyanrip` package.
+# No upstream Linux binary: built from source_url by
+# scripts/build-cyanrip-linux.sh, with the FFmpeg below, and bundled in the
+# AppImage and the .deb (decision 0009).
 url = ""
 sha256 = ""
+
+# FFmpeg for the Linux cyanrip build only: a small LGPL build with the FLAC
+# encoder and the few audio filters cyanrip uses. cyanrip 0.9.3.1 needs
+# FFmpeg 5.1 or newer; Ubuntu 22.04 has 4.4. Release signed with key
+# FCF986EA15E6E293A5644F10B4322F04D67658D8.
+[ffmpeg]
+version = "7.1.6"
+licence = "LGPL-2.1-or-later"
+source_url = "https://ffmpeg.org/releases/ffmpeg-7.1.6.tar.xz"
+source_sha256 = "d1406dea139dba8b99409d78222272fe25fe30cc5dad7e11c70874f45e4ed17f"
 
 [rclone]
 version = "1.76.0"

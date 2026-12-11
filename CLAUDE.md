@@ -27,6 +27,13 @@ The full plan is in `PLAN.md`; milestone notes are in `docs/milestones/`.
   `~/Music` or a drive without asking the maintainer.
 - Linux build needs ALSA, fontconfig and xkbcommon dev packages (see `.github/workflows/ci.yml`).
 - Bundled tool versions and checksums: `tools/versions.toml`.
+- Installers (decision 0009): `.github/workflows/release.yml` on a `v*` tag
+  (draft release) or by hand. Locally on Linux:
+  `scripts/build-cyanrip-linux.sh`, `python3 scripts/fetch-tools.py linux-x64`,
+  `cargo about generate -o target/THIRD-PARTY.html packaging/about.hbs`,
+  `python3 scripts/stage-package.py linux-x64`, then
+  `cargo packager -p sloppy-app --release --formats deb,appimage`
+  (cargo-packager 0.11.8, cargo-about 0.9.3 with `--features cli`).
 
 ## Instructions for Claude Code
 

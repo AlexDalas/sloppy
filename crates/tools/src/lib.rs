@@ -53,20 +53,36 @@ pub enum ToolSource {
     System,
 }
 
-/// Find a tool: a configured path first, then the bundled copy next to the
-/// app, then the system `PATH`. `name` is without extension (`cyanrip`).
+/// Find a tool: a configured path first, then the bundled copy that came
+/// with the app, then the system `PATH`. `name` is without extension
+/// (`cyanrip`).
 pub fn locate(name: &str, configured: Option<&Path>) -> Result<ToolPath, ToolError> {
-    let exe_dir = std::env::current_exe()
-        .ok()
-        .and_then(|p| p.parent().map(Path::to_path_buf));
+    let bundled = std::env::current_exe()
+        .map(|exe| bundled_dirs(&exe))
+        .unwrap_or_default();
     let path_var = std::env::var_os("PATH").unwrap_or_default();
-    locate_in(name, configured, exe_dir.as_deref(), &path_var)
+    locate_in(name, configured, &bundled, &path_var)
+}
+
+/// Where the installers put the bundled tools, for the app at `exe`:
+/// `tools` next to it (Windows, the AppImage), or
+/// `../lib/<app>/tools` when it is in a `bin` folder (the .deb puts the app
+/// in `/usr/bin` and the tools in `/usr/lib/sloppy-cd-organiser/tools`).
+pub fn bundled_dirs(exe: &Path) -> Vec<PathBuf> {
+    let Some(dir) = exe.parent() else {
+        return Vec::new();
+    };
+    let mut dirs = vec![dir.join(BUNDLED_DIR)];
+    if let (Some(stem), Some(prefix)) = (exe.file_stem(), dir.parent()) {
+        dirs.push(prefix.join("lib").join(stem).join(BUNDLED_DIR));
+    }
+    dirs
 }
 
 fn locate_in(
     name: &str,
     configured: Option<&Path>,
-    exe_dir: Option<&Path>,
+    bundled: &[PathBuf],
     path_var: &OsString,
 ) -> Result<ToolPath, ToolError> {
     let file = exe_name(name);
@@ -81,8 +97,8 @@ fn locate_in(
         }
         searched.push(p.display().to_string());
     }
-    if let Some(dir) = exe_dir {
-        let p = dir.join(BUNDLED_DIR).join(&file);
+    for dir in bundled {
+        let p = dir.join(&file);
         if p.is_file() {
             return Ok(ToolPath {
                 path: p,
@@ -448,20 +464,38 @@ mod tests {
         std::fs::write(sys.join(&file), "").unwrap();
         let path_var = std::env::join_paths([&sys]).unwrap();
 
-        let found = locate_in("tool", None, Some(&exe_dir), &path_var).unwrap();
+        let dirs = bundled_dirs(&exe_dir.join("app"));
+        let found = locate_in("tool", None, &dirs, &path_var).unwrap();
         assert_eq!(found.source, ToolSource::System);
 
         std::fs::write(bundled.join(&file), "").unwrap();
-        let found = locate_in("tool", None, Some(&exe_dir), &path_var).unwrap();
+        let found = locate_in("tool", None, &dirs, &path_var).unwrap();
         assert_eq!(found.source, ToolSource::Bundled);
 
         let configured = dir.path().join("mine");
         std::fs::write(&configured, "").unwrap();
-        let found = locate_in("tool", Some(&configured), Some(&exe_dir), &path_var).unwrap();
+        let found = locate_in("tool", Some(&configured), &dirs, &path_var).unwrap();
         assert_eq!(found.source, ToolSource::Configured);
 
-        let missing = locate_in("nope", None, Some(&exe_dir), &path_var);
+        let missing = locate_in("nope", None, &dirs, &path_var);
         assert!(matches!(missing, Err(ToolError::NotFound { .. })));
+    }
+
+    /// The .deb layout: the app in `/usr/bin`, its tools in
+    /// `/usr/lib/sloppy-cd-organiser/tools`.
+    #[test]
+    fn locate_finds_the_deb_layout() {
+        let dir = tempfile::tempdir().unwrap();
+        let usr = dir.path().join("usr");
+        let tools = usr.join("lib/sloppy-cd-organiser").join(BUNDLED_DIR);
+        std::fs::create_dir_all(&tools).unwrap();
+        std::fs::write(tools.join(exe_name("tool")), "").unwrap();
+        let exe = usr.join("bin").join(exe_name("sloppy-cd-organiser"));
+        let dirs = bundled_dirs(&exe);
+        assert_eq!(dirs[0], usr.join("bin").join(BUNDLED_DIR));
+        let found = locate_in("tool", None, &dirs, &OsString::new()).unwrap();
+        assert_eq!(found.source, ToolSource::Bundled);
+        assert_eq!(found.path, tools.join(exe_name("tool")));
     }
 
     #[cfg(unix)]

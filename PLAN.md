@@ -301,7 +301,7 @@ Eight milestones, each ending in something the maintainer can run. The riskiest 
 
 **M7. Polish and release.** First-run wizard, settings screen complete, accessibility pass, installers built on GitHub Actions, update check, user guide (one page with screenshots). The current colours are final: no separate style guide (decided 10 Dec 2026). No code-signing certificate for now (decided 10 Dec 2026): installers are unsigned, so Windows shows its SmartScreen warning on first run.
 
-- [ ] MSI (unsigned) installs and uninstalls cleanly on a fresh Windows 11 VM; AppImage and .deb run on fresh Ubuntu 24.04 and Fedora.
+- [ ] The Windows installer (unsigned, NSIS per-user; decision 0009) installs and uninstalls cleanly on a fresh Windows 11 VM; AppImage and .deb run on fresh Ubuntu 24.04 and Fedora.
 - [x] A non-technical tester rips a CD without help on first try (observed session, 9 Dec 2026; moved here from M5).
 - [x] First-run wizard: music folder, theme, optional server; three screens, shown only on a first start (done 11 Dec 2026; see `docs/milestones/M7.md`).
 - [x] Settings screen complete: retries, prefer synced lyrics, speed limit, and an Advanced part (own cyanrip/rclone, detailed log, log folder, rebuild library). Language, tray, output device, extra tool arguments and per-drive offsets are left out, with reasons in `docs/milestones/M7.md` (11 Dec 2026).
@@ -354,8 +354,8 @@ One installer per platform, with cyanrip and rclone inside it, built in CI from 
 
 | Platform | Artefact | Bundled tools | Notes |
 | --- | --- | --- | --- |
-| Windows 10/11 x64 | MSI (WiX via `cargo-wix` or `cargo-packager`) plus portable ZIP | `cyanrip.exe` (pinned upstream build) and `rclone.exe` in a `tools\` folder next to the app | Per-user install, no admin; code-sign the installer and app to reduce SmartScreen and antivirus warnings |
-| Linux x64 | AppImage and .deb | AppImage bundles cyanrip and rclone; .deb depends on the distro `cyanrip` and `rclone` packages where available, else bundles them | Built on Ubuntu 22.04 for glibc compatibility; Flatpak deferred (needs optical drive device access) |
+| Windows 10/11 x64 | Installer `.exe` (NSIS via `cargo-packager`, per-user, no admin; decision 0009) plus portable ZIP | `cyanrip.exe` (pinned upstream build) and `rclone.exe` in a `tools\` folder next to the app | Per-user install, no admin; code-sign the installer and app to reduce SmartScreen and antivirus warnings |
+| Linux x64 | AppImage and .deb | Both bundle cyanrip (built from the pinned source in CI) and rclone (decision 0009) | Built on Ubuntu 22.04 for glibc compatibility; Flatpak deferred (needs optical drive device access) |
 
 - **Build:** GitHub Actions matrix on `windows-latest` and `ubuntu-22.04`, `cargo build --release` with LTO, artefacts attached to a GitHub Release.
 - **Renderer:** ship with the Skia renderer on Windows for best text rendering; FemtoVG on Linux if Skia build size or GPU issues appear. Software renderer as automatic fallback for old GPUs and VMs.

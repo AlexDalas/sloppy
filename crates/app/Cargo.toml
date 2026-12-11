@@ -47,3 +47,42 @@ slint = { workspace = true, features = ["software-renderer-path"] }
 
 [lints]
 workspace = true
+
+# Installers (decision 0009), made with cargo-packager:
+#   cargo packager -p sloppy-app --release --formats nsis          (Windows)
+#   cargo packager -p sloppy-app --release --formats deb,appimage  (Linux)
+# after scripts/stage-package.py has filled target/bundle-extra.
+[package.metadata.packager]
+product-name = "Sloppy CD Organiser"
+identifier = "io.github.alexdalas.sloppy"
+publisher = "Sloppy CD Organiser"
+homepage = "https://github.com/AlexDalas/sloppy"
+category = "Music"
+description = "Rip CDs to tagged FLAC, play them, and keep them in step with your music server."
+long-description = """
+Copies CDs to FLAC with cyanrip, checks every track against AccurateRip,
+and fills in the album details, cover and lyrics. Plays your music, and
+keeps your music folder and a music server (SMB, SFTP or a folder) the
+same with rclone. Both tools are included."""
+authors = ["AlexDalas <https://github.com/AlexDalas/sloppy>"]
+license-file = "../../LICENSE"
+out-dir = "../../target/packages"
+before-packaging-command = "cargo build --release --locked -p sloppy-app"
+binaries = [{ path = "sloppy-cd-organiser", main = true }]
+icons = ["../../packaging/icons/*.png", "../../packaging/icons/icon.ico"]
+resources = [
+    { src = "../../target/bundle-extra/tools", target = "tools" },
+    { src = "../../target/bundle-extra/licences", target = "licences" },
+]
+
+[package.metadata.packager.nsis]
+installer-mode = "currentUser"
+
+[package.metadata.packager.deb]
+depends = [
+    "libasound2t64 | libasound2",
+    "libfontconfig1",
+    "libfreetype6",
+    "libxkbcommon0",
+    "libxkbcommon-x11-0",
+]
