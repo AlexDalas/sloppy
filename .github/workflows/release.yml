@@ -51,7 +51,10 @@ jobs:
       - name: rclone
         run: python3 scripts/fetch-tools.py linux-x64
       - name: Licences of the Rust libraries
-        run: cargo about generate -o target/THIRD-PARTY.html packaging/about.hbs
+        shell: bash
+        run: |
+          mkdir -p target
+          cargo about generate -o target/THIRD-PARTY.html packaging/about.hbs
       - name: Stage
         run: python3 scripts/stage-package.py linux-x64
       - name: .deb
@@ -92,7 +95,10 @@ jobs:
       - name: cyanrip and rclone
         run: python scripts/fetch-tools.py windows-x64
       - name: Licences of the Rust libraries
-        run: cargo about generate -o target/THIRD-PARTY.html packaging/about.hbs
+        shell: bash
+        run: |
+          mkdir -p target
+          cargo about generate -o target/THIRD-PARTY.html packaging/about.hbs
       - name: Stage
         run: python scripts/stage-package.py windows-x64
       - name: Installer
