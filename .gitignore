@@ -12,3 +12,5 @@
 **/mutants.out*/
 # rustc internal compiler error dumps
 rustc-ice-*.txt
+# Python bytecode
+__pycache__/
