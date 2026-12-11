@@ -262,8 +262,8 @@ Eight milestones, each ending in something the maintainer can run. The riskiest 
 
 **M0. Skeleton.** Cargo workspace with all crates stubbed, Slint window with `Theme` global and light/dark toggle, settings load/save, logging, CI building on Windows and Linux.
 
-- [ ] `cargo build` and `cargo test` pass on GitHub Actions for `windows-latest` and `ubuntu-latest`.
-- [ ] App opens an empty window that switches theme live.
+- [x] `cargo build` and `cargo test` pass on GitHub Actions for `windows-latest` and `ubuntu-latest` (12 Dec 2026, first runs on GitHub).
+- [x] App opens an empty window that switches theme live.
 
 **M1. Ripping spike (go/no-go).** A small Rust CLI, `sloppy-rip`, that finds drives, runs cyanrip in info mode and rip mode, parses its progress and log, and prints disc IDs and AccurateRip results. Test on the maintainer's Linux machine and the the Windows test PC with their LG USB drives.
 

@@ -5,14 +5,14 @@ Last updated: 11 Dec 2026 (M7: first-run welcome, the rest of Settings, accessib
 
 | Milestone | State |
 | --- | --- |
-| M0 Skeleton | **Done locally.** Window, light/dark/system theme, settings, logging. CI written but not run: the repo is not on GitHub yet (your call). |
+| M0 Skeleton | **Done.** Window, light/dark/system theme, settings, logging. CI green on GitHub for Linux and Windows (12 Dec 2026). |
 | M1 Ripping spike | **Done on both OSes.** Linux 5/5 (7 Dec); Windows 5/5 fully verified on the Windows test PC (8 Dec), unelevated, disc IDs match Picard. The Windows cyanrip can't look discs up in AccurateRip, so the app now checks AccurateRip itself (decision 0006). |
 | M2 Metadata | **Done.** Your Picard run: all 5 albums identical to Picard on the same release, genres included; two bugs it found are fixed. A real `sloppy-cli rip` (BMTH, 7 Dec) went start to finish: 9/9 AccurateRip-verified, Picard tags, cover, 9 synced lyrics. |
 | M3 Covers and lyrics | **Done on Linux.** Covers: Apple 1200×1200 for 17 of 20 popular albums, the other 3 from the Cover Art Archive. Lyrics: 58 of 59 tracks on the test albums got synced lyrics; the instrumental one got nothing, as intended. |
 | M4 Library and playback | **Done.** Your 6,093-track library indexes in 1.5 s; gapless confirmed by ear; all screens, synced lyrics, media keys. Your first-look fixes are in (one click, wrapping lyrics, Sort by, icons). Colours are final (no style guide, 10 Dec). |
 | M5 Rip UI | **Done (9 Dec).** Multi-drive and cable tests passed (lyrics now catch up after an offline rip); drive drop-outs are explained and the rip carries on when the drive is back. The observed session moved to M7. |
 | M6 Send to server | **Done (9 Dec).** SMB and SFTP sends of 51.7 GB with stop and carry on, a no-change send in about 2 s, albums in Navidrome with covers and lyrics. The 12 older root-owned folders needed a manual permissions fix. |
-| M7 Polish and release | **In progress.** Done: observed session (9 Dec), Copy diagnostics and the update check (10 Dec), first-run welcome, the rest of Settings and the accessibility pass (11 Dec). Colours are final (no style guide); installers unsigned, built on GitHub. Offset measuring without our own cyanrip done (11 Dec: AccurateRip's drive list, and measuring in the app for unlisted drives). Real not-in-database logs: covered by the Windows logs. Same music on every computer (decision 0007, option A with a trash), a real mismatch log and the user guide and README done (11 Dec). Left, in this order: 1. repo on GitHub with CI green; 2. installers; 3. fresh-install checks. |
+| M7 Polish and release | **In progress.** Done: observed session (9 Dec), Copy diagnostics and the update check (10 Dec), first-run welcome, the rest of Settings and the accessibility pass (11 Dec). Colours are final (no style guide); installers unsigned, built on GitHub. Offset measuring without our own cyanrip done (11 Dec: AccurateRip's drive list, and measuring in the app for unlisted drives). Real not-in-database logs: covered by the Windows logs. Same music on every computer (decision 0007, option A with a trash), a real mismatch log and the user guide and README done (11 Dec). Repo on GitHub with CI green on both OSes (12 Dec). Left, in this order: 1. installers; 2. fresh-install checks. |
 
 ## M1: what is left
 

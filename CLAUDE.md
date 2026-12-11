@@ -13,6 +13,8 @@ The full plan is in `PLAN.md`; milestone notes are in `docs/milestones/`.
 - Checks that CI runs (run them before calling something done):
   `cargo fmt --all -- --check`, `scripts/check-theme-literals.sh`,
   `cargo test --workspace`, `cargo clippy --workspace --all-targets -- -D warnings`.
+- The GitHub repo (`AlexDalas/sloppy`) uses SHA-256 object IDs: clone it
+  with a recent git, and use `actions/checkout@v6.0.3` or later in CI.
 - Windows compile check from Linux (no CI yet):
   `cargo clippy --workspace --all-targets --target x86_64-pc-windows-gnu -- -D warnings`.
   Since M2 the TLS stack (rustls + aws-lc) needs `x86_64-w64-mingw32-gcc`
