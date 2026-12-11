@@ -23,7 +23,7 @@ The full plan is in `PLAN.md`; milestone notes are in `docs/milestones/`.
 - Developer CLIs: `sloppy-rip` (crate `rip`, M1 spike) and `sloppy-cli`
   (crate `core`: rip, tag, lookup, picard-diff). Never point them at
   `~/Music` or a drive without asking the maintainer.
-- Linux build needs fontconfig and xkbcommon dev packages (see `.github/workflows/ci.yml`).
+- Linux build needs ALSA, fontconfig and xkbcommon dev packages (see `.github/workflows/ci.yml`).
 - Bundled tool versions and checksums: `tools/versions.toml`.
 
 ## Instructions for Claude Code

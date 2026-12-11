@@ -44,7 +44,7 @@ it from source with Rust (stable):
 cargo run --release -p sloppy-app
 ```
 
-On Linux you need the fontconfig and xkbcommon development packages, plus
+On Linux you need the ALSA, fontconfig and xkbcommon development packages, plus
 `cyanrip` and `rclone` on your `PATH`, or set their paths in Settings.
 
 ## This is AI slop
