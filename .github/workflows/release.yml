@@ -58,7 +58,10 @@ jobs:
       - name: Stage
         run: python3 scripts/stage-package.py linux-x64
       - name: .deb
-        run: cargo packager -p sloppy-app --release --formats deb
+        # The build cache can bring back an earlier run's packages.
+        run: |
+          rm -rf target/packages
+          cargo packager -p sloppy-app --release --formats deb
       - name: AppImage
         env:
           # No FUSE on the runner: linuxdeploy unpacks itself instead.
@@ -102,7 +105,11 @@ jobs:
       - name: Stage
         run: python scripts/stage-package.py windows-x64
       - name: Installer
-        run: cargo packager -p sloppy-app --release --formats nsis
+        # The build cache can bring back an earlier run's packages.
+        shell: bash
+        run: |
+          rm -rf target/packages target/portable
+          cargo packager -p sloppy-app --release --formats nsis
       - name: Portable ZIP
         shell: pwsh
         run: |
