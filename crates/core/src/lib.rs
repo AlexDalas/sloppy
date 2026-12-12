@@ -240,6 +240,7 @@ impl Core {
             | Command::UseCdCover { .. }
             | Command::RetryWaiting
             | Command::OpenWaiting(_)
+            | Command::RemoveWaiting(_)
             | Command::SkipCdJoin) => {
                 let _ = self.cd.send(c);
             }

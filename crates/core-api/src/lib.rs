@@ -167,6 +167,9 @@ pub enum Command {
     RetryWaiting,
     /// Show a waiting album on the CD screen to choose its release or name it.
     OpenWaiting(String),
+    /// Delete a waiting album's ripped files (asked first on the screen):
+    /// for a rip that cannot be filed, say one with a damaged track.
+    RemoveWaiting(String),
     /// Yes to `CdView::join_offer`: retag the album already in the music
     /// folder as the other disc of this set and move it into the set's
     /// folder.

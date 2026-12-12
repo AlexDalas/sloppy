@@ -201,6 +201,45 @@ async fn busy_musicbrainz_is_not_an_unknown_album() {
     assert_eq!(v.drives[0].album, "Looking up the album...");
 }
 
+/// A kept rip with a damaged track (an older version could leave an empty
+/// file) says so, is not tried again, and goes when the user removes it.
+#[tokio::test(flavor = "multi_thread")]
+async fn damaged_waiting_rip_is_explained_and_can_be_removed() {
+    let dir = tempfile::tempdir().unwrap();
+    let net = Net::mcr();
+    net.set_offline(true);
+    let mut r = start(dir.path(), net, FakeRipper::mcr(), None);
+    r.wait_cd("ready offline", |v| {
+        v.stage == CdStage::Ready && v.status.contains("No internet")
+    })
+    .await;
+    r.core.send(Command::RipCd);
+    let v = r.wait_cd("kept safe", |v| v.waiting.len() == 1).await;
+    let id = v.waiting[0].id.clone();
+    let kept = r.music.join(".sloppy-staging").join(&id);
+    std::fs::write(kept.join("disc/01.flac"), b"").unwrap();
+
+    r.net.set_offline(false);
+    r.core.send(Command::RetryWaiting);
+    let v = r
+        .wait_cd("explained", |v| {
+            v.waiting
+                .first()
+                .is_some_and(|w| w.status.contains("damaged"))
+        })
+        .await;
+    assert_eq!(
+        v.waiting[0].status,
+        "Track 1 of this rip is damaged, so it can't be added to your music. Put the CD in and rip it again, then remove this rip."
+    );
+    assert!(!r.music.join(ALBUM).exists());
+
+    r.core.send(Command::RemoveWaiting(id));
+    r.wait_cd("removed", |v| v.waiting.is_empty()).await;
+    assert!(!kept.exists());
+    assert!(!r.music.join(ALBUM).exists());
+}
+
 #[tokio::test(flavor = "multi_thread")]
 async fn waiting_album_with_a_clear_match_files_itself() {
     let dir = tempfile::tempdir().unwrap();
@@ -245,7 +284,11 @@ async fn possible_errors_can_be_ripped_again() {
         .unwrap()
         .first_verdicts
         .insert(2, Verification::NotMatched);
-    let mut r = start(dir.path(), Net::mcr(), ripper, None);
+    // The setting reads without paranoia; "read again" is the most careful.
+    let mut settings = sloppy_settings::Settings::default();
+    settings.ripping.paranoia = 0;
+    settings.ripping.fast_first = false;
+    let mut r = start(dir.path(), Net::mcr(), ripper, Some(settings));
     choose_mcr(&mut r).await;
     r.core.send(Command::RipCd);
     let v = r.wait_cd("the question", |v| v.question.is_some()).await;
@@ -258,6 +301,16 @@ async fn possible_errors_can_be_ripped_again() {
     let v = r.wait_cd("done", |v| v.stage == CdStage::Done).await;
     assert_eq!(v.tracks[1].state, TrackState::Verified);
     assert_eq!(r.ripper.state.lock().unwrap().rips, [vec![], vec![2]]);
+    let paranoia: Vec<u8> = r
+        .ripper
+        .state
+        .lock()
+        .unwrap()
+        .modes
+        .iter()
+        .map(|m| m.0)
+        .collect();
+    assert_eq!(paranoia, [0, 3]);
     assert!(v.summary.unwrap().contains("13 verified"));
     assert!(
         r.music

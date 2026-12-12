@@ -28,11 +28,23 @@ shows that too.
      copy is perfect.
    - **Ripped, not checked**: AccurateRip does not know this CD, so nothing
      could compare it.
-   - **Possible errors**: the copy does not match. The app reads those tracks
-     again, carefully. A scratched CD may still not match: clean it and try
-     again.
+   - **Same on both reads**: the copy does not match AccurateRip, but the app
+     read it a second time and got exactly the same. Your CD is most likely a
+     pressing AccurateRip doesn't have; the track is fine.
+   - **Possible errors**: the copy does not match, and reading it again gave
+     something different. The app asks what to do:
+     - **Read again carefully**: wipe the CD from the middle outwards first.
+       This always uses the most careful reading, whatever Settings says. If
+       the track then reads the same twice, it is fine.
+     - **Keep as ripped**: the album is added now. If the CD was dirty or
+       scratched, the track may have a click or a short gap.
 4. When the rip is done, the album is filed in your music folder with its
    cover and lyrics, and the CD is ejected.
+
+A rip that can't be filed yet (no internet, or MusicBrainz is busy) is kept
+safe and listed under **Waiting for their album info**; it is added on its
+own later. **Remove** deletes a kept rip after asking, for one you don't want
+or one that says it is damaged: then put the CD in and rip it again.
 
 The first time you use a drive, the app looks it up in AccurateRip's list of
 drives, so that rips line up exactly. A drive that is not on the list is

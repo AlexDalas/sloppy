@@ -908,6 +908,9 @@ export component AppWindow inherits Window {
     callback cd-read-again();
     callback cd-retry-waiting();
     callback cd-open-waiting(string);
+    callback cd-remove-waiting(string);
+    // The waiting rip the "Remove this rip?" dialog is about ("" = closed).
+    in-out property <string> cd-remove-asking;
     callback cd-join();
     callback cd-skip-join();
 
@@ -1328,6 +1331,7 @@ export component AppWindow inherits Window {
                     read-again => { root.cd-read-again(); }
                     retry-waiting => { root.cd-retry-waiting(); }
                     open-waiting(id) => { root.cd-open-waiting(id); }
+                    remove-waiting(id) => { root.cd-remove-asking = id; }
                     join-text: root.cd-join-text;
                     join => { root.cd-join(); }
                     skip-join => { root.cd-skip-join(); }
@@ -1495,6 +1499,31 @@ export component AppWindow inherits Window {
                     text: "Keep it";
                     primary: true;
                     clicked => { root.send-trash-asking = false; }
+                }
+            }
+        }
+    }
+    if root.cd-remove-asking != "" && root.page == Page.cd: Dialog {
+        escape => { root.cd-remove-asking = ""; }
+        VerticalLayout {
+            padding: Theme.space-l;
+            spacing: Theme.space-m;
+            Heading { text: "Remove this rip?"; }
+            Label { text: "Its ripped tracks are deleted from this computer. The CD and the music already in your music folder are not touched. To add the album, put the CD in and rip it again."; }
+            HorizontalLayout {
+                alignment: end;
+                spacing: Theme.space-s;
+                Button {
+                    text: "Remove rip";
+                    clicked => {
+                        root.cd-remove-waiting(root.cd-remove-asking);
+                        root.cd-remove-asking = "";
+                    }
+                }
+                Button {
+                    text: "Keep it";
+                    primary: true;
+                    clicked => { root.cd-remove-asking = ""; }
                 }
             }
         }

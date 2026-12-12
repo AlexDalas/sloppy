@@ -718,6 +718,8 @@ fn wire_cd(ui: &AppWindow, b: &Rc<Bridge>) {
     let c = b.clone();
     ui.on_cd_open_waiting(move |id| (c.send)(Command::OpenWaiting(id.to_string())));
     let c = b.clone();
+    ui.on_cd_remove_waiting(move |id| (c.send)(Command::RemoveWaiting(id.to_string())));
+    let c = b.clone();
     ui.on_cd_join(move || {
         if let Some((album_id, release_id)) = c.cd_join.borrow().clone() {
             (c.send)(Command::JoinCdSet {
@@ -1279,6 +1281,20 @@ fn cd_stage(s: CdStage) -> CdStageUi {
     }
 }
 
+/// The possible-errors question: what it means and what each answer does.
+fn possible_errors_text(tracks: &[u32]) -> String {
+    let one = tracks.len() == 1;
+    let it = if one { "it" } else { "they" };
+    format!(
+        "AccurateRip, a list of other people's rips of this CD, has a different result for {which}. \
+         Either the CD has dirt or a scratch there, or your copy is a pressing AccurateRip doesn't have.\n\
+         Read again carefully: wipe the CD from the middle outwards first. If {it} then {reads} the same twice, your copy is fine.\n\
+         Keep as ripped: the album is added now. If the CD was dirty or scratched, {it} may have a click or a short gap.",
+        which = tracks_words(tracks).to_lowercase(),
+        reads = if one { "reads" } else { "read" },
+    )
+}
+
 /// Plain words and colour for a track's state.
 pub fn track_state_text(s: TrackState) -> (String, TrackKind, f32) {
     match s {
@@ -1449,20 +1465,9 @@ fn apply_cd(ui: &AppWindow, b: &Bridge, v: CdView) {
     ui.set_cd_ask_names(v.ask_names);
     let (kind, text) = match &v.question {
         None => (QuestionKind::None, String::new()),
-        Some(CdQuestion::PossibleErrors { tracks }) => (
-            QuestionKind::Errors,
-            if tracks.len() == 1 {
-                format!(
-                    "{} may have errors: AccurateRip disagrees. Clean the CD and rip it again, or keep it as it is.",
-                    tracks_words(tracks)
-                )
-            } else {
-                format!(
-                    "{} may have errors: AccurateRip disagrees. Clean the CD and rip them again, or keep them as they are.",
-                    tracks_words(tracks)
-                )
-            },
-        ),
+        Some(CdQuestion::PossibleErrors { tracks }) => {
+            (QuestionKind::Errors, possible_errors_text(tracks))
+        }
         Some(CdQuestion::AlreadyInLibrary { folder }) => (
             QuestionKind::Exists,
             format!(
@@ -3687,14 +3692,38 @@ mod tests {
         let mut v = cd_view(CdStage::Asking);
         v.question = Some(CdQuestion::PossibleErrors { tracks: vec![2] });
         applier.apply(&ui, Event::Cd(Box::new(v)));
+        assert!(ui.get_cd_question_text().contains("for track 2."));
         assert!(
             ui.get_cd_question_text()
-                .starts_with("Track 2 may have errors")
+                .contains("a pressing AccurateRip doesn't have"),
+            "{}",
+            ui.get_cd_question_text()
         );
-        click(&ui, "Rip them again");
+        click(&ui, "Read again carefully");
         assert_eq!(last(), Some(Command::Answer(CdAnswer::RipAgain)));
-        click(&ui, "Keep anyway");
+        click(&ui, "Keep as ripped");
         assert_eq!(last(), Some(Command::Answer(CdAnswer::KeepAnyway)));
+
+        // A waiting rip is removed only after the user says yes.
+        let mut v = cd_view(CdStage::Ready);
+        v.waiting = vec![sloppy_core_api::WaitingAlbum {
+            id: "rip-1".into(),
+            tracks: 16,
+            ripped: "yesterday".into(),
+            status: "Track 1 of this rip is damaged.".into(),
+            needs_you: false,
+        }];
+        applier.apply(&ui, Event::Cd(Box::new(v)));
+        // Tall enough for the waiting list to be on screen.
+        ui.window().set_size(slint::PhysicalSize::new(1100, 1400));
+        click(&ui, "Remove this rip");
+        assert_eq!(ui.get_cd_remove_asking(), "rip-1");
+        click(&ui, "Keep it");
+        assert_eq!(ui.get_cd_remove_asking(), "");
+        assert_ne!(last(), Some(Command::RemoveWaiting("rip-1".into())));
+        click(&ui, "Remove this rip");
+        click(&ui, "Remove rip");
+        assert_eq!(last(), Some(Command::RemoveWaiting("rip-1".into())));
 
         // Summary card.
         let mut v = cd_view(CdStage::Done);

@@ -153,7 +153,7 @@ fn cd_states() -> Vec<(&'static str, sloppy_core_api::CdView)> {
     }
     let mut asking = ripping.clone();
     asking.stage = CdStage::Asking;
-    asking.status = "Track 4 may have errors: the CD may be dirty or scratched.".into();
+    asking.status = "Track 4: AccurateRip has a different result. Choose below.".into();
     for t in &mut asking.tracks {
         if t.state != TrackState::NotInDatabase {
             t.state = TrackState::Verified;

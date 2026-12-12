@@ -467,6 +467,8 @@ export component CdPage inherits Rectangle {
     callback read-again();
     callback retry-waiting();
     callback open-waiting(string);
+    // Asks first (the app's dialog), then `AppWindow.cd-remove-waiting`.
+    callback remove-waiting(string);
 
     // "Change release" opens the picker (drawn by the window, over
     // everything); "None of these" the names form.
@@ -737,8 +739,12 @@ export component CdPage inherits Rectangle {
                             padding: Theme.space-m;
                             spacing: Theme.space-m;
                             Label { text: root.question-text; vertical-alignment: center; horizontal-stretch: 1; }
-                            Button { text: "Rip them again"; primary: true; clicked => { root.answer-again(); } }
-                            Button { text: "Keep anyway"; clicked => { root.answer-keep(); } }
+                            VerticalLayout {
+                                alignment: center;
+                                spacing: Theme.space-s;
+                                Button { text: "Read again carefully"; primary: true; clicked => { root.answer-again(); } }
+                                Button { text: "Keep as ripped"; clicked => { root.answer-keep(); } }
+                            }
                         }
                     }
                     if root.question == QuestionKind.exists: Card {
@@ -819,6 +825,11 @@ export component CdPage inherits Rectangle {
                                 if w.needs-you: Button {
                                     text: "Open";
                                     clicked => { root.open-waiting(w.id); }
+                                }
+                                Button {
+                                    text: "Remove";
+                                    accessible-label: "Remove this rip";
+                                    clicked => { root.remove-waiting(w.id); }
                                 }
                             }
                         }

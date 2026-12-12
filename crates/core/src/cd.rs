@@ -307,6 +307,9 @@ struct Session {
     drive: Option<String>,
     /// Set when this session is a waiting album.
     waiting_id: Option<String>,
+    /// The user asked for the tracks to be read again: the next rip uses
+    /// the most careful reading, whatever the setting.
+    most_careful: bool,
     disc: DiscInfo,
     selected: BTreeSet<u32>,
     lookup: Lookup,
@@ -376,6 +379,7 @@ impl Session {
             sid,
             drive,
             waiting_id: None,
+            most_careful: false,
             disc: DiscInfo::default(),
             selected: BTreeSet::new(),
             lookup: Lookup::Pending,
@@ -598,6 +602,9 @@ struct WaitingEntry {
     ripped: String,
     status: String,
     needs_you: bool,
+    /// Some ripped file is unusable: never tried again; the user rips the
+    /// CD again and removes this rip.
+    damaged: bool,
 }
 
 struct Cd<R, T: Transport, S> {
@@ -1070,6 +1077,7 @@ where
                 self.maybe_retry();
             }
             Command::OpenWaiting(id) => self.open_waiting(&id),
+            Command::RemoveWaiting(id) => self.remove_waiting(&id),
             Command::UseCdCover { session, cover } => match self.session_of(session) {
                 Some(key) => {
                     self.enter(&key);
@@ -1600,6 +1608,7 @@ where
                             .into();
                     return;
                 }
+                s.most_careful = true;
                 self.start_rip(bad, true);
                 return;
             }
@@ -1990,6 +1999,8 @@ where
             tracks,
             paranoia: if fast {
                 0
+            } else if std::mem::take(&mut s.most_careful) {
+                MOST_CAREFUL
             } else {
                 self.settings.ripping.paranoia
             },
@@ -2885,7 +2896,7 @@ where
         if !bad.is_empty() && !s.keep_errors {
             s.stage = CdStage::Asking;
             s.status = format!(
-                "{} may have errors: the CD may be dirty or scratched.",
+                "{}: AccurateRip has a different result. Choose below.",
                 tracks_text(&bad)
             );
             return;
@@ -3074,10 +3085,11 @@ where
             }
             Err(e) => {
                 tracing::error!(error = %e, "album could not be filed");
-                s.problem = Some(
+                let damaged = s.root.as_deref().and_then(damage_text);
+                s.problem = Some(damaged.unwrap_or_else(|| {
                     "The album could not be put in your music folder. The ripped files are kept safe and will be tried again."
-                        .into(),
-                );
+                        .into()
+                }));
                 self.park("Kept after a problem; it will be tried again.");
             }
         }
@@ -3102,13 +3114,15 @@ where
         ));
         s.ripped = None;
         s.waiting_id = None;
+        let damaged = damage_text(&root);
         self.waiting.insert(
             id,
             WaitingEntry {
                 ripped: ripped_text(&root),
+                status: damaged.clone().unwrap_or_else(|| why.into()),
                 dir: root,
-                status: why.into(),
                 needs_you: false,
+                damaged: damaged.is_some(),
             },
         );
     }
@@ -3152,16 +3166,33 @@ where
                 continue;
             }
             let id = e.file_name().to_string_lossy().into_owned();
+            let damaged = damage_text(&dir);
             self.waiting.insert(
                 id,
                 WaitingEntry {
                     ripped: ripped_text(&dir),
+                    status: damaged
+                        .clone()
+                        .unwrap_or_else(|| "Waiting for the internet to look up the album.".into()),
                     dir,
-                    status: "Waiting for the internet to look up the album.".into(),
                     needs_you: false,
+                    damaged: damaged.is_some(),
                 },
             );
         }
+    }
+
+    /// The user's answer: this rip goes (its staging folder is deleted).
+    fn remove_waiting(&mut self, id: &str) {
+        let key = waiting_key(id);
+        if self.sessions.remove(&key).is_some() && self.drive.as_deref() == Some(key.as_str()) {
+            self.drive = self.view.drives.first().map(|d| d.path.clone());
+        }
+        if let Some(entry) = self.waiting.remove(id) {
+            tracing::info!(id, "waiting rip removed by the user");
+            self.discard_dir(&entry.dir);
+        }
+        self.dirty = true;
     }
 
     fn open_waiting(&mut self, id: &str) {
@@ -3173,6 +3204,9 @@ where
         let Some(entry) = self.waiting.get(id) else {
             return;
         };
+        if entry.damaged {
+            return;
+        }
         let Some((disc, ripped, states)) = load_ripped(&entry.dir) else {
             return;
         };
@@ -3232,7 +3266,9 @@ where
         let jobs: Vec<(String, PathBuf)> = self
             .waiting
             .iter()
-            .filter(|(id, w)| !w.needs_you && !self.sessions.contains_key(&waiting_key(id)))
+            .filter(|(id, w)| {
+                !w.needs_you && !w.damaged && !self.sessions.contains_key(&waiting_key(id))
+            })
             .map(|(id, w)| (id.clone(), w.dir.clone()))
             .collect();
         if jobs.is_empty() {
@@ -3285,6 +3321,8 @@ where
                 if let Some(w) = self.waiting.get_mut(&id) {
                     w.status = status;
                     w.needs_you = needs_you;
+                    // Not tried again until removed (rip the CD again).
+                    w.damaged = damage_text(&w.dir).is_some();
                 }
             }
         }
@@ -3672,8 +3710,14 @@ async fn file_waiting<T: Transport>(
         status: status.into(),
         needs_you,
     };
+    if let Some(text) = damage_text(root) {
+        return still(&text, false);
+    }
     let Some((disc, ripped, _)) = load_ripped(root) else {
-        return still("The ripped files could not be read.", true);
+        return still(
+            "The ripped files could not be read. Rip the CD again, then remove this rip.",
+            false,
+        );
     };
     let mb = MusicBrainz::new(client.clone());
     let mut prefs = options::preferences(settings);
@@ -3779,6 +3823,28 @@ async fn file_plan<T: Transport>(
             still("The album could not be looked up yet.", false)
         }
     }
+}
+
+/// cyanrip's most careful reading (`-P 3`), for "Read again carefully".
+const MOST_CAREFUL: u8 = 3;
+
+/// Plain words for a waiting rip with an unusable track file (an older
+/// version could leave an empty one), or `None` when every file is fine.
+fn damage_text(root: &Path) -> Option<String> {
+    let files = pipeline::staged_tracks(&disc_dir_of(root)?).ok()?;
+    let bad: Vec<u32> = files
+        .iter()
+        .filter(|(_, f)| !is_flac(f))
+        .map(|(n, _)| *n)
+        .collect();
+    if bad.is_empty() {
+        return None;
+    }
+    Some(format!(
+        "{} of this rip {} damaged, so it can't be added to your music. Put the CD in and rip it again, then remove this rip.",
+        tracks_text(&bad),
+        if bad.len() == 1 { "is" } else { "are" }
+    ))
 }
 
 /// Track → EAC CRC of the first rip in a log (re-reads are appended after
