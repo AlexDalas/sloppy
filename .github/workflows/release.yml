@@ -110,6 +110,9 @@ jobs:
         run: |
           rm -rf target/packages target/portable
           cargo packager -p sloppy-app --release --formats nsis
+          # Named so the release page says which files are for Windows.
+          cd target/packages
+          for f in *_x64-setup.exe; do mv "$f" "${f/_x64-setup/_windows-x64-setup}"; done
       - name: Portable ZIP
         shell: pwsh
         run: |
@@ -119,7 +122,7 @@ jobs:
           New-Item -ItemType Directory -Force $dir | Out-Null
           Copy-Item target/release/sloppy-cd-organiser.exe $dir
           Copy-Item -Recurse target/bundle-extra/tools, target/bundle-extra/licences $dir
-          Compress-Archive -Path $dir -DestinationPath "target/packages/sloppy-cd-organiser_${version}_x64-portable.zip"
+          Compress-Archive -Path $dir -DestinationPath "target/packages/sloppy-cd-organiser_${version}_windows-x64-portable.zip"
       - uses: actions/upload-artifact@v7
         with:
           name: windows
@@ -147,7 +150,7 @@ jobs:
           gh release create "$GITHUB_REF_NAME" dist/* --draft \
             --repo "$GITHUB_REPOSITORY" \
             --title "Sloppy CD Organiser ${GITHUB_REF_NAME#v}" \
-            --notes "Windows: run the .exe installer (no administrator needed), or unpack the portable ZIP. Windows shows a SmartScreen warning because the installer is not signed: choose More info, then Run anyway.
+            --notes "Windows: run the .exe installer (no administrator needed), or unpack the portable ZIP (also Windows only). Windows shows a SmartScreen warning because the installer is not signed: choose More info, then Run anyway.
 
           Linux: install the .deb (Debian, Ubuntu), or make the AppImage executable and run it (any distro).
 

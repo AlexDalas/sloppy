@@ -118,7 +118,7 @@ fn main() -> anyhow::Result<()> {
     });
     let send = sloppy_core::SendDeps {
         uploader: rclone,
-        secrets: sloppy_sync::Keychain,
+        secrets: sloppy_sync::OrForNow::new(sloppy_sync::Keychain),
     };
     let (core, core_join) = sloppy_core::spawn(
         runtime.handle(),

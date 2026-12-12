@@ -13,6 +13,10 @@ pub const SERVICE: &str = "SloppyCDOrganiser";
 pub enum SecretError {
     #[error("the system keychain could not be used: {0}")]
     Unavailable(String),
+    /// [`OrForNow`]: the keychain refused it, so it is kept in memory for
+    /// this run only.
+    #[error("kept until the app closes; the system keychain could not be used: {0}")]
+    KeptForNow(String),
 }
 
 /// Where passwords are kept. The OS keychain in the app, memory in tests.
@@ -82,6 +86,54 @@ impl Secrets for MemorySecrets {
     }
 }
 
+/// The keychain, or memory for this run when the keychain cannot be used
+/// (say a locked keyring on a PC that logs in by itself). `set` then keeps
+/// the password in memory and answers [`SecretError::KeptForNow`], so the
+/// caller can say it will be asked for again.
+#[derive(Debug, Default)]
+pub struct OrForNow<K> {
+    keychain: K,
+    for_now: MemorySecrets,
+}
+
+impl<K: Secrets> OrForNow<K> {
+    pub fn new(keychain: K) -> Self {
+        Self {
+            keychain,
+            for_now: MemorySecrets::default(),
+        }
+    }
+}
+
+impl<K: Secrets> Secrets for OrForNow<K> {
+    fn get(&self, key: &str) -> Result<Option<Secret>, SecretError> {
+        match self.for_now.get(key)? {
+            Some(p) => Ok(Some(p)),
+            None => self.keychain.get(key),
+        }
+    }
+
+    fn set(&self, key: &str, secret: &Secret) -> Result<(), SecretError> {
+        match self.keychain.set(key, secret) {
+            Ok(()) => {
+                // The keychain has it now; the copy for this run goes.
+                self.for_now.delete(key)?;
+                Ok(())
+            }
+            Err(e) => {
+                tracing::warn!(error = %e, "keychain refused the password; kept for this run");
+                self.for_now.set(key, secret)?;
+                Err(SecretError::KeptForNow(e.to_string()))
+            }
+        }
+    }
+
+    fn delete(&self, key: &str) -> Result<(), SecretError> {
+        self.for_now.delete(key)?;
+        self.keychain.delete(key)
+    }
+}
+
 impl<T: Secrets> Secrets for std::sync::Arc<T> {
     fn get(&self, key: &str) -> Result<Option<Secret>, SecretError> {
         (**self).get(key)
@@ -93,5 +145,51 @@ impl<T: Secrets> Secrets for std::sync::Arc<T> {
 
     fn delete(&self, key: &str) -> Result<(), SecretError> {
         (**self).delete(key)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// A keychain that is locked: every call fails.
+    struct Locked;
+
+    impl Secrets for Locked {
+        fn get(&self, _: &str) -> Result<Option<Secret>, SecretError> {
+            Err(SecretError::Unavailable("locked".into()))
+        }
+        fn set(&self, _: &str, _: &Secret) -> Result<(), SecretError> {
+            Err(SecretError::Unavailable("locked".into()))
+        }
+        fn delete(&self, _: &str) -> Result<(), SecretError> {
+            Err(SecretError::Unavailable("locked".into()))
+        }
+    }
+
+    #[test]
+    fn a_locked_keychain_keeps_the_password_for_this_run() {
+        let s = OrForNow::new(Locked);
+        let r = s.set("k", &Secret::new("pw"));
+        assert!(matches!(r, Err(SecretError::KeptForNow(_))));
+        let got = s.get("k").ok().flatten().map(|p| p.expose().to_string());
+        assert_eq!(got.as_deref(), Some("pw"));
+        // Other keys still go to the keychain (and its error).
+        assert!(s.get("other").is_err());
+    }
+
+    #[test]
+    fn a_working_keychain_is_used() {
+        let s = OrForNow::new(MemorySecrets::default());
+        assert!(s.set("k", &Secret::new("pw")).is_ok());
+        let got = s
+            .keychain
+            .get("k")
+            .ok()
+            .flatten()
+            .map(|p| p.expose().to_string());
+        assert_eq!(got.as_deref(), Some("pw"));
+        assert!(s.delete("k").is_ok());
+        assert!(matches!(s.get("k"), Ok(None)));
     }
 }

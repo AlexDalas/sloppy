@@ -39,6 +39,11 @@ slint = { workspace = true, features = ["unstable-winit-030"] }
 # The window's scale changes between monitors, src/window_size.rs.
 windows-sys.workspace = true
 
+# Built on Windows (as the release workflow does) the .exe gets the app icon.
+[target.'cfg(windows)'.build-dependencies]
+winresource.workspace = true
+sloppy-core-api.workspace = true
+
 [dev-dependencies]
 tempfile.workspace = true
 image.workspace = true
@@ -78,7 +83,11 @@ resources = [
 [package.metadata.packager.nsis]
 installer-mode = "currentUser"
 
+# The AppImage is made from the .deb's files, so these apply to both.
 [package.metadata.packager.deb]
+section = "sound"
+desktop-template = "../../packaging/linux/sloppy-cd-organiser.desktop.hbs"
+files = { "../../packaging/linux/io.github.alexdalas.sloppy.metainfo.xml" = "usr/share/metainfo/io.github.alexdalas.sloppy.metainfo.xml", "../../packaging/linux/copyright" = "usr/share/doc/sloppy-cd-organiser/copyright" }
 depends = [
     "libasound2t64 | libasound2",
     "libfontconfig1",

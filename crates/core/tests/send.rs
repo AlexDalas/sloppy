@@ -452,7 +452,7 @@ async fn compare_then_send_with_progress_and_problems() {
     assert_eq!(v.status, "1 album to send");
     assert_eq!(
         v.detail,
-        "70 MB in 2 files (1 new) · 1 album already on the server"
+        "70 MB (2 files, 1 new) · 1 album already on the server"
     );
     assert_eq!(v.albums.len(), 1);
     assert_eq!(
@@ -482,7 +482,7 @@ async fn compare_then_send_with_progress_and_problems() {
     );
     let v = r.wait("sent", |v| v.stage == SendStage::Sent).await;
     assert_eq!(v.status, "Sent, but 1 file could not be sent");
-    assert_eq!(v.detail, "The rest (70 MB in 2 files) is on the server.");
+    assert_eq!(v.detail, "The rest (70 MB, 2 files) is on the server.");
     let a = &v.albums[0];
     assert_eq!((a.state, a.failed_files), (SendAlbumState::Failed, 1));
     assert_eq!(
@@ -546,7 +546,7 @@ async fn bringing_music_from_the_server_asks_first() {
     r.wait("fetching", |v| v.stage == SendStage::Fetching).await;
     let v = r.wait("done", |v| v.stage == SendStage::Sent).await;
     assert!(v.bringing, "the result is shown as bringing music");
-    assert_eq!(v.detail, "30 MB in 2 files, now in your music folder.");
+    assert_eq!(v.detail, "30 MB (2 files), now in your music folder.");
     let job = r.rclone.0.lock().unwrap().jobs.last().cloned().unwrap();
     assert_eq!(job.direction, sloppy_sync::Direction::Fetch);
     assert!(v.last_sent.is_none(), "bringing music is not a send");

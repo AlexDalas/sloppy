@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream data: lets software centres show the app's name, summary,
+     licence and links. The desktop entry and icon are named after the
+     binary (sloppy-cd-organiser), as is the window's app ID. -->
+<component type="desktop-application">
+  <id>io.github.alexdalas.sloppy</id>
+  <name>Sloppy CD Organiser</name>
+  <summary>Rip CDs to tagged FLAC and keep them in step with your music server</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="io.github.alexdalas">
+    <name>AlexDalas</name>
+  </developer>
+  <description>
+    <p>Copies CDs to FLAC with cyanrip, checks every track against
+    AccurateRip, and fills in the album details, cover and lyrics. Plays your
+    music, and keeps your music folder and a music server (SMB, SFTP or a
+    folder) the same with rclone. Both tools are included.</p>
+  </description>
+  <launchable type="desktop-id">sloppy-cd-organiser.desktop</launchable>
+  <icon type="stock">sloppy-cd-organiser</icon>
+  <url type="homepage">https://github.com/AlexDalas/sloppy</url>
+  <url type="bugtracker">https://github.com/AlexDalas/sloppy/issues</url>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-12"/>
+  </releases>
+</component>

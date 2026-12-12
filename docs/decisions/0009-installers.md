@@ -76,6 +76,21 @@ every option.
 Local results (Arch): .deb 73 MB, AppImage 68 MB, both with cyanrip and
 rclone running from inside the package.
 
+Fixed after the first fresh-install checks (12 Dec 2026: Windows 11 VM,
+Ubuntu 24.04 VM, Debian VM, Fedora laptop):
+- Windows needed the Visual C++ Redistributable (`VCRUNTIME140.dll`): the
+  C runtime is now linked in (`+crt-static` in `.cargo/config.toml`).
+- No icon on Windows: the `.exe` now carries `packaging/icons/icon.ico`
+  (`crates/app/build.rs`, `winresource`, MIT), and the window has an icon.
+- Linux showed a generic icon and "Unknown" for the window: the window's
+  app ID is now `sloppy-cd-organiser` (`sloppy_core_api::APP_ID`), the
+  desktop entry's name, and the entry has `StartupWMClass`.
+- The `.deb` now has AppStream data (licence, links) and a Debian
+  `copyright` file. Ubuntu's App Center may still say "unknown" for a
+  `.deb` opened from a file, as it does not read either from local files.
+- The Windows files are named `..._windows-x64-setup.exe` and
+  `..._windows-x64-portable.zip`.
+
 Workarounds, both in the workflow:
 - cargo-packager 0.11.8 saves its downloaded AppImage tools as
   `rwxrw-r--`; appimagetool refuses the AppRun copied from them. The

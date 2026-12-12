@@ -363,7 +363,7 @@ fn send_states() -> Vec<(&'static str, sloppy_core_api::SendView)> {
         server_text: "music@192.168.1.20 › Media/Music/Library".into(),
         has_password: true,
         status: "12 albums to send".into(),
-        detail: "4.5 GB in 182 files (10 new, 2 changed) · 412 albums already on the server".into(),
+        detail: "4.5 GB (182 files, 10 new, 2 changed) · 412 albums already on the server".into(),
         preview: Some(SendPreview {
             new_albums: 10,
             changed_albums: 2,
@@ -424,7 +424,7 @@ fn send_states() -> Vec<(&'static str, sloppy_core_api::SendView)> {
     let sent = SendView {
         stage: SendStage::Sent,
         status: "Sent, but 1 file could not be sent".into(),
-        detail: "The rest (4.5 GB in 181 files) is on the server.".into(),
+        detail: "The rest (4.5 GB, 181 files) is on the server.".into(),
         preview: None,
         problems: vec![
             "Ada Fern/Letters Unsent (2022)/cover.jpg: no permission to save it there".into(),
@@ -447,7 +447,7 @@ fn send_states() -> Vec<(&'static str, sloppy_core_api::SendView)> {
     };
     let sent_ok = SendView {
         status: "Sent 12 albums".into(),
-        detail: "4.5 GB in 182 files. Media servers pick new music up on their own.".into(),
+        detail: "4.5 GB (182 files). Media servers pick new music up on their own.".into(),
         problems: Vec::new(),
         albums: with(&|_, a| a.state = SendAlbumState::Copied),
         ..sent.clone()
@@ -501,7 +501,7 @@ fn send_states() -> Vec<(&'static str, sloppy_core_api::SendView)> {
     let fetch_offer = SendView {
         bringing: true,
         status: "12 albums to download".into(),
-        detail: "4.5 GB in 182 files that this computer does not have, or has differently.".into(),
+        detail: "4.5 GB (182 files) that this computer does not have, or has differently.".into(),
         preview: None,
         fetch_offer: Some(offer),
         ..ready.clone()
@@ -516,7 +516,7 @@ fn send_states() -> Vec<(&'static str, sloppy_core_api::SendView)> {
         bringing: true,
         stage: SendStage::Sent,
         status: "Downloaded 12 albums".into(),
-        detail: "4.5 GB in 182 files, now in your music folder.".into(),
+        detail: "4.5 GB (182 files), now in your music folder.".into(),
         progress: None,
         albums: with(&|_, a| a.state = SendAlbumState::Copied),
         ..fetching.clone()

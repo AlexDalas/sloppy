@@ -29,6 +29,8 @@ pub use slint::ComponentHandle;
 /// Build the main window with static content filled in.
 pub fn create_window(initial_theme: ApiThemeMode) -> Result<AppWindow, slint::PlatformError> {
     let ui = AppWindow::new()?;
+    // Before the window is shown: Wayland and X11 read it when it opens.
+    slint::set_xdg_app_id(sloppy_core_api::APP_ID)?;
     ui.set_app_name(APP_NAME.into());
     ui.set_app_version(APP_VERSION.into());
     ui.set_issues_url(ISSUES_URL.into());
@@ -624,7 +626,7 @@ fn trash_confirm_text(t: &sloppy_core_api::TrashView) -> String {
     )
 }
 
-/// "Last sent 3 days ago: 120 files, 3.4 GB".
+/// "Last sent 3 days ago: 3.4 GB (120 files)".
 fn last_sent_text(l: &LastSent, now: u64) -> String {
     let ago = now.saturating_sub(l.at_unix);
     let when = match ago {
@@ -636,9 +638,9 @@ fn last_sent_text(l: &LastSent, now: u64) -> String {
     let files = plural(l.files, "file");
     let size = file_size(l.bytes);
     if l.complete {
-        format!("Last sent {when}: {files}, {size}.")
+        format!("Last sent {when}: {size} ({files}).")
     } else {
-        format!("Last sent {when}: {files}, {size} (not finished).")
+        format!("Last sent {when}: {size} ({files}), not finished.")
     }
 }
 
@@ -1286,6 +1288,7 @@ pub fn track_state_text(s: TrackState) -> (String, TrackKind, f32) {
         TrackState::Verified => ("Verified".into(), TrackKind::Good, -1.0),
         TrackState::NotInDatabase => ("Ripped, not checked".into(), TrackKind::Plain, -1.0),
         TrackState::PossibleErrors => ("Possible errors".into(), TrackKind::Bad, -1.0),
+        TrackState::SameTwice => ("Same on both reads".into(), TrackKind::Plain, -1.0),
         TrackState::Ripped => ("Ripped".into(), TrackKind::Plain, -1.0),
         TrackState::Failed => ("Not ripped".into(), TrackKind::Bad, -1.0),
     }
@@ -2314,6 +2317,33 @@ mod tests {
     }
 
     #[test]
+    fn opening_the_ripping_settings_changes_nothing() {
+        let ui = window();
+        let sent = Rc::new(RefCell::new(Vec::new()));
+        let s = sent.clone();
+        let applier = wire(&ui, move |c| s.borrow_mut().push(c), |_| {});
+        let view = SettingsView {
+            paranoia: 3,
+            max_retries: 10,
+            ..SettingsView::default()
+        };
+        applier.apply(&ui, Event::Settings(Box::new(view.clone())));
+        ui.set_page(Page::Settings);
+        click(&ui, "Ripping");
+        i_slint_backend_testing::mock_elapsed_time(std::time::Duration::from_millis(100));
+        applier.apply(&ui, Event::Settings(Box::new(view)));
+        i_slint_backend_testing::mock_elapsed_time(std::time::Duration::from_millis(100));
+        assert_eq!(ui.get_settings().paranoia_index, 0);
+        let changed: Vec<Command> = sent
+            .borrow()
+            .iter()
+            .filter(|c| matches!(c, Command::SetSetting(Setting::Paranoia(_))))
+            .cloned()
+            .collect();
+        assert!(changed.is_empty(), "{changed:?}");
+    }
+
+    #[test]
     fn welcome_on_first_start_and_the_new_settings() {
         let ui = window();
         let ran = Rc::new(RefCell::new(Vec::new()));
@@ -3156,7 +3186,7 @@ mod tests {
         };
         assert_eq!(
             last_sent_text(&l, 1_000_000 + 3 * 86_400 + 5),
-            "Last sent 3 days ago: 120 files, 3.4 GB."
+            "Last sent 3 days ago: 3.4 GB (120 files)."
         );
         let l = LastSent {
             complete: false,
@@ -3165,7 +3195,7 @@ mod tests {
         };
         assert_eq!(
             last_sent_text(&l, 1_000_030),
-            "Last sent just now: 1 file, 3.4 GB (not finished)."
+            "Last sent just now: 3.4 GB (1 file), not finished."
         );
     }
 

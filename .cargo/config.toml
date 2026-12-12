@@ -1,3 +1,8 @@
 [alias]
 # Build and start the app with the quick development profile.
 fast = "run --profile fast-dev -p sloppy-app"
+
+# Windows: the C runtime goes inside the .exe, so it starts on a PC without
+# the Visual C++ Redistributable (VCRUNTIME140.dll).
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

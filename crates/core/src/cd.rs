@@ -2671,13 +2671,40 @@ where
                 self.discard_dir(&new_dir);
                 return;
             };
-            // Put the new reads in place of the old ones (staging only).
+            // The first read's checksums: a track AccurateRip disagrees
+            // with that reads exactly the same again is most likely a
+            // pressing it does not have, not a bad read.
+            let first: BTreeMap<u32, u32> = ripped
+                .log
+                .as_ref()
+                .and_then(|l| std::fs::read_to_string(l).ok())
+                .map(|text| first_crcs(&text))
+                .unwrap_or_default();
+            let again_crcs: BTreeMap<u32, u32> = outcome
+                .log
+                .disc
+                .tracks
+                .iter()
+                .filter_map(|t| Some((t.number, t.eac_crc?)))
+                .collect();
+            // Put the new reads in place of the old ones (staging only). A
+            // read that left no usable file keeps the first one.
             for (n, new) in &outcome.files {
+                if !is_flac(new) {
+                    tracing::warn!(track = n, file = %new.display(), "careful read left no usable file; keeping the first read");
+                    s.states.insert(*n, TrackState::PossibleErrors);
+                    continue;
+                }
                 if let Some((_, old)) = ripped.files.iter().find(|(m, _)| m == n)
                     && std::fs::rename(new, old).is_ok()
                 {
-                    s.states
-                        .insert(*n, verdicts.get(n).copied().unwrap_or(TrackState::Ripped));
+                    let mut state = verdicts.get(n).copied().unwrap_or(TrackState::Ripped);
+                    if state == TrackState::PossibleErrors
+                        && first.get(n).is_some_and(|c| again_crcs.get(n) == Some(c))
+                    {
+                        state = TrackState::SameTwice;
+                    }
+                    s.states.insert(*n, state);
                 }
             }
             if let (Some(log), Ok(text)) = (&ripped.log, std::fs::read(&outcome.log_file)) {
@@ -3015,6 +3042,16 @@ where
                     "{n} {} ripped, {verified} verified, lyrics for {lyrics}.",
                     if n == 1 { "track" } else { "tracks" }
                 );
+                let same_twice = s
+                    .states
+                    .values()
+                    .filter(|t| **t == TrackState::SameTwice)
+                    .count();
+                if same_twice > 0 {
+                    text.push_str(&format!(
+                        " {same_twice} read the same twice but differ from AccurateRip: your CD is most likely a pressing it doesn't know."
+                    ));
+                }
                 if !f.cover {
                     text.push_str(" No cover was found.");
                 }
@@ -3742,6 +3779,33 @@ async fn file_plan<T: Transport>(
             still("The album could not be looked up yet.", false)
         }
     }
+}
+
+/// Track → EAC CRC of the first rip in a log (re-reads are appended after
+/// it, and their own checksums come from their own log).
+fn first_crcs(log_text: &str) -> BTreeMap<u32, u32> {
+    let first = log_text
+        .match_indices("\ncyanrip ")
+        .map(|(i, _)| i)
+        .next()
+        .map_or(log_text, |end| &log_text[..end]);
+    sloppy_rip::parse::parse_report(first)
+        .disc
+        .tracks
+        .iter()
+        .filter_map(|t| Some((t.number, t.eac_crc?)))
+        .collect()
+}
+
+/// Whether `path` starts like a FLAC file (a read that failed can leave an
+/// empty one behind).
+fn is_flac(path: &Path) -> bool {
+    use std::io::Read;
+    let mut magic = [0u8; 4];
+    std::fs::File::open(path)
+        .and_then(|mut f| f.read_exact(&mut magic))
+        .is_ok()
+        && &magic == b"fLaC"
 }
 
 /// Releases already in the music folder (from the library index; none if

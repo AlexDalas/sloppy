@@ -1032,6 +1032,34 @@ async fn fast_read_then_careful_reread_of_unconfirmed_tracks() {
     assert!(r.drives.ejected.lock().unwrap().is_empty());
 }
 
+/// A track AccurateRip disagrees with on both reads: the same audio twice
+/// is most likely a pressing it does not have, so the app does not ask;
+/// different audio still asks.
+#[tokio::test(flavor = "multi_thread")]
+async fn a_track_read_the_same_twice_is_not_called_an_error() {
+    let dir = tempfile::tempdir().unwrap();
+    let ripper = FakeRipper::mcr();
+    {
+        let mut s = ripper.state.lock().unwrap();
+        s.verdicts
+            .extend([(3, Verification::NotMatched), (7, Verification::NotMatched)]);
+        s.crc_changes.push(7);
+    }
+    let settings = sloppy_settings::Settings::default();
+    assert!(settings.ripping.fast_first);
+    let mut r = start(dir.path(), Net::mcr(), ripper, Some(settings));
+    r.wait_cd("the album", |v| {
+        v.stage == CdStage::Ready && v.chosen_release.is_some()
+    })
+    .await;
+    r.core.send(Command::RipCd);
+    let v = r.wait_cd("asked", |v| v.stage == CdStage::Asking).await;
+    let state = |n: u32| v.tracks.iter().find(|t| t.number == n).map(|t| t.state);
+    assert_eq!(state(3), Some(TrackState::SameTwice));
+    assert_eq!(state(7), Some(TrackState::PossibleErrors));
+    assert_eq!(state(1), Some(TrackState::Verified));
+}
+
 /// A fast read AccurateRip confirms in full: one rip, then the app ejects.
 #[tokio::test(flavor = "multi_thread")]
 async fn confirmed_fast_read_is_ejected_by_the_app() {

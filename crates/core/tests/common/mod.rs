@@ -239,6 +239,11 @@ pub struct RipperState {
     pub rips: Vec<Vec<u32>>,
     /// Verdicts of the first rip that differ from the log's.
     pub first_verdicts: BTreeMap<u32, Verification>,
+    /// Verdicts of every rip that differ from the log's (after
+    /// `first_verdicts` for the first).
+    pub verdicts: BTreeMap<u32, Verification>,
+    /// Tracks whose audio (EAC CRC) differs on every read after the first.
+    pub crc_changes: Vec<u32>,
     /// Rips wait here until stopped.
     pub hold: bool,
     /// The drive model the disc reports (default: the real BP60NB10).
@@ -396,11 +401,18 @@ impl Ripper for FakeRipper {
         std::fs::write(&log_file, &self.log_text).unwrap();
         let mut log = sloppy_rip::parse::parse_report(&self.log_text);
         log.disc.disc_id = disc.disc_id.clone();
-        if first {
+        {
             let s = self.state.lock().unwrap();
             for t in &mut log.disc.tracks {
-                if let Some(v) = s.first_verdicts.get(&t.number) {
+                if let Some(v) = s.verdicts.get(&t.number) {
                     t.verification = *v;
+                }
+                if first {
+                    if let Some(v) = s.first_verdicts.get(&t.number) {
+                        t.verification = *v;
+                    }
+                } else if s.crc_changes.contains(&t.number) {
+                    t.eac_crc = t.eac_crc.map(|c| c ^ 1);
                 }
             }
         }

@@ -22,8 +22,8 @@ use sloppy_core_api::{
 };
 use sloppy_settings::{Server, Settings};
 use sloppy_sync::{
-    Change, Direction, Job, Preview, Remote, STAMP_FILE, Secret, Secrets, SftpAuth, SftpTarget,
-    SmbTarget, Stats, SyncError, TRASH_DIR, Target, Uploader, music_filters,
+    Change, Direction, Job, Preview, Remote, STAMP_FILE, Secret, SecretError, Secrets, SftpAuth,
+    SftpTarget, SmbTarget, Stats, SyncError, TRASH_DIR, Target, Uploader, music_filters,
 };
 use sloppy_tools::CancellationToken;
 use tokio::sync::mpsc;
@@ -82,6 +82,8 @@ struct Tested {
     form: ServerForm,
     /// `SHA256:...` of an SFTP server pinned now.
     fingerprint: String,
+    /// The keychain refused the password: it is kept until the app closes.
+    kept_for_now: bool,
 }
 
 /// The last send, kept between runs in the app's data folder.
@@ -439,6 +441,13 @@ impl<U: Uploader, K: Secrets> SendTask<U, K> {
                                 self.view.server_text, t.fingerprint
                             )
                         };
+                        if t.kept_for_now {
+                            self.view.notice.push_str(
+                                " The password could not be saved in this computer's \
+                                 password store (keychain), so the app will ask for it \
+                                 again after it is closed.",
+                            );
+                        }
                         // What happens next: the comparison starts at once.
                         self.start_preview();
                     }
@@ -476,7 +485,7 @@ impl<U: Uploader, K: Secrets> SendTask<U, K> {
                             };
                             self.view.detail = if summary.files > 0 {
                                 format!(
-                                    "{} in {} that this computer does not have, or has \
+                                    "{} ({}) that this computer does not have, or has \
                                      differently.",
                                     bytes_text(summary.bytes),
                                     count(summary.files, "file"),
@@ -600,7 +609,7 @@ impl<U: Uploader, K: Secrets> SendTask<U, K> {
                         };
                         self.view.detail = if files > 0 {
                             format!(
-                                "{} in {}, now in your music folder.",
+                                "{} ({}), now in your music folder.",
                                 bytes_text(got.bytes),
                                 count(files as usize, "file")
                             )
@@ -642,7 +651,7 @@ impl<U: Uploader, K: Secrets> SendTask<U, K> {
                                     count(sent.failed.len(), "file")
                                 ),
                                 format!(
-                                    "The rest ({} in {}) is on the server.",
+                                    "The rest ({}, {}) is on the server.",
                                     bytes_text(sent.bytes),
                                     count(files as usize, "file"),
                                 ),
@@ -661,7 +670,7 @@ impl<U: Uploader, K: Secrets> SendTask<U, K> {
                             (
                                 format!("Sent {}", count(albums, "album")),
                                 format!(
-                                    "{} in {}. Media servers pick new music up on their own.",
+                                    "{} ({}). Media servers pick new music up on their own.",
                                     bytes_text(sent.bytes),
                                     count(files as usize, "file")
                                 ),
@@ -1310,11 +1319,20 @@ async fn test_server<U: Uploader, K: Secrets>(
         .check(&remote, cancel)
         .await
         .map_err(|e| words(&e, Some(&target)))?;
+    let mut kept_for_now = false;
     if let (Some(p), Some(k)) = (password.filter(|_| typed.is_some()), key.clone()) {
         let d = Arc::clone(deps);
-        let saved = tokio::task::spawn_blocking(move || d.secrets.set(&k, &p)).await;
-        if !matches!(saved, Ok(Ok(()))) {
-            return Err(KEYCHAIN.into());
+        match tokio::task::spawn_blocking(move || d.secrets.set(&k, &p)).await {
+            Ok(Ok(())) => {}
+            Ok(Err(SecretError::KeptForNow(_))) => kept_for_now = true,
+            Ok(Err(e)) => {
+                tracing::warn!(error = %e, "keychain");
+                return Err(KEYCHAIN.into());
+            }
+            Err(e) => {
+                tracing::warn!(error = %e, "keychain");
+                return Err(KEYCHAIN.into());
+            }
         }
     }
     // A password no longer used (another user or server) is removed.
@@ -1326,6 +1344,7 @@ async fn test_server<U: Uploader, K: Secrets>(
         target,
         form,
         fingerprint,
+        kept_for_now,
     })
 }
 
@@ -1676,7 +1695,7 @@ fn preview_words(p: &SendPreview) -> (String, String) {
         kinds.push(format!("{} changed", p.changed_albums));
     }
     let mut detail = format!(
-        "{} in {} ({})",
+        "{} ({}, {})",
         bytes_text(p.bytes),
         count(p.files, "file"),
         kinds.join(", ")
@@ -1780,7 +1799,7 @@ mod tests {
             preview_words(&s),
             (
                 "2 albums to send".to_string(),
-                "50 MB in 3 files (1 new, 1 changed) · 1 album already on the server".to_string()
+                "50 MB (3 files, 1 new, 1 changed) · 1 album already on the server".to_string()
             )
         );
         assert_eq!(

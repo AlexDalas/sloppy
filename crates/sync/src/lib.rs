@@ -23,5 +23,5 @@ pub use rclone::{
 };
 #[cfg(feature = "keychain")]
 pub use secrets::Keychain;
-pub use secrets::{MemorySecrets, SecretError, Secrets};
+pub use secrets::{MemorySecrets, OrForNow, SecretError, Secrets};
 pub use target::{Remote, Secret, SftpAuth, SftpTarget, SmbTarget, Target};

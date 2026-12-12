@@ -719,6 +719,9 @@ component Welcome inherits Dialog {
 }
 
 export component AppWindow inherits Window {
+    // Title bar and taskbar icon (Windows, X11); Wayland desktops take it
+    // from the app ID instead.
+    icon: @image-url("../../../packaging/icons/128x128.png");
     in property <string> app-name;
     in property <string> app-version;
     in-out property <Page> page: Page.library;

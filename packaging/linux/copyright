@@ -1,0 +1,14 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Sloppy CD Organiser
+Source: https://github.com/AlexDalas/sloppy
+
+Files: *
+Copyright: AlexDalas and contributors
+License: GPL-3.0-or-later
+ On Debian systems the full text is in /usr/share/common-licenses/GPL-3.
+
+Files: usr/lib/sloppy-cd-organiser/tools/*
+Copyright: the cyanrip, FFmpeg and rclone authors
+License: LGPL-2.1-or-later and MIT
+ See /usr/lib/sloppy-cd-organiser/licences/ for these tools, the libraries
+ bundled with cyanrip, and the Rust libraries in the app.

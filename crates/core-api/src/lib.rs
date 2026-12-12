@@ -13,6 +13,10 @@ pub const APP_NAME: &str = "Sloppy CD Organiser";
 pub const APP_DIR_NAME_WINDOWS: &str = "SloppyCDOrganiser";
 /// Folder name for settings and data on Linux (`~/.config/<this>`).
 pub const APP_DIR_NAME_UNIX: &str = "sloppy-cd-organiser";
+/// The Linux desktop ID: the window's Wayland app ID and X11 class, matching
+/// the installed `sloppy-cd-organiser.desktop` and icon names (the binary
+/// name), so the desktop shows the app's name and icon.
+pub const APP_ID: &str = "sloppy-cd-organiser";
 /// App version, from Cargo.
 pub const APP_VERSION: &str = env!("CARGO_PKG_VERSION");
 /// Product token in the HTTP User-Agent (`<this>/<version> ( <contact> )`).
@@ -991,6 +995,9 @@ pub enum TrackState {
     /// Ripped, but AccurateRip has nothing to compare with.
     NotInDatabase,
     PossibleErrors,
+    /// AccurateRip disagrees, but a careful second read gave exactly the
+    /// same audio: most likely a pressing AccurateRip does not have.
+    SameTwice,
     /// Ripped; no check result (AccurateRip unreachable or off).
     Ripped,
     Failed,
