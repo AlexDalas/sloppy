@@ -26,16 +26,23 @@ shows that too.
    how it went:
    - **Verified**: AccurateRip has the same copy from other people, so the
      copy is perfect.
-   - **Ripped, not checked**: AccurateRip does not know this CD, so nothing
-     could compare it.
-   - **Same on both reads**: the copy does not match AccurateRip, but the app
-     read it a second time and got exactly the same. Your CD is most likely a
-     pressing AccurateRip doesn't have; the track is fine.
+   - **Verified (other pressing)**: AccurateRip didn't match it straight
+     away, but the same copy is there for another pressing of the CD (made
+     at a different factory or time), or in the CUETools database, a second
+     list of other people's rips. The copy is perfect.
+   - **Ripped, not checked**: neither list knows this CD, so nothing could
+     compare it.
+   - **Same on both reads**: the copy matches no one else's, but the app read
+     it a second time, carefully, found no read errors and got exactly the
+     same. When no track of the CD matches, your CD is most likely a pressing
+     nobody has added yet, and the track is fine.
    - **Possible errors**: the copy does not match, and reading it again gave
-     something different. The app asks what to do:
+     something different or found read errors. A track that read the same
+     twice is asked about too when the CD's other tracks did match, as a
+     scratch can read the same wrong way twice. The app asks what to do:
      - **Read again carefully**: wipe the CD from the middle outwards first.
        This always uses the most careful reading, whatever Settings says. If
-       the track then reads the same twice, it is fine.
+       the track then reads the same twice, it is most likely fine.
      - **Keep as ripped**: the album is added now. If the CD was dirty or
        scratched, the track may have a click or a short gap.
 4. When the rip is done, the album is filed in your music folder with its

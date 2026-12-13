@@ -9,6 +9,7 @@ mod music;
 pub mod options;
 pub mod picard_diff;
 pub mod pipeline;
+pub mod second_opinion;
 pub mod send;
 mod update;
 

@@ -170,6 +170,127 @@ fn search_inner(
     Some(hits)
 }
 
+/// Samples AccurateRip leaves out at the start of the first track and at
+/// the end of the last (`5 * 588 - 1` and `5 * 588`).
+const SKIP_FIRST: usize = 5 * SECTOR_SAMPLES - 1;
+const SKIP_LAST: usize = 5 * SECTOR_SAMPLES;
+
+/// The shift of the pressing a rip is: the one most middle tracks matched
+/// at (one pressing is one shift for the whole disc), given each middle
+/// track's [`search`] hits. Ties: more confidence, then closest to zero.
+pub fn best_shift(hits: &[Vec<Hit>]) -> Option<i32> {
+    let mut tally: std::collections::BTreeMap<i32, (usize, u32)> = Default::default();
+    for track in hits {
+        for h in track {
+            let t = tally.entry(h.offset).or_default();
+            t.0 += 1;
+            t.1 += h.confidence;
+        }
+    }
+    tally
+        .into_iter()
+        .max_by_key(|(o, (tracks, conf))| (*tracks, *conf, std::cmp::Reverse(o.unsigned_abs())))
+        .map(|(o, _)| o)
+}
+
+/// The first or last track checked at one shift, with AccurateRip's
+/// skips (`5 * 588 - 1` samples at the start of the first track, `5 * 588`
+/// at the end of the last). `audio` holds the track from `start`, `len`
+/// samples, with up to [`SEARCH_RANGE`] samples of its neighbour.
+pub fn edge_track_hit(
+    entries: &[Entry],
+    audio: &[u32],
+    start: usize,
+    len: usize,
+    shift: i32,
+    first: bool,
+) -> Option<Hit> {
+    let (head, tail) = if first {
+        (SKIP_FIRST, 0)
+    } else {
+        (0, SKIP_LAST)
+    };
+    let (v1, v2) = shifted_checksums(audio, start, len, shift, head, tail);
+    let confidence: u32 = entries
+        .iter()
+        .filter(|e| e.checksum == v1 || e.checksum == v2)
+        .map(|e| u32::from(e.confidence))
+        .sum();
+    (confidence > 0).then_some(Hit {
+        offset: shift,
+        confidence,
+    })
+}
+
+/// A whole rip checked against every pressing in an AccurateRip record,
+/// not only the one its drive offset lines up with: [`best_shift`] of the
+/// middle tracks, then every track at that shift. `audio` is the whole
+/// disc, `starts` each track's first sample, `entries[i]` the record's
+/// entries for track `i + 1`. `None` for a track that does not match (all
+/// of them when no shift matches or the disc has fewer than three tracks).
+pub fn pressing_check(entries: &[Vec<Entry>], audio: &[u32], starts: &[usize]) -> Vec<Option<Hit>> {
+    let n = starts.len();
+    if n < 3 || entries.len() != n {
+        return vec![None; n];
+    }
+    let end = |i: usize| starts.get(i + 1).copied().unwrap_or(audio.len());
+    let middle: Vec<Vec<Hit>> = (1..n - 1)
+        .map(|i| {
+            search(
+                &entries[i],
+                audio,
+                starts[i],
+                end(i) - starts[i],
+                SEARCH_RANGE,
+            )
+        })
+        .collect();
+    let Some(shift) = best_shift(&middle) else {
+        return vec![None; n];
+    };
+    (0..n)
+        .map(|i| {
+            let len = end(i) - starts[i];
+            if i == 0 || i + 1 == n {
+                edge_track_hit(&entries[i], audio, starts[i], len, shift, i == 0)
+            } else {
+                middle[i - 1].iter().find(|h| h.offset == shift).copied()
+            }
+        })
+        .collect()
+}
+
+/// v1 and v2 of the `len` samples from `start + shift`, leaving out `head`
+/// samples at the start and `tail` at the end (positions still count from
+/// the track's start). Samples outside `audio` count as silence: they only
+/// fall in the parts left out.
+fn shifted_checksums(
+    audio: &[u32],
+    start: usize,
+    len: usize,
+    shift: i32,
+    head: usize,
+    tail: usize,
+) -> (u32, u32) {
+    let mut v1: u32 = 0;
+    let mut v2: u32 = 0;
+    let base = i64::try_from(start).unwrap_or(i64::MAX) + i64::from(shift);
+    for k in head..len.saturating_sub(tail) {
+        let at = base + i64::try_from(k).unwrap_or(i64::MAX);
+        let x = usize::try_from(at)
+            .ok()
+            .and_then(|i| audio.get(i))
+            .copied()
+            .unwrap_or(0);
+        let p = u64::from(x) * (k as u64 + 1);
+        let lo = (p & 0xffff_ffff) as u32;
+        let hi = (p >> 32) as u32;
+        v1 = v1.wrapping_add(lo);
+        v2 = v2.wrapping_add(lo).wrapping_add(hi);
+    }
+    (v1, v2)
+}
+
 /// The offsets every one of `discs` matched at (each disc: the offsets its
 /// tracks matched at), closest to zero first.
 pub fn agreed(discs: &[Vec<i32>]) -> Vec<i32> {
@@ -217,6 +338,56 @@ mod tests {
             assert_eq!(*c, naive_v1(&a[100 + k..1100 + k]), "window {k}");
         }
         assert!(sliding_v1(&a, 4000, 1000, 2).is_none());
+    }
+
+    /// A disc of four tracks whose pressing in the record starts 700
+    /// samples later than our rip: every track matches at that shift, the
+    /// first and last with AccurateRip's skips.
+    #[test]
+    fn another_pressing_is_found_for_every_track() {
+        let a = audio(60_000);
+        let starts = [0, 15_000, 30_000, 45_000];
+        let shift = 700i32;
+        let entry = |i: usize| {
+            let len = starts.get(i + 1).copied().unwrap_or(a.len()) - starts[i];
+            let head = if i == 0 { SKIP_FIRST } else { 0 };
+            let tail = if i == 3 { SKIP_LAST } else { 0 };
+            let (v1, _) = shifted_checksums(&a, starts[i], len, shift, head, tail);
+            vec![Entry {
+                confidence: 20,
+                checksum: v1,
+                checksum_450: 0,
+            }]
+        };
+        let entries: Vec<Vec<Entry>> = (0..4).map(entry).collect();
+        let got = pressing_check(&entries, &a, &starts);
+        assert!(
+            got.iter().all(|h| *h
+                == Some(Hit {
+                    offset: 700,
+                    confidence: 20
+                })),
+            "{got:?}"
+        );
+        // The middle-track sums agree with the plain ones.
+        let (v1, _) = shifted_checksums(&a, 15_000, 15_000, 0, 0, 0);
+        assert_eq!(v1, naive_v1(&a[15_000..30_000]));
+
+        // Nothing matches: nothing is claimed.
+        let other: Vec<Vec<Entry>> = (0..4)
+            .map(|_| {
+                vec![Entry {
+                    confidence: 5,
+                    checksum: 1,
+                    checksum_450: 0,
+                }]
+            })
+            .collect();
+        assert!(
+            pressing_check(&other, &a, &starts)
+                .iter()
+                .all(Option::is_none)
+        );
     }
 
     #[test]

@@ -244,6 +244,9 @@ pub struct RipperState {
     pub verdicts: BTreeMap<u32, Verification>,
     /// Tracks whose audio (EAC CRC) differs on every read after the first.
     pub crc_changes: Vec<u32>,
+    /// Tracks cyanrip reports read errors for on every read after the
+    /// first.
+    pub reread_errors: Vec<u32>,
     /// Rips wait here until stopped.
     pub hold: bool,
     /// The drive model the disc reports (default: the real BP60NB10).
@@ -331,12 +334,12 @@ impl Ripper for FakeRipper {
         } else {
             req.tracks.clone()
         };
-        let (first, hold) = {
+        let (first, hold, reread_errors) = {
             let mut s = self.state.lock().unwrap();
             s.rips.push(req.tracks.clone());
             s.offsets.push(req.offset);
             s.modes.push((req.paranoia, req.eject_when_done));
-            (s.rips.len() == 1, s.hold)
+            (s.rips.len() == 1, s.hold, s.reread_errors.clone())
         };
         let dir = req.staging_dir.join("disc");
         std::fs::create_dir_all(&dir).unwrap();
@@ -374,7 +377,11 @@ impl Ripper for FakeRipper {
                 track: *t,
                 percent: 50.0,
                 eta_secs: None,
-                errors: 0,
+                errors: if !first && reread_errors.contains(t) {
+                    2
+                } else {
+                    0
+                },
             });
             // Long enough for the screen to show progress.
             tokio::time::sleep(Duration::from_millis(40)).await;

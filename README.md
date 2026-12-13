@@ -9,8 +9,9 @@ or a plain folder). For Windows and Linux.
 ## What it does
 
 - **Rips CDs** with [cyanrip](https://github.com/cyanreg/cyanrip), checks every
-  track against [AccurateRip](http://www.accuraterip.com/), and reads tracks
-  again carefully when they don't match. Several drives can rip at once.
+  track against [AccurateRip](http://www.accuraterip.com/) and the
+  [CUETools database](http://db.cuetools.net/), and reads tracks again
+  carefully when they don't match. Several drives can rip at once.
 - **Tags like Picard**: album details from MusicBrainz, covers from Apple Music
   and the Cover Art Archive, lyrics (synced where possible) from LRCLIB, and
   ReplayGain.
@@ -69,4 +70,4 @@ Built with [Slint](https://slint.dev). Bundled tools: cyanrip (LGPL-2.1) and
 rclone (MIT), run as separate programs. Album data from
 [MusicBrainz](https://musicbrainz.org), lyrics from [LRCLIB](https://lrclib.net),
 covers from the [Cover Art Archive](https://coverartarchive.org) and Apple Music,
-and rip checks from AccurateRip.
+and rip checks from AccurateRip and the CUETools database.

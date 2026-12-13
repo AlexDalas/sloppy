@@ -103,6 +103,40 @@ Plain HTTP (no HTTPS), through the shared client at 1 request per second.
   AccurateRip has (`sloppy_rip::offset_search`, decision 0006, update of
   11 Dec 2026). `cyanrip -f` is no longer used by the app.
 
+## CUETools database (CTDB) (researched and checked live 13 Dec 2026, decision 0010)
+
+A second list of other people's rips, with more pressings than AccurateRip.
+Used only for tracks AccurateRip did not confirm (`sloppy_core::second_opinion`;
+pure code in `sloppy_rip::ctdb`). Sources: the CUETools client
+(`CUETools.CTDB/CUEToolsDB.cs`, `CUETools.AccurateRip/AccurateRip.cs`,
+`CUETools.AccurateRip/CDRepair.cs`, LGPL) and live answers.
+
+- `GET http://db.cuetools.net/lookup2.php?version=3&ctdb=1&fuzzy=1&metadata=none&toc={toc}`
+  through the shared client. `toc`: each track's start LSN and the lead-out
+  LSN, without the 150-sector lead-in, joined with `:`
+  (e.g. `0:15212:25625:...:178695`). No account, key or rate limit is
+  documented; one lookup per CD.
+- Answer: XML `<ctdb>` with one `<entry confidence="" crc32="" hasparity=""
+  id="" npar="" stride="5880" syndrome="" toc="" trackcrcs="hex hex ...">`
+  per submission group. Entries whose `toc` differs (fuzzy matches) or whose
+  track count differs are skipped. Unknown disc: no entries.
+- Track CRC: standard CRC-32 (zlib) of the track's samples as 16-bit
+  little-endian stereo bytes. The first 5880 samples of the disc are left
+  out of track 1; 5880 samples plus (disc length mod 5880) are left out of
+  the last track (`CDRepair.laststride`).
+- Each pressing has its own alignment, unrelated to AccurateRip's: rips are
+  matched at every shift within ±2939 samples (5 sectors less one), with a
+  rolling CRC (zlib's `crc32_combine` method). A rip of My Chemical
+  Romance's *Three Cheers* matched the 3,862-rip entry at −511 samples.
+- Licence: the database contents are public domain; the client and server
+  code is LGPL (we use neither, only the HTTP answer).
+
+The same step also checks the AccurateRip record at other shifts
+(`sloppy_rip::offset_search::pressing_check`): the shift most middle
+tracks match at (one pressing is one shift for the whole disc), then every
+track at that shift, the first track without its first 2939 samples and
+the last without its last 2940 (as AccurateRip; checked on a real rip).
+
 ## MusicBrainz WS/2 (researched 7 Dec 2026, for M2)
 
 The documentation pages on musicbrainz.org currently serve a browser check to

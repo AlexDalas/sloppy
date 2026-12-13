@@ -294,7 +294,10 @@ async fn possible_errors_can_be_ripped_again() {
     let v = r.wait_cd("the question", |v| v.question.is_some()).await;
     assert_eq!(
         v.question,
-        Some(CdQuestion::PossibleErrors { tracks: vec![2] })
+        Some(CdQuestion::PossibleErrors {
+            tracks: vec![2],
+            same_twice: Vec::new()
+        })
     );
     assert_eq!(v.tracks[1].state, TrackState::PossibleErrors);
     r.core.send(Command::Answer(CdAnswer::RipAgain));
@@ -1111,6 +1114,112 @@ async fn a_track_read_the_same_twice_is_not_called_an_error() {
     assert_eq!(state(3), Some(TrackState::SameTwice));
     assert_eq!(state(7), Some(TrackState::PossibleErrors));
     assert_eq!(state(1), Some(TrackState::Verified));
+    // The other tracks matched AccurateRip, so the pressing is known:
+    // track 3 is asked about too, saying it read the same twice.
+    assert_eq!(
+        v.question,
+        Some(CdQuestion::PossibleErrors {
+            tracks: vec![3, 7],
+            same_twice: vec![3],
+        })
+    );
+}
+
+/// No track matches AccurateRip (a pressing it doesn't have) and every
+/// track reads the same twice without errors: nothing to ask, the album
+/// is added. A track with read errors is still asked about. The careful
+/// read checks the audio (paranoia at least 1) even when the setting is 0.
+#[tokio::test(flavor = "multi_thread")]
+async fn an_unknown_pressing_read_the_same_twice_is_not_asked_about() {
+    let dir = tempfile::tempdir().unwrap();
+    let ripper = FakeRipper::mcr();
+    {
+        let mut s = ripper.state.lock().unwrap();
+        s.verdicts
+            .extend((1..=13).map(|n| (n, Verification::NotMatched)));
+        s.reread_errors.push(5);
+    }
+    let mut settings = sloppy_settings::Settings::default();
+    settings.ripping.paranoia = 0;
+    let mut r = start(dir.path(), Net::mcr(), ripper, Some(settings));
+    r.wait_cd("the album", |v| {
+        v.stage == CdStage::Ready && v.chosen_release.is_some()
+    })
+    .await;
+    r.core.send(Command::RipCd);
+    let v = r.wait_cd("asked", |v| v.stage == CdStage::Asking).await;
+    assert_eq!(
+        v.question,
+        Some(CdQuestion::PossibleErrors {
+            tracks: vec![5],
+            same_twice: Vec::new(),
+        })
+    );
+    let state = |n: u32| v.tracks.iter().find(|t| t.number == n).map(|t| t.state);
+    assert_eq!(state(1), Some(TrackState::SameTwice));
+    assert_eq!(state(5), Some(TrackState::PossibleErrors));
+    let modes = r.ripper.state.lock().unwrap().modes.clone();
+    assert_eq!(modes.iter().map(|m| m.0).collect::<Vec<_>>(), [0, 1]);
+}
+
+/// The CUETools database knows the pressing AccurateRip doesn't: the
+/// track it confirms is verified, without reading it again.
+#[tokio::test(flavor = "multi_thread")]
+async fn the_cuetools_database_can_confirm_a_track() {
+    let dir = tempfile::tempdir().unwrap();
+    let ripper = FakeRipper::mcr();
+    ripper
+        .state
+        .lock()
+        .unwrap()
+        .verdicts
+        .insert(2, Verification::NotMatched);
+    // Every fake track is the same short FLAC: its CRC-32 as a 16-bit
+    // little-endian stereo stream is each middle track's CTDB CRC.
+    let frames =
+        sloppy_tags::pcm::cd_frames(&common::repo("tags/tests/fixtures/cyanrip-like.flac"))
+            .unwrap();
+    let mut crc = 0xFFFF_FFFFu32;
+    for b in frames.iter().flat_map(|f| f.to_le_bytes()) {
+        crc ^= u32::from(b);
+        for _ in 0..8 {
+            crc = if crc & 1 != 0 {
+                0xEDB8_8320 ^ (crc >> 1)
+            } else {
+                crc >> 1
+            };
+        }
+    }
+    let crc = !crc;
+    let log = String::from_utf8(common::read(common::MCR_LOG)).unwrap();
+    let disc = sloppy_rip::parse::parse_report(&log).disc;
+    let toc = sloppy_rip::ctdb::toc(&disc).unwrap();
+    let crcs: Vec<String> = (0..13).map(|_| format!("{crc:08x}")).collect();
+    let net = Net::mcr();
+    net.add(
+        "http://db.cuetools.net/lookup2.php",
+        format!(
+            r#"<ctdb><entry confidence="5" crc32="0" id="1" toc="{toc}" trackcrcs="{}" /></ctdb>"#,
+            crcs.join(" ")
+        )
+        .into_bytes(),
+    );
+    let mut r = start(dir.path(), net, ripper, None);
+    r.wait_cd("the album", |v| {
+        v.stage == CdStage::Ready && v.chosen_release.is_some()
+    })
+    .await;
+    r.core.send(Command::RipCd);
+    let v = r.wait_cd("done", |v| v.stage == CdStage::Done).await;
+    assert!(v.problem.is_none(), "{:?}", v.problem);
+    let state = |n: u32| v.tracks.iter().find(|t| t.number == n).map(|t| t.state);
+    assert_eq!(state(2), Some(TrackState::VerifiedElsewhere));
+    assert_eq!(r.ripper.state.lock().unwrap().rips.len(), 1);
+    assert!(
+        v.summary.as_deref().unwrap_or("").contains("13 verified"),
+        "{:?}",
+        v.summary
+    );
 }
 
 /// A fast read AccurateRip confirms in full: one rip, then the app ejects.

@@ -57,7 +57,8 @@ every option.
   attaches it to a **draft** GitHub release (checked and published by the
   maintainer); "Run workflow" builds without a release. Linux on Ubuntu
   22.04: `.deb` and `.AppImage`. Windows: the NSIS installer (`.exe`,
-  per-user) and a portable ZIP. `SHA256SUMS.txt` with every file.
+  per-user) and a portable ZIP. The release notes (`scripts/release-notes.py`)
+  say what each file is for and give its SHA-256 and the licences.
 - `scripts/build-cyanrip-linux.sh`: FFmpeg 7.1.6 (pinned in
   `tools/versions.toml`; cyanrip 0.9.3.1 needs 5.1 or newer, Ubuntu 22.04
   has 4.4) built small and LGPL-only (FLAC encoder and muxer, raw PCM, the

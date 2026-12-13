@@ -7,6 +7,7 @@
 //! Everything else talks to the [`Ripper`] trait so tests can use a fake.
 
 pub mod accuraterip;
+pub mod ctdb;
 pub mod cyanrip;
 pub mod drives;
 pub mod model;

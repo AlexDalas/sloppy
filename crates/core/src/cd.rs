@@ -32,6 +32,7 @@ use tokio::sync::mpsc;
 
 use crate::music::Internal;
 use crate::pipeline::{self, AlbumPlan, Identified, PipelineError, RipFiles};
+use crate::second_opinion::{self, Lookups, TrackOpinion};
 use crate::{EventSink, options};
 
 /// Staging area inside the music folder (the library scanner skips it).
@@ -208,6 +209,14 @@ enum Msg {
         again: bool,
         result: Result<RipOutcome, RipError>,
     },
+    /// The second opinion on the rip's unconfirmed tracks.
+    Checked {
+        sid: u64,
+        lookups: Option<Arc<Lookups>>,
+        opinions: BTreeMap<u32, TrackOpinion>,
+        /// Passed on to `after_rip`.
+        regain: bool,
+    },
     /// Album gain measured again after some tracks were ripped again.
     Regained {
         sid: u64,
@@ -279,6 +288,9 @@ enum Run {
     Ripping(CancellationToken),
     /// Album gain being measured again.
     Measuring2,
+    /// The rip being checked against other pressings and the CUETools
+    /// database (`second_opinion`).
+    Checking,
     Finishing,
 }
 
@@ -340,6 +352,13 @@ struct Session {
     /// The rip running is the fast first read (`-P 0`); tracks AccurateRip
     /// does not confirm are read again carefully on their own.
     fast_pass: bool,
+    /// Read errors cyanrip counted for each track of the rip running (or
+    /// last run).
+    read_errors: BTreeMap<u32, u32>,
+    /// The rip's present files had their second opinion.
+    checked: bool,
+    /// The databases' entries for this CD, once looked up.
+    lookups: Option<Arc<Lookups>>,
     /// When the album was last looked up (a failed lookup is tried again).
     looked_up_at: Option<Instant>,
     /// The user picked the release ("Change release"): another disc of a
@@ -398,6 +417,9 @@ impl Session {
             queued_finish: false,
             replace: None,
             fast_pass: false,
+            read_errors: BTreeMap::new(),
+            checked: false,
+            lookups: None,
             looked_up_at: None,
             user_chose: false,
             join_offer: None,
@@ -454,10 +476,36 @@ impl Session {
         }
     }
 
+    /// The tracks to ask about: those AccurateRip disagrees with, and
+    /// those that read the same twice when other tracks of the CD did
+    /// match (the pressing is known, so a scratch that reads the same each
+    /// time is as likely as an unknown pressing).
     fn possible_errors(&self) -> Vec<u32> {
+        let known = self.pressing_known();
         self.states
             .iter()
-            .filter(|(_, s)| **s == TrackState::PossibleErrors)
+            .filter(|(_, s)| {
+                **s == TrackState::PossibleErrors || (known && **s == TrackState::SameTwice)
+            })
+            .map(|(n, _)| *n)
+            .collect()
+    }
+
+    /// Some track of the CD matched other people's rips.
+    fn pressing_known(&self) -> bool {
+        self.states
+            .values()
+            .any(|s| matches!(s, TrackState::Verified | TrackState::VerifiedElsewhere))
+    }
+
+    /// The asked-about tracks that read the same twice.
+    fn same_twice_asked(&self) -> Vec<u32> {
+        if !self.pressing_known() {
+            return Vec::new();
+        }
+        self.states
+            .iter()
+            .filter(|(_, s)| **s == TrackState::SameTwice)
             .map(|(n, _)| *n)
             .collect()
     }
@@ -851,12 +899,20 @@ fn load_ripped(root: &Path) -> Option<(DiscInfo, Ripped, BTreeMap<u32, TrackStat
     if files.is_empty() {
         return None;
     }
+    let elsewhere = second_opinion::confirmed_in_log(&String::from_utf8_lossy(&log_text));
     let states = log
         .disc
         .tracks
         .iter()
         .filter(|t| files.iter().any(|(n, _)| *n == t.number))
-        .map(|t| (t.number, track_state(t.verification)))
+        .map(|t| {
+            let st = track_state(t.verification);
+            if st != TrackState::Verified && elsewhere.contains(&t.number) {
+                (t.number, TrackState::VerifiedElsewhere)
+            } else {
+                (t.number, st)
+            }
+        })
         .collect();
     let cue = Some(disc_dir.join("rip.cue")).filter(|p| p.is_file());
     Some((
@@ -1121,6 +1177,7 @@ where
             | Msg::Offset { sid, .. }
             | Msg::Ripped { sid, .. }
             | Msg::Regained { sid, .. }
+            | Msg::Checked { sid, .. }
             | Msg::Finished { sid, .. }
             | Msg::Fallback { sid, .. } => Some(*sid),
             Msg::Waiting { .. } | Msg::RetryDone | Msg::Ejected(_) | Msg::Polled(_) => None,
@@ -2001,6 +2058,10 @@ where
                 0
             } else if std::mem::take(&mut s.most_careful) {
                 MOST_CAREFUL
+            } else if again {
+                // At least some checking, so the second read is the disc's
+                // and not the drive's cache of the first.
+                self.settings.ripping.paranoia.max(1)
             } else {
                 self.settings.ripping.paranoia
             },
@@ -2059,6 +2120,8 @@ where
         let sid = s.sid;
         s.run = Run::Ripping(cancel.clone());
         s.stage = CdStage::Ripping;
+        s.read_errors.clear();
+        s.checked = false;
         s.moved_at = Some(Instant::now());
         s.stuck = false;
         s.dropped_before = false;
@@ -2146,6 +2209,7 @@ where
             | Msg::Offset { sid, .. }
             | Msg::Ripped { sid, .. }
             | Msg::Regained { sid, .. }
+            | Msg::Checked { sid, .. }
             | Msg::Finished { sid, .. }
             | Msg::Fallback { sid, .. } => *sid,
             Msg::Waiting { .. } | Msg::RetryDone | Msg::Ejected(_) | Msg::Polled(_) => return,
@@ -2232,6 +2296,12 @@ where
                 self.offset_measured(result);
             }
             Msg::Ripped { again, result, .. } => self.ripped(again, result),
+            Msg::Checked {
+                lookups,
+                opinions,
+                regain,
+                ..
+            } => self.checked(lookups, opinions, regain),
             Msg::Regained { result, .. } => {
                 if let Some(s) = self.s.as_mut() {
                     s.run = Run::Idle;
@@ -2507,7 +2577,18 @@ where
             .count();
         let (track, percent) = match line {
             ProgressLine::TrackStarting { track } => (track, 0.0),
-            ProgressLine::TrackProgress { track, percent, .. } => (track, percent),
+            ProgressLine::TrackProgress {
+                track,
+                percent,
+                errors,
+                ..
+            } => {
+                if errors > 0 {
+                    let e = s.read_errors.entry(track).or_default();
+                    *e = (*e).max(errors);
+                }
+                (track, percent)
+            }
             ProgressLine::TrackDone { track } => (track, 100.0),
             ProgressLine::Problem(p) => {
                 tracing::info!(?p, "cyanrip");
@@ -2636,7 +2717,9 @@ where
                     // The first rip is still there; ask again.
                     s.problem = Some(rip_problem(&e));
                     for n in s.possible_errors() {
-                        s.states.insert(n, TrackState::PossibleErrors);
+                        if s.states.get(&n) != Some(&TrackState::SameTwice) {
+                            s.states.insert(n, TrackState::PossibleErrors);
+                        }
                     }
                     for st in s.states.values_mut() {
                         if matches!(st, TrackState::Queued | TrackState::Ripping(_)) {
@@ -2710,8 +2793,11 @@ where
                     && std::fs::rename(new, old).is_ok()
                 {
                     let mut state = verdicts.get(n).copied().unwrap_or(TrackState::Ripped);
+                    // Only a read cyanrip found no errors in counts: a
+                    // damaged spot can read the same wrong way twice.
                     if state == TrackState::PossibleErrors
                         && first.get(n).is_some_and(|c| again_crcs.get(n) == Some(c))
+                        && s.read_errors.get(n).copied().unwrap_or(0) == 0
                     {
                         state = TrackState::SameTwice;
                     }
@@ -2735,9 +2821,10 @@ where
             if let Some(r) = root {
                 self.discard_dir(&r);
             }
-            // cyanrip measured album gain over the re-read tracks only:
-            // measure it again over the whole album.
-            self.regain();
+            // Checked again (the new reads may match another pressing);
+            // cyanrip measured album gain over the re-read tracks only, so
+            // it is measured again over the whole album.
+            self.after_rip(true);
             return;
         }
         if s.partial.as_ref().is_some_and(|p| p.kept) {
@@ -2765,6 +2852,9 @@ where
     /// on to the album (`regain`: album gain measured over all tracks
     /// first, as they came from more than one cyanrip run).
     fn after_rip(&mut self, regain: bool) {
+        if self.start_second_opinion(regain) {
+            return;
+        }
         let Some(s) = self.s.as_mut() else { return };
         if std::mem::take(&mut s.fast_pass) {
             let unconfirmed: Vec<u32> = s
@@ -2795,6 +2885,111 @@ where
         } else {
             self.try_finish();
         }
+    }
+
+    /// Check a complete rip's unconfirmed tracks against every pressing
+    /// AccurateRip has and against the CUETools database (decision 0010),
+    /// once per set of reads. True when the check started (`checked`
+    /// carries on).
+    fn start_second_opinion(&mut self, regain: bool) -> bool {
+        let Some(s) = self.s.as_mut() else {
+            return false;
+        };
+        let Some(ripped) = &s.ripped else {
+            return false;
+        };
+        if std::mem::replace(&mut s.checked, true) {
+            return false;
+        }
+        let unconfirmed = s.states.values().any(|st| {
+            matches!(
+                st,
+                TrackState::PossibleErrors
+                    | TrackState::SameTwice
+                    | TrackState::NotInDatabase
+                    | TrackState::Ripped
+            )
+        });
+        // Each track is checked with its neighbours: the whole CD is needed.
+        let audio: Vec<u32> = s
+            .disc
+            .tracks
+            .iter()
+            .filter(|t| !t.is_data)
+            .map(|t| t.number)
+            .collect();
+        let mut files = ripped.files.clone();
+        files.sort();
+        let whole = !audio.is_empty()
+            && audio.len() == s.disc.tracks.len()
+            && files.iter().map(|(n, _)| *n).eq(audio.iter().copied());
+        if !unconfirmed || !whole {
+            return false;
+        }
+        s.run = Run::Checking;
+        s.status = "Comparing the rip with other people's rips...".into();
+        let sid = s.sid;
+        let disc = s.disc.clone();
+        let known = s.lookups.clone();
+        let client = self.client.clone();
+        let tx = self.tx.clone();
+        tokio::spawn(async move {
+            let lookups = match known {
+                Some(l) => Some(l),
+                None => second_opinion::look_up(&client, &disc).await.map(Arc::new),
+            };
+            let opinions = match &lookups {
+                Some(l) => {
+                    let l = Arc::clone(l);
+                    tokio::task::spawn_blocking(move || second_opinion::check(&l, &files))
+                        .await
+                        .unwrap_or_default()
+                }
+                None => BTreeMap::new(),
+            };
+            let _ = tx.send(Msg::Checked {
+                sid,
+                lookups,
+                opinions,
+                regain,
+            });
+        });
+        true
+    }
+
+    /// The second opinion arrived: tracks it confirms are verified.
+    fn checked(
+        &mut self,
+        lookups: Option<Arc<Lookups>>,
+        opinions: BTreeMap<u32, TrackOpinion>,
+        regain: bool,
+    ) {
+        let Some(s) = self.s.as_mut() else { return };
+        s.run = Run::Idle;
+        if lookups.is_some() {
+            s.lookups = lookups;
+        }
+        let mut confirmed = Vec::new();
+        for (n, o) in &opinions {
+            let Some(st) = s.states.get_mut(n) else {
+                continue;
+            };
+            if o.confirmed() && !matches!(st, TrackState::Verified | TrackState::VerifiedElsewhere)
+            {
+                *st = TrackState::VerifiedElsewhere;
+                confirmed.push(*n);
+            }
+        }
+        tracing::info!(tracks = ?confirmed, "confirmed by the second opinion");
+        if s.lookups.is_some()
+            && let Some(log) = s.ripped.as_ref().and_then(|r| r.log.as_ref())
+        {
+            use std::io::Write;
+            if let Ok(mut f) = std::fs::OpenOptions::new().append(true).open(log) {
+                let _ = write!(f, "\n\n{}", second_opinion::log_text(&opinions));
+            }
+        }
+        self.after_rip(regain);
     }
 
     /// Album gain measured again over every ripped track.
@@ -3046,7 +3241,7 @@ where
                 let verified = s
                     .states
                     .values()
-                    .filter(|t| **t == TrackState::Verified)
+                    .filter(|t| matches!(t, TrackState::Verified | TrackState::VerifiedElsewhere))
                     .count();
                 let lyrics = f.lyrics_synced + f.lyrics_plain;
                 let mut text = format!(
@@ -3058,7 +3253,11 @@ where
                     .values()
                     .filter(|t| **t == TrackState::SameTwice)
                     .count();
-                if same_twice > 0 {
+                if same_twice > 0 && s.pressing_known() {
+                    text.push_str(&format!(
+                        " {same_twice} read the same twice but differ from other people's rips, which the other tracks matched."
+                    ));
+                } else if same_twice > 0 {
                     text.push_str(&format!(
                         " {same_twice} read the same twice but differ from AccurateRip: your CD is most likely a pressing it doesn't know."
                     ));
@@ -3579,6 +3778,7 @@ where
         } else if !s.possible_errors().is_empty() && !s.keep_errors {
             Some(CdQuestion::PossibleErrors {
                 tracks: s.possible_errors(),
+                same_twice: s.same_twice_asked(),
             })
         } else if s.replace.is_none() && s.ripped.is_some() && !v.ask_names {
             Some(CdQuestion::AlreadyInLibrary { folder: hint })

@@ -160,7 +160,10 @@ fn cd_states() -> Vec<(&'static str, sloppy_core_api::CdView)> {
         }
     }
     asking.tracks[3].state = TrackState::PossibleErrors;
-    asking.question = Some(CdQuestion::PossibleErrors { tracks: vec![4] });
+    asking.question = Some(CdQuestion::PossibleErrors {
+        tracks: vec![4],
+        same_twice: Vec::new(),
+    });
     let mut done = asking.clone();
     done.stage = CdStage::Done;
     done.status = "Added to your music.".into();

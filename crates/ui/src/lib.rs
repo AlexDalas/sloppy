@@ -1282,16 +1282,51 @@ fn cd_stage(s: CdStage) -> CdStageUi {
 }
 
 /// The possible-errors question: what it means and what each answer does.
-fn possible_errors_text(tracks: &[u32]) -> String {
+/// `same_twice`: those of `tracks` that read the same on both reads.
+fn possible_errors_text(tracks: &[u32], same_twice: &[u32]) -> String {
     let one = tracks.len() == 1;
     let it = if one { "it" } else { "they" };
+    let which = tracks_words(tracks).to_lowercase();
+    let what = if !same_twice.is_empty() && same_twice.len() == tracks.len() {
+        format!(
+            "{} read exactly the same on both reads, but {} match other people's rips of this CD, \
+             though the other tracks do. A scratch or dirt can read the same wrong way twice. \
+             If the CD looks clean, {it}'s probably fine.",
+            tracks_words(tracks),
+            if one { "doesn't" } else { "don't" },
+        )
+    } else {
+        let mut t = format!(
+            "Other people's rips of this CD (in AccurateRip and the CUETools database) don't match {which}. \
+             Either the CD has dirt or a scratch there, or your copy is a pressing nobody has added yet."
+        );
+        if !same_twice.is_empty() {
+            t.push_str(&format!(
+                " {} read the same on both reads: if the CD looks clean, {}.",
+                tracks_words(same_twice),
+                if same_twice.len() == 1 {
+                    "it's probably fine"
+                } else {
+                    "they're probably fine"
+                }
+            ));
+        }
+        t
+    };
+    let again = if same_twice.len() == tracks.len() {
+        format!(
+            "Read again carefully: wipe the CD from the middle outwards first, then {it} {} read once more, as carefully as the drive can.",
+            if one { "is" } else { "are" }
+        )
+    } else {
+        format!(
+            "Read again carefully: wipe the CD from the middle outwards first. If {it} then {} the same twice, your copy is most likely fine.",
+            if one { "reads" } else { "read" }
+        )
+    };
     format!(
-        "AccurateRip, a list of other people's rips of this CD, has a different result for {which}. \
-         Either the CD has dirt or a scratch there, or your copy is a pressing AccurateRip doesn't have.\n\
-         Read again carefully: wipe the CD from the middle outwards first. If {it} then {reads} the same twice, your copy is fine.\n\
-         Keep as ripped: the album is added now. If the CD was dirty or scratched, {it} may have a click or a short gap.",
-        which = tracks_words(tracks).to_lowercase(),
-        reads = if one { "reads" } else { "read" },
+        "{what}\n{again}\n\
+         Keep as ripped: the album is added now. If the CD was dirty or scratched, {it} may have a click or a short gap."
     )
 }
 
@@ -1302,6 +1337,9 @@ pub fn track_state_text(s: TrackState) -> (String, TrackKind, f32) {
         TrackState::Queued => ("Waiting".into(), TrackKind::Plain, -1.0),
         TrackState::Ripping(p) => (format!("Ripping {p:.0}%"), TrackKind::Busy, p / 100.0),
         TrackState::Verified => ("Verified".into(), TrackKind::Good, -1.0),
+        TrackState::VerifiedElsewhere => {
+            ("Verified (other pressing)".into(), TrackKind::Good, -1.0)
+        }
         TrackState::NotInDatabase => ("Ripped, not checked".into(), TrackKind::Plain, -1.0),
         TrackState::PossibleErrors => ("Possible errors".into(), TrackKind::Bad, -1.0),
         TrackState::SameTwice => ("Same on both reads".into(), TrackKind::Plain, -1.0),
@@ -1465,9 +1503,10 @@ fn apply_cd(ui: &AppWindow, b: &Bridge, v: CdView) {
     ui.set_cd_ask_names(v.ask_names);
     let (kind, text) = match &v.question {
         None => (QuestionKind::None, String::new()),
-        Some(CdQuestion::PossibleErrors { tracks }) => {
-            (QuestionKind::Errors, possible_errors_text(tracks))
-        }
+        Some(CdQuestion::PossibleErrors { tracks, same_twice }) => (
+            QuestionKind::Errors,
+            possible_errors_text(tracks, same_twice),
+        ),
         Some(CdQuestion::AlreadyInLibrary { folder }) => (
             QuestionKind::Exists,
             format!(
@@ -3690,12 +3729,28 @@ mod tests {
 
         // Possible errors: one question, two answers.
         let mut v = cd_view(CdStage::Asking);
-        v.question = Some(CdQuestion::PossibleErrors { tracks: vec![2] });
+        v.question = Some(CdQuestion::PossibleErrors {
+            tracks: vec![2],
+            same_twice: Vec::new(),
+        });
         applier.apply(&ui, Event::Cd(Box::new(v)));
-        assert!(ui.get_cd_question_text().contains("for track 2."));
+        assert!(ui.get_cd_question_text().contains("don't match track 2."));
         assert!(
             ui.get_cd_question_text()
-                .contains("a pressing AccurateRip doesn't have"),
+                .contains("a pressing nobody has added yet"),
+            "{}",
+            ui.get_cd_question_text()
+        );
+        // Read the same twice while other tracks matched: said so.
+        let mut v = cd_view(CdStage::Asking);
+        v.question = Some(CdQuestion::PossibleErrors {
+            tracks: vec![2],
+            same_twice: vec![2],
+        });
+        applier.apply(&ui, Event::Cd(Box::new(v)));
+        assert!(
+            ui.get_cd_question_text()
+                .starts_with("Track 2 read exactly the same on both reads"),
             "{}",
             ui.get_cd_question_text()
         );

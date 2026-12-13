@@ -85,7 +85,8 @@ enum Cmd {
     /// List the MusicBrainz releases for a ripped folder (changes nothing).
     Lookup { folder: PathBuf },
     /// Check a ripped folder's tracks against AccurateRip, also when
-    /// cyanrip's own lookup failed (changes nothing).
+    /// cyanrip's own lookup failed, then against AccurateRip's other
+    /// pressings and the CUETools database (changes nothing).
     Verify { folder: PathBuf },
     /// Index a music folder (reads only) and show timings and counts. The
     /// database and thumbnails go to --db (and a `thumbs` folder beside it).
@@ -156,6 +157,19 @@ async fn run(cli: Cli) -> Result<(), String> {
             print_verification(&log);
             if by_app {
                 println!("  (checked by the app: cyanrip's own AccurateRip lookup had failed)");
+            }
+            // Every pressing in AccurateRip, and the CUETools database.
+            let files = numbered_flacs(&folder)?;
+            match sloppy_core::second_opinion::look_up(&net, &log.disc).await {
+                Some(lookups) => {
+                    let opinions = tokio::task::spawn_blocking(move || {
+                        sloppy_core::second_opinion::check(&lookups, &files)
+                    })
+                    .await
+                    .map_err(|e| e.to_string())?;
+                    print!("{}", sloppy_core::second_opinion::log_text(&opinions));
+                }
+                None => println!("  Second opinion: neither database knows this disc."),
             }
             Ok(())
         }
@@ -529,4 +543,25 @@ fn scan(library: &Path, db: &Path) -> Result<(), String> {
         println!("  {} – {}", a.artist, a.title);
     }
     Ok(())
+}
+
+/// The folder's FLACs as tracks 1, 2, ...: cyanrip's `NN.flac`, or tagged
+/// files whose names start with the track number.
+fn numbered_flacs(folder: &Path) -> Result<Vec<(u32, PathBuf)>, String> {
+    let mut files: Vec<(u32, PathBuf)> = std::fs::read_dir(folder)
+        .map_err(|e| e.to_string())?
+        .flatten()
+        .map(|e| e.path())
+        .filter(|p| {
+            p.extension()
+                .is_some_and(|x| x.eq_ignore_ascii_case("flac"))
+        })
+        .filter_map(|p| {
+            let name = p.file_name()?.to_string_lossy().into_owned();
+            let digits: String = name.chars().take_while(char::is_ascii_digit).collect();
+            Some((digits.parse().ok()?, p))
+        })
+        .collect();
+    files.sort();
+    Ok(files)
 }

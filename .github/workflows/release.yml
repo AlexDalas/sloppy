@@ -136,13 +136,17 @@ jobs:
     if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
       - uses: actions/download-artifact@v8
         with:
           path: dist
           merge-multiple: true
-      - name: Checksums
-        working-directory: dist
-        run: sha256sum * > SHA256SUMS.txt
+      # What each file is for, its SHA-256 and the licences, in the notes.
+      - name: Release notes
+        run: python3 scripts/release-notes.py dist > release-notes.md
       - name: Draft release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -150,8 +154,4 @@ jobs:
           gh release create "$GITHUB_REF_NAME" dist/* --draft \
             --repo "$GITHUB_REPOSITORY" \
             --title "Sloppy CD Organiser ${GITHUB_REF_NAME#v}" \
-            --notes "Windows: run the .exe installer (no administrator needed), or unpack the portable ZIP (also Windows only). Windows shows a SmartScreen warning because the installer is not signed: choose More info, then Run anyway.
-
-          Linux: install the .deb (Debian, Ubuntu), or make the AppImage executable and run it (any distro).
-
-          cyanrip and rclone are included. SHA256SUMS.txt lists the checksum of every file."
+            --notes-file release-notes.md

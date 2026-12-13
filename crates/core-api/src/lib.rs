@@ -995,6 +995,9 @@ pub enum TrackState {
     /// 0 to 100.
     Ripping(f32),
     Verified,
+    /// Not confirmed by AccurateRip at this drive's offset, but by enough
+    /// rips of another pressing in AccurateRip or in the CUETools database.
+    VerifiedElsewhere,
     /// Ripped, but AccurateRip has nothing to compare with.
     NotInDatabase,
     PossibleErrors,
@@ -1025,7 +1028,12 @@ pub struct ReleaseChoice {
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum CdQuestion {
     /// AccurateRip disagrees on these tracks.
-    PossibleErrors { tracks: Vec<u32> },
+    PossibleErrors {
+        tracks: Vec<u32>,
+        /// Those of `tracks` that read the same twice (asked about because
+        /// other tracks of the CD did match).
+        same_twice: Vec<u32>,
+    },
     /// The album is in the library already (`folder` relative to the music
     /// folder).
     AlreadyInLibrary { folder: PathBuf },
