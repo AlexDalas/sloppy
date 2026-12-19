@@ -38,8 +38,9 @@ The bands, albums, covers and lyrics in these screenshots are made up
 
 ## Getting it
 
-There are no installers yet; they will appear under Releases. Until then, build
-it from source with Rust (stable):
+Download from [releases](https://github.com/AlexDalas/sloppy/releases).
+
+To build it from source with Rust (stable):
 
 ```bash
 cargo run --release -p sloppy-app
